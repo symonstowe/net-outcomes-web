@@ -2,10 +2,7 @@
   const {
     esc,
     fetchJson,
-    setText,
     formatGameDateTime,
-    formatUtcDateTime,
-    emptyRow,
   } = window.NetOutcomesCommon;
 
   function formatRestHours(value, fallbackDays) {
@@ -37,6 +34,32 @@
     return row.top_deciding_factors_html ? String(row.top_deciding_factors_html) : esc(row.top_deciding_factors || '');
   }
 
+  function formatMoneyline(value) {
+    return Number(value) > 0 ? `+${value}` : String(value);
+  }
+
+  function renderLineupStatus(row) {
+    const label = {
+      estimated: 'Estimated lineup',
+      unverified: 'T−75 check · lineup still estimated',
+      dressed: 'T−75 dressed roster update',
+    }[row.lineup_status];
+    if (!label) return '';
+    const before = row.before_lineups;
+    let detail = '';
+    if (row.lineup_status === 'dressed' && before) {
+      const delta = Number(before.home_change_pct_points);
+      const signed = delta > 0 ? `+${delta.toFixed(1)}` : delta.toFixed(1);
+      detail = `<div>${esc(row.home_team)} ${Number(before.home_win_prob).toFixed(1)}% (${esc(formatMoneyline(before.home_fair_moneyline))}) → ${Number(row.home_win_prob).toFixed(1)}% (${esc(formatMoneyline(row.home_fair_moneyline))}) · ${signed} pp</div>`;
+    }
+    return `<div class="sf-prediction-card-sub">${label}${detail}</div>`;
+  }
+
+  function renderFairLines(row) {
+    if (row.away_fair_moneyline == null || row.home_fair_moneyline == null) return '';
+    return `<div class="sf-prediction-card-sub">Fair moneyline (away / home) ${esc(formatMoneyline(row.away_fair_moneyline))} / ${esc(formatMoneyline(row.home_fair_moneyline))}</div>`;
+  }
+
   function renderPredictionCard(row) {
     const awayTeam = String(row.away_team || '').trim();
     const homeTeam = String(row.home_team || '').trim();
@@ -47,7 +70,9 @@
       <article class="sf-prediction-card sf-prediction-card--detailed">
         <div class="sf-prediction-card-head">${esc(awayTeam)} at ${esc(homeTeam)}</div>
         <div class="sf-prediction-card-pick">${esc(row.favorite_team)} ${Number(row.favorite_win_prob || 0).toFixed(1)}%</div>
-        <div class="sf-prediction-card-meta">${formatGameDateTime(row)}</div>
+        <div class="sf-prediction-card-meta">${esc(formatGameDateTime(row))}</div>
+        ${renderLineupStatus(row)}
+        ${renderFairLines(row)}
         <div class="sf-prediction-card-sub">Edge ${Number(row.confidence_edge || 0).toFixed(1)} pts</div>
         <div class="sf-prediction-card-prob-grid">
           <div class="sf-prediction-card-prob"><span class="sf-prediction-card-prob-label">${esc(awayTeam)} Win</span><span class="sf-prediction-card-prob-value">${Number(row.away_win_prob || 0).toFixed(1)}%</span></div>
@@ -74,48 +99,28 @@
   function renderPredictionCards(rows) {
     const el = document.getElementById('predictionsCards');
     if (!el) return;
-    if (!rows.length) {
-      el.innerHTML = '<div class="sf-empty-state">No games are scheduled in the next 48 hours.</div>';
-      return;
-    }
-    el.innerHTML = rows.map((row) => renderPredictionCard(row)).join('');
+    el.innerHTML = rows.map(renderPredictionCard).join('')
+      || '<div class="sf-empty-state">' + esc(el.dataset.emptyMessage) + '</div>';
   }
 
   async function init() {
     const payload = await fetchJson('data/predictions.json');
     const predictions = payload?.predictions || {};
     const rows = Array.isArray(predictions?.games) ? predictions.games : [];
-    const modelSummary = predictions?.model_summary || {};
-
-    const basisEl = document.getElementById('predictionsBasis');
-    if (basisEl) basisEl.textContent = String(predictions?.basis || '');
-    const timeNoteEl = document.getElementById('predictionsLocalTimeNote');
-    if (timeNoteEl) {
-      timeNoteEl.textContent = 'Game times are shown in the local time zone of the venue.';
-    }
-
-    if (predictions?.window_start_utc || predictions?.window_end_utc) {
-      setText(
-        'predictionsWindowValue',
-        `${formatUtcDateTime(predictions.window_start_utc)} to ${formatUtcDateTime(predictions.window_end_utc)}`,
-      );
-    }
-    setText('predictionsGameCount', rows.length);
-    setText('predictionsCalibrationGames', modelSummary?.calibration_games || 0);
-    setText(
-      'predictionsCalibrationLogloss',
-      Number(modelSummary?.calibration_logloss || 0).toFixed(4),
-    );
-
     if (predictions?.unavailable) {
       const el = document.getElementById('predictionsCards');
-      if (el) el.innerHTML = `<div class="sf-empty-state">${esc(predictions.unavailable_reason || '')}</div>`;
+      if (el) {
+        el.innerHTML = '<div class="sf-empty-state">' + esc(predictions.unavailable_reason || el.dataset.emptyMessage) + '</div>';
+      }
       return;
     }
     renderPredictionCards(rows);
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    window.setInterval(() => {
+      if (!document.hidden) init().catch((error) => console.error(error));
+    }, 60_000);
     init().catch((error) => {
       console.error(error);
       const cards = document.getElementById('predictionsCards');

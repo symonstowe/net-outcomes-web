@@ -8,12 +8,12 @@
   "fantasy_season_label": "2026-2027",
   "season_in_progress": true,
   "fantasy_has_intervals": false,
-  "skater_rank_basis": "What happened this season. Ranked by on-ice impact (SOAI), which includes the team and system a player plays in. For skill separated from team, and for trade targets, use the Predictive tab. Players without current-season minutes are not ranked here.",
-  "fantasy_rank_basis": "In-season 2026-2027 fantasy board, updated every night (31% of the season played). Category totals are the full season: what each player has recorded so far plus a projection of the rest of the season. The projection blends the preseason forecast with the player's own season to date -- ice time, games and every scoring rate -- each weighted by how much of the season he has actually played, at speeds fitted on past seasons (hits settle in a few games, goals and assists take much longer). Rank follows projected rest-of-season fantasy value.",
-  "goalie_fantasy_rank_basis": "This season to date plus the rest of it, ranked on what is left to play, like the skaters. Start share, shots per appearance, save percentage and win rate blend the preseason forecast with results so far (weights fitted walk-forward: at 20 club games the blend beats the preseason forecast in 10 of 10 past seasons). Goalie workload and rates are forecast separately in strict rolling-origin tests. The final two completed seasons are retired diagnostics and cannot select the model. Fantasy Score uses 4 per win, 0.2 per save, -2 per goal allowed and 3 per shutout; raw categories remain sortable for other league formats.",
-  "goalie_rank_basis": "Season-to-date goalie performance. The default rank uses total shot-quality-adjusted goals saved above expected so workload and performance both count; per-60, save percentage, expected save percentage and penalty-kill results remain sortable context. Empty-net shots are excluded and goalies need at least min(10, ceil(10% of an 82-game season)) starts to qualify.",
+  "skater_rank_basis": "On-ice impact this season, including team and system effects. For projected skill, use the Predictive tab.",
+  "fantasy_rank_basis": "Season totals combine results so far with projected production. Rank reflects rest-of-season value.",
+  "goalie_fantasy_rank_basis": "Fantasy scoring awards 4 per win, 0.2 per save, -2 per goal allowed and 3 per shutout.",
+  "goalie_rank_basis": "Ranked by total shot-quality-adjusted goals saved above expected.",
   "team_rank_basis": "",
-  "underrated_rank_basis": "Talent, role, and context statistics are combined into an underplayed score. Metrics are heavily weighted toward the current season, but use the last 3 seasons to assign certainty. Fits and models are trained solely on data available through the public NHL API. All analysis on this page excludes empty-net goals unless otherwise specified. Metrics are also shrunk based on certainty and stability, so it may take several games for a player to be appropriately ranked.",
+  "underrated_rank_basis": "Players whose ratings suggest they could handle a bigger role.",
   "fantasy_market": {
     "teams": 10,
     "slots": {
@@ -548056,7 +548056,7 @@
       }
     ]
   },
-  "recent_basis": "Recent mover lists use custom rating changes versus the 2026-11-06 snapshot, which is the day before the weighted-median 10th most recent team game. Skater movers use overall talent score, team movers use total team score, goalie movers use goalie score, and usage lists compare the most recent 10 games to the previous 10.",
+  "recent_basis": "Rank changes compare entries eligible in both periods.",
   "trending_skaters": [
     {
       "player_id": 8486025,
@@ -548068,7 +548068,9 @@
       "talent_score_delta": 0.661,
       "offence_score_delta": 0.535,
       "defence_score_delta": 0.834,
-      "player_url": "/players/viggo-bjorck-8486025.html"
+      "player_url": "/players/viggo-bjorck-8486025.html",
+      "prior_rank": 551,
+      "current_rank": 231
     },
     {
       "player_id": 8483524,
@@ -548080,7 +548082,9 @@
       "talent_score_delta": 0.633,
       "offence_score_delta": 0.921,
       "defence_score_delta": 0.236,
-      "player_url": "/players/shane-wright-8483524.html"
+      "player_url": "/players/shane-wright-8483524.html",
+      "prior_rank": 454,
+      "current_rank": 148
     },
     {
       "player_id": 8481535,
@@ -548092,7 +548096,9 @@
       "talent_score_delta": 0.516,
       "offence_score_delta": 0.531,
       "defence_score_delta": 0.494,
-      "player_url": "/players/nils-hoglander-8481535.html"
+      "player_url": "/players/nils-hoglander-8481535.html",
+      "prior_rank": 178,
+      "current_rank": 55
     },
     {
       "player_id": 8477402,
@@ -548104,7 +548110,9 @@
       "talent_score_delta": 0.505,
       "offence_score_delta": 0.691,
       "defence_score_delta": 0.247,
-      "player_url": "/players/pavel-buchnevich-8477402.html"
+      "player_url": "/players/pavel-buchnevich-8477402.html",
+      "prior_rank": 186,
+      "current_rank": 64
     },
     {
       "player_id": 8480049,
@@ -548116,7 +548124,9 @@
       "talent_score_delta": 0.478,
       "offence_score_delta": 0.481,
       "defence_score_delta": 0.476,
-      "player_url": "/players/dylan-samberg-8480049.html"
+      "player_url": "/players/dylan-samberg-8480049.html",
+      "prior_rank": 37,
+      "current_rank": 13
     }
   ],
   "skater_ice_time_up": [
@@ -548132,7 +548142,9 @@
       "prior_count": 10,
       "current_overall_talent_score": 0.095,
       "talent_score_delta": 0.43,
-      "player_url": "/players/sam-rinzel-8483506.html"
+      "player_url": "/players/sam-rinzel-8483506.html",
+      "prior_rank": 312,
+      "current_rank": 39
     },
     {
       "player_id": 8484386,
@@ -548146,7 +548158,9 @@
       "prior_count": 10,
       "current_overall_talent_score": -0.306,
       "talent_score_delta": 0.434,
-      "player_url": "/players/dmitriy-simashev-8484386.html"
+      "player_url": "/players/dmitriy-simashev-8484386.html",
+      "prior_rank": 358,
+      "current_rank": 100
     },
     {
       "player_id": 8483432,
@@ -548160,7 +548174,9 @@
       "prior_count": 5,
       "current_overall_talent_score": -0.184,
       "talent_score_delta": -0.13,
-      "player_url": "/players/luca-del-bel-belluz-8483432.html"
+      "player_url": "/players/luca-del-bel-belluz-8483432.html",
+      "prior_rank": 534,
+      "current_rank": 465
     },
     {
       "player_id": 8476389,
@@ -548174,7 +548190,9 @@
       "prior_count": 10,
       "current_overall_talent_score": 0.673,
       "talent_score_delta": 0.244,
-      "player_url": "/players/vincent-trocheck-8476389.html"
+      "player_url": "/players/vincent-trocheck-8476389.html",
+      "prior_rank": 239,
+      "current_rank": 55
     },
     {
       "player_id": 8484798,
@@ -548188,7 +548206,9 @@
       "prior_count": 10,
       "current_overall_talent_score": -0.829,
       "talent_score_delta": 0.085,
-      "player_url": "/players/zeev-buium-8484798.html"
+      "player_url": "/players/zeev-buium-8484798.html",
+      "prior_rank": 116,
+      "current_rank": 20
     }
   ],
   "trending_teams": [
@@ -548199,7 +548219,9 @@
       "total_team_score_delta": 1.378,
       "chance_generation_delta": 0.014,
       "chance_suppression_delta": 0.093,
-      "goaltending_talent_delta": 0.198
+      "goaltending_talent_delta": 0.198,
+      "prior_rank": 2,
+      "current_rank": 1
     },
     {
       "team": "OTT",
@@ -548208,7 +548230,9 @@
       "total_team_score_delta": 1.106,
       "chance_generation_delta": 0.042,
       "chance_suppression_delta": 0.184,
-      "goaltending_talent_delta": 0.05
+      "goaltending_talent_delta": 0.05,
+      "prior_rank": 17,
+      "current_rank": 5
     },
     {
       "team": "NJD",
@@ -548217,7 +548241,9 @@
       "total_team_score_delta": 0.926,
       "chance_generation_delta": 0.02,
       "chance_suppression_delta": -0.13,
-      "goaltending_talent_delta": 0.022
+      "goaltending_talent_delta": 0.022,
+      "prior_rank": 14,
+      "current_rank": 7
     },
     {
       "team": "COL",
@@ -548226,7 +548252,9 @@
       "total_team_score_delta": 0.726,
       "chance_generation_delta": 0.013,
       "chance_suppression_delta": 0.052,
-      "goaltending_talent_delta": 0.124
+      "goaltending_talent_delta": 0.124,
+      "prior_rank": 5,
+      "current_rank": 3
     },
     {
       "team": "DAL",
@@ -548235,7 +548263,9 @@
       "total_team_score_delta": 0.702,
       "chance_generation_delta": 0.047,
       "chance_suppression_delta": -0.115,
-      "goaltending_talent_delta": -0.044
+      "goaltending_talent_delta": -0.044,
+      "prior_rank": 10,
+      "current_rank": 8
     }
   ],
   "trending_goalies": [
@@ -548247,7 +548277,9 @@
       "prior_goalie_score": -0.188,
       "goalie_score_delta": 0.221,
       "hld_goalie_talent_gsax_5v5_per60": 0.033,
-      "gsax_current_per60": 0.09
+      "gsax_current_per60": 0.09,
+      "prior_rank": 21,
+      "current_rank": 14
     },
     {
       "goalie_id": 8480981,
@@ -548257,7 +548289,9 @@
       "prior_goalie_score": 0.24,
       "goalie_score_delta": 0.219,
       "hld_goalie_talent_gsax_5v5_per60": 0.46,
-      "gsax_current_per60": 0.53
+      "gsax_current_per60": 0.53,
+      "prior_rank": 5,
+      "current_rank": 2
     },
     {
       "goalie_id": 8482447,
@@ -548267,7 +548301,9 @@
       "prior_goalie_score": -0.029,
       "goalie_score_delta": 0.167,
       "hld_goalie_talent_gsax_5v5_per60": 0.138,
-      "gsax_current_per60": -0.177
+      "gsax_current_per60": -0.177,
+      "prior_rank": 16,
+      "current_rank": 8
     },
     {
       "goalie_id": 8478009,
@@ -548277,7 +548313,9 @@
       "prior_goalie_score": 0.175,
       "goalie_score_delta": 0.134,
       "hld_goalie_talent_gsax_5v5_per60": 0.309,
-      "gsax_current_per60": 0.689
+      "gsax_current_per60": 0.689,
+      "prior_rank": 8,
+      "current_rank": 3
     },
     {
       "goalie_id": 8477424,
@@ -548287,7 +548325,9 @@
       "prior_goalie_score": 0.173,
       "goalie_score_delta": 0.119,
       "hld_goalie_talent_gsax_5v5_per60": 0.292,
-      "gsax_current_per60": 0.337
+      "gsax_current_per60": 0.337,
+      "prior_rank": 9,
+      "current_rank": 5
     }
   ],
   "goalie_start_share_up": [
@@ -548303,7 +548343,9 @@
       "prior_start_share": 0.0,
       "start_share_delta": 0.4,
       "current_goalie_score": null,
-      "goalie_score_delta": null
+      "goalie_score_delta": null,
+      "prior_rank": 73,
+      "current_rank": 37
     },
     {
       "goalie_id": 8476932,
@@ -548317,7 +548359,9 @@
       "prior_start_share": 0.3,
       "start_share_delta": 0.4,
       "current_goalie_score": -0.076,
-      "goalie_score_delta": null
+      "goalie_score_delta": null,
+      "prior_rank": 43,
+      "current_rank": 7
     },
     {
       "goalie_id": 8474593,
@@ -548331,7 +548375,9 @@
       "prior_start_share": 0.3,
       "start_share_delta": 0.4,
       "current_goalie_score": 0.008,
-      "goalie_score_delta": null
+      "goalie_score_delta": null,
+      "prior_rank": 43,
+      "current_rank": 7
     },
     {
       "goalie_id": 8476914,
@@ -548345,7 +548391,9 @@
       "prior_start_share": 0.0,
       "start_share_delta": 0.4,
       "current_goalie_score": null,
-      "goalie_score_delta": null
+      "goalie_score_delta": null,
+      "prior_rank": 73,
+      "current_rank": 37
     },
     {
       "goalie_id": 8476999,
@@ -548359,7 +548407,10 @@
       "prior_start_share": 0.3,
       "start_share_delta": 0.4,
       "current_goalie_score": 0.52,
-      "goalie_score_delta": null
+      "goalie_score_delta": null,
+      "prior_rank": 43,
+      "current_rank": 7
     }
-  ]
+  ],
+  "prior_snapshot_date": "2026-11-06"
 }

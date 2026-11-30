@@ -16,8 +16,8 @@
   <meta name="twitter:description" content="Net Outcomes hosts line analysis, team xG visuals, and deeper NHL research experiments." />
   <link rel="canonical" href="https://netoutcomes.ca/analysis.html" />
   <link rel="icon" href="imgs/netoutcomes_favicon.svg" />
-  <link rel="stylesheet" href="latofonts.css?v=18ec00082af5d9f6" />
-  <link rel="stylesheet" href="style.css?v=18ec00082af5d9f6" />
+  <link rel="stylesheet" href="latofonts.css?v=18ecce9dbb206a36" />
+  <link rel="stylesheet" href="style.css?v=18ecce9dbb206a36" />
   <title>Net Outcomes | NHL Analysis</title>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://netoutcomes.ca/#organization","name":"Net Outcomes","url":"https://netoutcomes.ca/","logo":{"@type":"ImageObject","url":"https://netoutcomes.ca/imgs/netoutcomes_favicon.svg"}},{"@type":"WebSite","@id":"https://netoutcomes.ca/#website","url":"https://netoutcomes.ca/","name":"Net Outcomes","description":"Net Outcomes delivers NHL player rankings, goalie rankings, line analysis, and team expected goals visualizations.","inLanguage":"en-CA","publisher":{"@id":"https://netoutcomes.ca/#organization"}},{"@type":"WebPage","@id":"https://netoutcomes.ca/analysis.html#webpage","url":"https://netoutcomes.ca/analysis.html","name":"Net Outcomes | NHL Analysis","description":"Net Outcomes hosts line analysis, team xG visuals, and deeper NHL research experiments.","inLanguage":"en-CA","isPartOf":{"@id":"https://netoutcomes.ca/#website"},"publisher":{"@id":"https://netoutcomes.ca/#organization"},"dateModified":"2026-11-28T22:53:01.416383+00:00"},{"@type":"BreadcrumbList","@id":"https://netoutcomes.ca/analysis.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://netoutcomes.ca/"},{"@type":"ListItem","position":2,"name":"Page","item":"https://netoutcomes.ca/analysis.html"}]}]}</script>
 </head>
@@ -35,7 +35,6 @@
     </header>
 
     <main class="sf-main">
-      <section class="sf-panel"><div class="sf-panel-header"><h2>Search Snapshot</h2></div><div class="sf-analysis-grid"><article class="sf-analysis-card"><h3>Team Coverage</h3><p>32 team lineup cards are in the current build.</p></article><article class="sf-analysis-card"><h3>Team xG Coverage</h3><p>32 teams and 29,963 plotted shots are available after removing 460 empty-net shots.</p></article><article class="sf-analysis-card"><h3>Penalty Analysis Coverage</h3><p>414 games and 2,538 advantage penalties feed the current penalty section. Official power-play goals account for 22.0% of all goals in the sample.</p></article><article class="sf-analysis-card"><h3>PP Development Coverage</h3><p>The new power-play development section tracks the top 20 PP scorers per minute out of 81 qualified skaters (current threshold: 90.0 PP minutes). Strongest current 5v5 link: Delta-V offence / 60 (+0.250).</p></article></div></section>
       
       <nav class="sf-section-nav sf-section-nav--page" id="analysisSectionNav">
         <button class="sf-section-btn is-active" data-section-target="overviewPanel">Overview</button><button class="sf-section-btn" data-section-target="teamPanel">Line Analysis</button><button class="sf-section-btn" data-section-target="fantasyDraftPanel">Fantasy Draft Board</button><button class="sf-section-btn" data-section-target="penaltyPanel">Penalties</button><button class="sf-section-btn" data-section-target="powerplayPanel">PP Development</button><button class="sf-section-btn" data-section-target="coachDefensePanel">Coach Defense</button><button class="sf-section-btn" data-section-target="defensiveTalentPanel">Defensive Talent</button><button class="sf-section-btn" data-section-target="xgPanel">Team xG</button>
@@ -43,10 +42,10 @@
 
       <section class="sf-panel sf-section-panel is-active" id="overviewPanel">
         <div class="sf-panel-header">
-          <h2>Analysis Workspace</h2>
+          <h2>Analysis Tools</h2>
         </div>
         <div class="sf-analysis-grid">
-          <article class="sf-analysis-card"><h3>Fantasy Draft Board</h3><p>Set your league's value for every skater and goalie category, then compare both positions on one scarcity-adjusted draft board.</p></article><article class="sf-analysis-card"><h3>Line Deployment Lab</h3><p>Compare current and suggested forward lines, defence pairs, power-play groups, and penalty-kill groups without stacking those cards on top of the main rankings tables.</p></article><article class="sf-analysis-card"><h3>Team xG Visualizer</h3><p>Inspect shot locations, expected goals, and goal overlays team by team with a threshold slider so heavier datasets stay usable.</p></article><article class="sf-analysis-card"><h3>Penalty Impact Lab</h3><p>Measure how often penalties turn into goals, compare four different definitions of when the power play really ends, and look at taken-vs-drawn profiles by player role.</p></article><article class="sf-analysis-card"><h3>PP Development Lab</h3><p>Track who is actually elite on the power play right now, compare them to their 5v5 profile, and follow how those same stars grew into their PP roles over career opportunity.</p></article>
+          <article class="sf-analysis-card"><h3>Fantasy Draft Board</h3><p>Rank skaters and goalies using your league's scoring.</p></article><article class="sf-analysis-card"><h3>Line Analysis</h3><p>Compare current and suggested lines, pairs, and special teams.</p></article><article class="sf-analysis-card"><h3>Team xG</h3><p>Explore shot locations and expected goals by team.</p></article><article class="sf-analysis-card"><h3>Penalty Analysis</h3><p>Compare scoring chances by penalty type and player role.</p></article><article class="sf-analysis-card"><h3>Power-Play Development</h3><p>Track power-play scoring and how players develop into larger roles.</p></article>
         </div>
       </section>
 
@@ -71,7 +70,7 @@
         <div class="sf-panel-header">
           <div>
             <h2>Fantasy Draft Board</h2>
-            <p class="sf-analysis-copy">Change the points your league awards for each category. Draft Value is projected points above the replacement player at the same roster group in a configurable league, so skaters and goalies can be compared on one board without altering the underlying forecasts.</p>
+            <p class="sf-analysis-copy">Draft Value is projected fantasy points above replacement at the same position.</p>
           </div>
           <button type="button" class="sf-dashboard-export sf-fantasy-draft-reset" id="fantasyDraftReset">Reset defaults</button>
         </div>
@@ -416,8 +415,8 @@
     </main>
     <footer class="sf-site-footer"><div class="sf-site-footer-inner"><p class="sf-site-footer-copy">&copy; <!--NETOUTCOMES_COPYRIGHT_YEAR-->2026<!--/NETOUTCOMES_COPYRIGHT_YEAR--> Net Outcomes. All rights reserved.</p><p class="sf-site-footer-legal">Net Outcomes is an independent, unofficial hockey analytics site and is not affiliated with, endorsed by, or sponsored by the National Hockey League or any NHL club. Team names, team logos, and other marks shown here are the property of the National Hockey League and the respective clubs and are displayed only to identify the teams discussed on this site. All other trademarks and copyrights are the property of their respective owners.</p><p class="sf-site-footer-note">Team logos displayed on this site are loaded from official NHL-hosted club logo assets for identification and informational display only.</p></div></footer>
   </div>
-  <script src="js/common.js?v=18ec00082af5d9f6" defer></script>
-  <script src="js/fantasy-draft.js?v=18ec00082af5d9f6" defer></script>
-  <script src="js/analysis.js?v=18ec00082af5d9f6" defer></script>
+  <script src="js/common.js?v=18ecce9dbb206a36" defer></script>
+  <script src="js/fantasy-draft.js?v=18ecce9dbb206a36" defer></script>
+  <script src="js/analysis.js?v=18ecce9dbb206a36" defer></script>
 </body>
 </html>

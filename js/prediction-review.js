@@ -59,12 +59,9 @@
   }
 
   function renderYesterdayReview(review) {
-    const basisEl = document.getElementById('predictionReviewBasis');
     const statusEl = document.getElementById('predictionReviewStatus');
     const statsEl = document.getElementById('predictionReviewStats');
     if (!statsEl) return;
-
-    if (basisEl) basisEl.textContent = String(review?.basis || '');
 
     const snapshotLabel = review?.snapshot_date
       ? formatLocalDate(review.snapshot_date)

@@ -16,8 +16,8 @@
   <meta name="twitter:description" content="Net Outcomes publishes NHL skater, goalie, team, and underrated rankings with sortable tables and team profile metrics." />
   <link rel="canonical" href="https://netoutcomes.ca/rankings.html" />
   <link rel="icon" href="imgs/netoutcomes_favicon.svg" />
-  <link rel="stylesheet" href="latofonts.css?v=18ec00082af5d9f6" />
-  <link rel="stylesheet" href="style.css?v=18ec00082af5d9f6" />
+  <link rel="stylesheet" href="latofonts.css?v=18ecce9dbb206a36" />
+  <link rel="stylesheet" href="style.css?v=18ecce9dbb206a36" />
   <title>Net Outcomes | NHL Rankings</title>
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://netoutcomes.ca/#organization","name":"Net Outcomes","url":"https://netoutcomes.ca/","logo":{"@type":"ImageObject","url":"https://netoutcomes.ca/imgs/netoutcomes_favicon.svg"}},{"@type":"WebSite","@id":"https://netoutcomes.ca/#website","url":"https://netoutcomes.ca/","name":"Net Outcomes","description":"Net Outcomes delivers NHL player rankings, goalie rankings, line analysis, and team expected goals visualizations.","inLanguage":"en-CA","publisher":{"@id":"https://netoutcomes.ca/#organization"}},{"@type":"WebPage","@id":"https://netoutcomes.ca/rankings.html#webpage","url":"https://netoutcomes.ca/rankings.html","name":"Net Outcomes | NHL Rankings","description":"Net Outcomes publishes NHL skater, goalie, team, and underrated rankings with sortable tables and team profile metrics.","inLanguage":"en-CA","isPartOf":{"@id":"https://netoutcomes.ca/#website"},"publisher":{"@id":"https://netoutcomes.ca/#organization"},"dateModified":"2026-11-28T22:53:01.416383+00:00"},{"@type":"BreadcrumbList","@id":"https://netoutcomes.ca/rankings.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://netoutcomes.ca/"},{"@type":"ListItem","position":2,"name":"Page","item":"https://netoutcomes.ca/rankings.html"}]}]}</script>
 </head>
@@ -35,7 +35,6 @@
     </header>
 
     <main class="sf-main">
-
 
       <div class="sf-rankings-dashboard" data-default-section="rankingsPanel">
         <aside class="sf-dashboard-sidebar" aria-label="Analysis sections">
@@ -175,9 +174,6 @@
               <span class="sf-lock-icon" aria-label="Locked"></span>
             </button>
           </nav>
-          <div class="sf-dashboard-sidebar-note">
-            More analysis views are being built for members.
-          </div>
         </aside>
 
         <div class="sf-dashboard-workspace">
@@ -195,14 +191,12 @@
             </div>
           </header>
 
-
-
           <div class="sf-dashboard-content-card" id="dashboardContentCard">
       <section class="sf-panel sf-section-panel is-active" id="rankingsPanel">
         <div class="sf-panel-header sf-panel-header--skaters">
           <div class="sf-panel-header-copy sf-panel-header-copy--stack">
             <h2>Observed Skater Impact — 2026-2027</h2>
-            <div id="skaterRankBasis" class="sf-rank-basis">What happened this season. Ranked by on-ice impact (SOAI), which includes the team and system a player plays in. For skill separated from team, and for trade targets, use the Predictive tab. Players without current-season minutes are not ranked here.</div>
+            <div id="skaterRankBasis" class="sf-rank-basis">On-ice impact this season, including team and system effects. For projected skill, use the Predictive tab.</div>
             <div class="sf-skater-filter-toolbar">
               <div class="sf-filter-inline sf-filter-inline--positions" id="skaterPositionFilters">
                 <span class="sf-filter-inline-label">Filter positions:</span>
@@ -235,8 +229,11 @@
         <div class="sf-panel-header sf-panel-header--skaters">
           <div class="sf-panel-header-copy sf-panel-header-copy--stack">
             <h2>Projected 5v5 Skill, Separated from Team — next season (2026-2027)</h2>
-            <div class="sf-rank-basis">Rolling next-season rank correlation (Spearman r): Net/60 +0.55 · Shot Gen +0.48 · Shot Qual +0.15 · Recovery +0.38 · Def Supp +0.44 · Def Terr +0.45 · Discipline +0.52 · PP Gen +0.27. Every value remains positive under the held-out check (+0.15 to +0.56). This establishes predictive ranking power, not perfect magnitude calibration.</div>
-            <div class="sf-rank-basis">SOAI dimensions forecast their own next-season outcome and are not summed because they have different units and coverage, so each is shown as a percentile among ranked skaters (hover a cell for its per-100 value). A dash means not evaluable, not zero. Coverage reports measurement support; it is context, not a performance predictor.</div>
+            <div class="sf-rank-basis">Each skill is shown as a percentile. Hover for the per-100 value. A dash means a rating is unavailable.</div>
+            <details class="sf-rank-basis">
+              <summary>Validation details</summary>
+              <p>Rolling next-season rank correlation (Spearman r): Net/60 +0.55 · Shot Gen +0.48 · Shot Qual +0.15 · Recovery +0.38 · Def Supp +0.44 · Def Terr +0.45 · Discipline +0.52 · PP Gen +0.27. Every value remains positive under the held-out check (+0.15 to +0.56). This establishes predictive ranking power, not perfect magnitude calibration.</p>
+            </details>
             <div class="sf-skater-filter-toolbar">
               <div class="sf-filter-inline sf-filter-inline--positions" id="prospectivePositionFilters">
                 <span class="sf-filter-inline-label">Filter positions:</span>
@@ -277,7 +274,7 @@
                       data-fantasy-view="goalies" aria-pressed="false">Goalies</button>
             </div>
             <div id="fantasySkaterControls">
-              <div id="fantasyRankBasis" class="sf-rank-basis">In-season 2026-2027 fantasy board, updated every night (31% of the season played). Category totals are the full season: what each player has recorded so far plus a projection of the rest of the season. The projection blends the preseason forecast with the player&#x27;s own season to date -- ice time, games and every scoring rate -- each weighted by how much of the season he has actually played, at speeds fitted on past seasons (hits settle in a few games, goals and assists take much longer). Rank follows projected rest-of-season fantasy value.</div>
+              <div id="fantasyRankBasis" class="sf-rank-basis">Season totals combine results so far with projected production. Rank reflects rest-of-season value.</div>
               <div class="sf-skater-filter-toolbar">
                 <div class="sf-filter-inline sf-filter-inline--positions" id="fantasyPositionFilters">
                   <span class="sf-filter-inline-label">Filter positions:</span>
@@ -297,7 +294,7 @@
               </div>
             </div>
             <div id="fantasyGoalieControls" hidden>
-              <div id="goalieFantasyRankBasis" class="sf-rank-basis">This season to date plus the rest of it, ranked on what is left to play, like the skaters. Start share, shots per appearance, save percentage and win rate blend the preseason forecast with results so far (weights fitted walk-forward: at 20 club games the blend beats the preseason forecast in 10 of 10 past seasons). Goalie workload and rates are forecast separately in strict rolling-origin tests. The final two completed seasons are retired diagnostics and cannot select the model. Fantasy Score uses 4 per win, 0.2 per save, -2 per goal allowed and 3 per shutout; raw categories remain sortable for other league formats.</div>
+              <div id="goalieFantasyRankBasis" class="sf-rank-basis">Fantasy scoring awards 4 per win, 0.2 per save, -2 per goal allowed and 3 per shutout.</div>
               <div class="sf-search-group">
                 <input id="goalieFantasySearch" type="search" placeholder="Search goalie" />
                 <input id="goalieFantasyTeamSearch" type="search" placeholder="Filter team" />
@@ -328,7 +325,7 @@
         <div class="sf-panel-header">
           <div class="sf-panel-header-copy sf-panel-header-copy--stack">
             <h2>Goalie Rankings</h2>
-            <div id="goalieRankBasis" class="sf-rank-basis">Season-to-date goalie performance. The default rank uses total shot-quality-adjusted goals saved above expected so workload and performance both count; per-60, save percentage, expected save percentage and penalty-kill results remain sortable context. Empty-net shots are excluded and goalies need at least min(10, ceil(10% of an 82-game season)) starts to qualify.</div>
+            <div id="goalieRankBasis" class="sf-rank-basis">Ranked by total shot-quality-adjusted goals saved above expected.</div>
           </div>
           <div class="sf-panel-header-controls">
             <div class="sf-search-group">
@@ -373,7 +370,7 @@
         <div class="sf-panel-header sf-panel-header--skaters">
           <div class="sf-panel-header-copy sf-panel-header-copy--stack">
             <h2>Most Underrated Players</h2>
-            <div id="underratedRankBasis" class="sf-rank-basis">Talent, role, and context statistics are combined into an underplayed score. Metrics are heavily weighted toward the current season, but use the last 3 seasons to assign certainty. Fits and models are trained solely on data available through the public NHL API. All analysis on this page excludes empty-net goals unless otherwise specified. Metrics are also shrunk based on certainty and stability, so it may take several games for a player to be appropriately ranked.</div>
+            <div id="underratedRankBasis" class="sf-rank-basis">Players whose ratings suggest they could handle a bigger role.</div>
             <div class="sf-skater-filter-toolbar">
               <div class="sf-filter-inline sf-filter-inline--positions" id="underratedPositionFilters">
                 <span class="sf-filter-inline-label">Filter positions:</span>
@@ -459,28 +456,28 @@
       <section class="sf-panel sf-section-panel" id="trendsPanel">
         <div class="sf-panel-header">
           <h2>Recent Trends</h2>
-          <div id="recentTrendsBasis" class="sf-rank-basis">Recent mover lists use custom rating changes versus the 2026-11-06 snapshot, which is the day before the weighted-median 10th most recent team game. Skater movers use overall talent score, team movers use total team score, goalie movers use goalie score, and usage lists compare the most recent 10 games to the previous 10.</div>
+          <div id="recentTrendsBasis" class="sf-rank-basis">Ratings compared with Nov 6, 2026. Ranks compare the same eligible entries. Usage compares the latest 10 games with the previous 10.</div>
         </div>
         <div class="sf-home-grid">
           <section class="sf-panel">
             <div class="sf-panel-header"><h3>Trending Skaters</h3></div>
-            <div class="sf-highlight-list"><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/viggo-bjorck-8486025.html">Viggo Bjorck</a></div><div class="sf-highlight-meta">WPG • C • Talent Delta +0.661</div><div class="sf-highlight-sub">Current +0.103 vs Prior -0.558 • Off +0.535 • Def +0.834</div></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/shane-wright-8483524.html">Shane Wright</a></div><div class="sf-highlight-meta">NSH • C • Talent Delta +0.633</div><div class="sf-highlight-sub">Current +0.361 vs Prior -0.272 • Off +0.921 • Def +0.236</div></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/nils-hoglander-8481535.html">Nils Hoglander</a></div><div class="sf-highlight-meta">NSH • L • Talent Delta +0.516</div><div class="sf-highlight-sub">Current +0.710 vs Prior +0.194 • Off +0.531 • Def +0.494</div></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/pavel-buchnevich-8477402.html">Pavel Buchnevich</a></div><div class="sf-highlight-meta">STL • L • Talent Delta +0.505</div><div class="sf-highlight-sub">Current +0.675 vs Prior +0.170 • Off +0.691 • Def +0.247</div></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/dylan-samberg-8480049.html">Dylan Samberg</a></div><div class="sf-highlight-meta">WPG • LD • Talent Delta +0.478</div><div class="sf-highlight-sub">Current +1.295 vs Prior +0.817 • Off +0.481 • Def +0.476</div></div></div>
+            <div class="sf-highlight-list"><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/viggo-bjorck-8486025.html">Viggo Bjorck</a></div><div class="sf-highlight-meta">WPG • C • Talent score +0.661</div><div class="sf-highlight-sub">Current +0.103 vs Prior -0.558 • Off +0.535 • Def +0.834</div><span class="sf-trend-rank"><span>#551 &rarr; #231</span><strong class="sf-trend-rank--up">Up 320 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/shane-wright-8483524.html">Shane Wright</a></div><div class="sf-highlight-meta">NSH • C • Talent score +0.633</div><div class="sf-highlight-sub">Current +0.361 vs Prior -0.272 • Off +0.921 • Def +0.236</div><span class="sf-trend-rank"><span>#454 &rarr; #148</span><strong class="sf-trend-rank--up">Up 306 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/nils-hoglander-8481535.html">Nils Hoglander</a></div><div class="sf-highlight-meta">NSH • L • Talent score +0.516</div><div class="sf-highlight-sub">Current +0.710 vs Prior +0.194 • Off +0.531 • Def +0.494</div><span class="sf-trend-rank"><span>#178 &rarr; #55</span><strong class="sf-trend-rank--up">Up 123 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/pavel-buchnevich-8477402.html">Pavel Buchnevich</a></div><div class="sf-highlight-meta">STL • L • Talent score +0.505</div><div class="sf-highlight-sub">Current +0.675 vs Prior +0.170 • Off +0.691 • Def +0.247</div><span class="sf-trend-rank"><span>#186 &rarr; #64</span><strong class="sf-trend-rank--up">Up 122 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/dylan-samberg-8480049.html">Dylan Samberg</a></div><div class="sf-highlight-meta">WPG • LD • Talent score +0.478</div><div class="sf-highlight-sub">Current +1.295 vs Prior +0.817 • Off +0.481 • Def +0.476</div><span class="sf-trend-rank"><span>#37 &rarr; #13</span><strong class="sf-trend-rank--up">Up 24 places</strong></span></div></div>
           </section>
           <section class="sf-panel">
             <div class="sf-panel-header"><h3>Skater Ice Time Up</h3></div>
-            <div class="sf-highlight-list"><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/sam-rinzel-8483506.html">Sam Rinzel</a></div><div class="sf-highlight-meta">CHI • D • TOI Delta +6.41 min/g</div><div class="sf-highlight-sub">Recent 10 22.50 vs Prior 10 16.09 • Talent +0.430</div></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/dmitriy-simashev-8484386.html">Dmitriy Simashev</a></div><div class="sf-highlight-meta">UTA • D • TOI Delta +5.40 min/g</div><div class="sf-highlight-sub">Recent 10 20.46 vs Prior 10 15.06 • Talent +0.434</div></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/luca-del-bel-belluz-8483432.html">Luca Del Bel Belluz</a></div><div class="sf-highlight-meta">CBJ • C • TOI Delta +4.47 min/g</div><div class="sf-highlight-sub">Recent 10 12.67 vs Prior 10 8.20 • Talent -0.130</div></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/vincent-trocheck-8476389.html">Vincent Trocheck</a></div><div class="sf-highlight-meta">UTA • C • TOI Delta +4.24 min/g</div><div class="sf-highlight-sub">Recent 10 21.73 vs Prior 10 17.49 • Talent +0.244</div></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/zeev-buium-8484798.html">Zeev Buium</a></div><div class="sf-highlight-meta">VAN • D • TOI Delta +4.07 min/g</div><div class="sf-highlight-sub">Recent 10 24.25 vs Prior 10 20.18 • Talent +0.085</div></div></div>
+            <div class="sf-highlight-list"><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/sam-rinzel-8483506.html">Sam Rinzel</a></div><div class="sf-highlight-meta">CHI • D • +6.41 min/g</div><div class="sf-highlight-sub">Recent 22.50 vs prior 16.09 • Talent +0.430</div><span class="sf-trend-rank"><span>#312 &rarr; #39</span><strong class="sf-trend-rank--up">Up 273 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/dmitriy-simashev-8484386.html">Dmitriy Simashev</a></div><div class="sf-highlight-meta">UTA • D • +5.40 min/g</div><div class="sf-highlight-sub">Recent 20.46 vs prior 15.06 • Talent +0.434</div><span class="sf-trend-rank"><span>#358 &rarr; #100</span><strong class="sf-trend-rank--up">Up 258 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/luca-del-bel-belluz-8483432.html">Luca Del Bel Belluz</a></div><div class="sf-highlight-meta">CBJ • C • +4.47 min/g</div><div class="sf-highlight-sub">Recent 12.67 vs prior 8.20 • Talent -0.130</div><span class="sf-trend-rank"><span>#534 &rarr; #465</span><strong class="sf-trend-rank--up">Up 69 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/vincent-trocheck-8476389.html">Vincent Trocheck</a></div><div class="sf-highlight-meta">UTA • C • +4.24 min/g</div><div class="sf-highlight-sub">Recent 21.73 vs prior 17.49 • Talent +0.244</div><span class="sf-trend-rank"><span>#239 &rarr; #55</span><strong class="sf-trend-rank--up">Up 184 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title"><a class="sf-player-link" href="/players/zeev-buium-8484798.html">Zeev Buium</a></div><div class="sf-highlight-meta">VAN • D • +4.07 min/g</div><div class="sf-highlight-sub">Recent 24.25 vs prior 20.18 • Talent +0.085</div><span class="sf-trend-rank"><span>#116 &rarr; #20</span><strong class="sf-trend-rank--up">Up 96 places</strong></span></div></div>
           </section>
           <section class="sf-panel">
             <div class="sf-panel-header"><h3>Trending Teams</h3></div>
-            <div class="sf-highlight-list"><div class="sf-highlight-item"><div class="sf-highlight-title">CAR</div><div class="sf-highlight-meta">Team Score Delta +1.378</div><div class="sf-highlight-sub">Current +2.047 vs Prior +0.669 • Chance +0.014 • Supp +0.093 • Goalie +0.198</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">OTT</div><div class="sf-highlight-meta">Team Score Delta +1.106</div><div class="sf-highlight-sub">Current +1.068 vs Prior -0.038 • Chance +0.042 • Supp +0.184 • Goalie +0.050</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">NJD</div><div class="sf-highlight-meta">Team Score Delta +0.926</div><div class="sf-highlight-sub">Current +1.005 vs Prior +0.079 • Chance +0.020 • Supp -0.130 • Goalie +0.022</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">COL</div><div class="sf-highlight-meta">Team Score Delta +0.726</div><div class="sf-highlight-sub">Current +1.236 vs Prior +0.510 • Chance +0.013 • Supp +0.052 • Goalie +0.124</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">DAL</div><div class="sf-highlight-meta">Team Score Delta +0.702</div><div class="sf-highlight-sub">Current +0.943 vs Prior +0.241 • Chance +0.047 • Supp -0.115 • Goalie -0.044</div></div></div>
+            <div class="sf-highlight-list"><div class="sf-highlight-item"><div class="sf-highlight-title">CAR</div><div class="sf-highlight-meta">Team score +1.378</div><div class="sf-highlight-sub">Current +2.047 vs Prior +0.669 • Chance +0.014 • Supp +0.093 • Goalie +0.198</div><span class="sf-trend-rank"><span>#2 &rarr; #1</span><strong class="sf-trend-rank--up">Up 1 place</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">OTT</div><div class="sf-highlight-meta">Team score +1.106</div><div class="sf-highlight-sub">Current +1.068 vs Prior -0.038 • Chance +0.042 • Supp +0.184 • Goalie +0.050</div><span class="sf-trend-rank"><span>#17 &rarr; #5</span><strong class="sf-trend-rank--up">Up 12 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">NJD</div><div class="sf-highlight-meta">Team score +0.926</div><div class="sf-highlight-sub">Current +1.005 vs Prior +0.079 • Chance +0.020 • Supp -0.130 • Goalie +0.022</div><span class="sf-trend-rank"><span>#14 &rarr; #7</span><strong class="sf-trend-rank--up">Up 7 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">COL</div><div class="sf-highlight-meta">Team score +0.726</div><div class="sf-highlight-sub">Current +1.236 vs Prior +0.510 • Chance +0.013 • Supp +0.052 • Goalie +0.124</div><span class="sf-trend-rank"><span>#5 &rarr; #3</span><strong class="sf-trend-rank--up">Up 2 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">DAL</div><div class="sf-highlight-meta">Team score +0.702</div><div class="sf-highlight-sub">Current +0.943 vs Prior +0.241 • Chance +0.047 • Supp -0.115 • Goalie -0.044</div><span class="sf-trend-rank"><span>#10 &rarr; #8</span><strong class="sf-trend-rank--up">Up 2 places</strong></span></div></div>
           </section>
           <section class="sf-panel">
             <div class="sf-panel-header"><h3>Trending Goalies</h3></div>
-            <div class="sf-highlight-list"><div class="sf-highlight-item"><div class="sf-highlight-title">Andrei Vasilevskiy</div><div class="sf-highlight-meta">TBL • Goalie Score Delta +0.221</div><div class="sf-highlight-sub">Current +0.033 vs Prior -0.188 • HLD GSAX/60 +0.033 • GSAX/60 +0.090</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">Joel Hofer</div><div class="sf-highlight-meta">STL • Goalie Score Delta +0.219</div><div class="sf-highlight-sub">Current +0.460 vs Prior +0.240 • HLD GSAX/60 +0.460 • GSAX/60 +0.530</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">Leevi Merilainen</div><div class="sf-highlight-meta">VAN • Goalie Score Delta +0.167</div><div class="sf-highlight-sub">Current +0.138 vs Prior -0.029 • HLD GSAX/60 +0.138 • GSAX/60 -0.177</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">Ilya Sorokin</div><div class="sf-highlight-meta">NYI • Goalie Score Delta +0.134</div><div class="sf-highlight-sub">Current +0.309 vs Prior +0.175 • HLD GSAX/60 +0.309 • GSAX/60 +0.689</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">Juuse Saros</div><div class="sf-highlight-meta">NSH • Goalie Score Delta +0.119</div><div class="sf-highlight-sub">Current +0.292 vs Prior +0.173 • HLD GSAX/60 +0.292 • GSAX/60 +0.337</div></div></div>
+            <div class="sf-highlight-list"><div class="sf-highlight-item"><div class="sf-highlight-title">Andrei Vasilevskiy</div><div class="sf-highlight-meta">TBL • Goalie score +0.221</div><div class="sf-highlight-sub">Current +0.033 vs Prior -0.188 • HLD GSAX/60 +0.033 • GSAX/60 +0.090</div><span class="sf-trend-rank"><span>#21 &rarr; #14</span><strong class="sf-trend-rank--up">Up 7 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">Joel Hofer</div><div class="sf-highlight-meta">STL • Goalie score +0.219</div><div class="sf-highlight-sub">Current +0.460 vs Prior +0.240 • HLD GSAX/60 +0.460 • GSAX/60 +0.530</div><span class="sf-trend-rank"><span>#5 &rarr; #2</span><strong class="sf-trend-rank--up">Up 3 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">Leevi Merilainen</div><div class="sf-highlight-meta">VAN • Goalie score +0.167</div><div class="sf-highlight-sub">Current +0.138 vs Prior -0.029 • HLD GSAX/60 +0.138 • GSAX/60 -0.177</div><span class="sf-trend-rank"><span>#16 &rarr; #8</span><strong class="sf-trend-rank--up">Up 8 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">Ilya Sorokin</div><div class="sf-highlight-meta">NYI • Goalie score +0.134</div><div class="sf-highlight-sub">Current +0.309 vs Prior +0.175 • HLD GSAX/60 +0.309 • GSAX/60 +0.689</div><span class="sf-trend-rank"><span>#8 &rarr; #3</span><strong class="sf-trend-rank--up">Up 5 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">Juuse Saros</div><div class="sf-highlight-meta">NSH • Goalie score +0.119</div><div class="sf-highlight-sub">Current +0.292 vs Prior +0.173 • HLD GSAX/60 +0.292 • GSAX/60 +0.337</div><span class="sf-trend-rank"><span>#9 &rarr; #5</span><strong class="sf-trend-rank--up">Up 4 places</strong></span></div></div>
           </section>
           <section class="sf-panel">
             <div class="sf-panel-header"><h3>More Goalie Starts</h3></div>
-            <div class="sf-highlight-list"><div class="sf-highlight-item"><div class="sf-highlight-title">Alex Lyon</div><div class="sf-highlight-meta">BUF • Start Share Delta +40.0 pts</div><div class="sf-highlight-sub">Recent 10 4/10 vs Prior 10 0/10 • Goalie Score -</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">Anthony Stolarz</div><div class="sf-highlight-meta">TOR • Start Share Delta +40.0 pts</div><div class="sf-highlight-sub">Recent 10 7/10 vs Prior 10 3/10 • Goalie Score -</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">Jacob Markstrom</div><div class="sf-highlight-meta">FLA • Start Share Delta +40.0 pts</div><div class="sf-highlight-sub">Recent 10 7/10 vs Prior 10 3/10 • Goalie Score -</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">Joonas Korpisalo</div><div class="sf-highlight-meta">NYR • Start Share Delta +40.0 pts</div><div class="sf-highlight-sub">Recent 10 4/10 vs Prior 10 0/10 • Goalie Score -</div></div><div class="sf-highlight-item"><div class="sf-highlight-title">Linus Ullmark</div><div class="sf-highlight-meta">OTT • Start Share Delta +40.0 pts</div><div class="sf-highlight-sub">Recent 10 7/10 vs Prior 10 3/10 • Goalie Score -</div></div></div>
+            <div class="sf-highlight-list"><div class="sf-highlight-item"><div class="sf-highlight-title">Alex Lyon</div><div class="sf-highlight-meta">BUF • Start share +40.0 pts</div><div class="sf-highlight-sub">Recent 4/10 vs prior 0/10 • Goalie Score -</div><span class="sf-trend-rank"><span>#73 &rarr; #37</span><strong class="sf-trend-rank--up">Up 36 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">Anthony Stolarz</div><div class="sf-highlight-meta">TOR • Start share +40.0 pts</div><div class="sf-highlight-sub">Recent 7/10 vs prior 3/10 • Goalie Score -</div><span class="sf-trend-rank"><span>#43 &rarr; #7</span><strong class="sf-trend-rank--up">Up 36 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">Jacob Markstrom</div><div class="sf-highlight-meta">FLA • Start share +40.0 pts</div><div class="sf-highlight-sub">Recent 7/10 vs prior 3/10 • Goalie Score -</div><span class="sf-trend-rank"><span>#43 &rarr; #7</span><strong class="sf-trend-rank--up">Up 36 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">Joonas Korpisalo</div><div class="sf-highlight-meta">NYR • Start share +40.0 pts</div><div class="sf-highlight-sub">Recent 4/10 vs prior 0/10 • Goalie Score -</div><span class="sf-trend-rank"><span>#73 &rarr; #37</span><strong class="sf-trend-rank--up">Up 36 places</strong></span></div><div class="sf-highlight-item"><div class="sf-highlight-title">Linus Ullmark</div><div class="sf-highlight-meta">OTT • Start share +40.0 pts</div><div class="sf-highlight-sub">Recent 7/10 vs prior 3/10 • Goalie Score -</div><span class="sf-trend-rank"><span>#43 &rarr; #7</span><strong class="sf-trend-rank--up">Up 36 places</strong></span></div></div>
           </section>
         </div>
       </section>
@@ -489,10 +486,10 @@
 
       <section class="sf-panel sf-section-panel sf-dashboard-analysis-panel" id="overviewPanel">
         <div class="sf-panel-header">
-          <h2>Analysis Workspace</h2>
+          <h2>Analysis Tools</h2>
         </div>
         <div class="sf-analysis-grid">
-          <article class="sf-analysis-card"><h3>Fantasy Draft Board</h3><p>Set your league's value for every skater and goalie category, then compare both positions on one scarcity-adjusted draft board.</p></article><article class="sf-analysis-card"><h3>Line Deployment Lab</h3><p>Compare current and suggested forward lines, defence pairs, power-play groups, and penalty-kill groups without stacking those cards on top of the main rankings tables.</p></article><article class="sf-analysis-card"><h3>Team xG Visualizer</h3><p>Inspect shot locations, expected goals, and goal overlays team by team with a threshold slider so heavier datasets stay usable.</p></article><article class="sf-analysis-card"><h3>Penalty Impact Lab</h3><p>Measure how often penalties turn into goals, compare four different definitions of when the power play really ends, and look at taken-vs-drawn profiles by player role.</p></article><article class="sf-analysis-card"><h3>PP Development Lab</h3><p>Track who is actually elite on the power play right now, compare them to their 5v5 profile, and follow how those same stars grew into their PP roles over career opportunity.</p></article>
+          <article class="sf-analysis-card"><h3>Fantasy Draft Board</h3><p>Rank skaters and goalies using your league's scoring.</p></article><article class="sf-analysis-card"><h3>Line Analysis</h3><p>Compare current and suggested lines, pairs, and special teams.</p></article><article class="sf-analysis-card"><h3>Team xG</h3><p>Explore shot locations and expected goals by team.</p></article><article class="sf-analysis-card"><h3>Penalty Analysis</h3><p>Compare scoring chances by penalty type and player role.</p></article><article class="sf-analysis-card"><h3>Power-Play Development</h3><p>Track power-play scoring and how players develop into larger roles.</p></article>
         </div>
       </section>
 
@@ -517,7 +514,7 @@
         <div class="sf-panel-header">
           <div>
             <h2>Fantasy Draft Board</h2>
-            <p class="sf-analysis-copy">Change the points your league awards for each category. Draft Value is projected points above the replacement player at the same roster group in a configurable league, so skaters and goalies can be compared on one board without altering the underlying forecasts.</p>
+            <p class="sf-analysis-copy">Draft Value is projected fantasy points above replacement at the same position.</p>
           </div>
           <button type="button" class="sf-dashboard-export sf-fantasy-draft-reset" id="fantasyDraftReset">Reset defaults</button>
         </div>
@@ -881,9 +878,9 @@
     </main>
     <footer class="sf-site-footer"><div class="sf-site-footer-inner"><p class="sf-site-footer-copy">&copy; <!--NETOUTCOMES_COPYRIGHT_YEAR-->2026<!--/NETOUTCOMES_COPYRIGHT_YEAR--> Net Outcomes. All rights reserved.</p><p class="sf-site-footer-legal">Net Outcomes is an independent, unofficial hockey analytics site and is not affiliated with, endorsed by, or sponsored by the National Hockey League or any NHL club. Team names, team logos, and other marks shown here are the property of the National Hockey League and the respective clubs and are displayed only to identify the teams discussed on this site. All other trademarks and copyrights are the property of their respective owners.</p><p class="sf-site-footer-note">Team logos displayed on this site are loaded from official NHL-hosted club logo assets for identification and informational display only.</p></div></footer>
   </div>
-  <script src="js/common.js?v=18ec00082af5d9f6" defer></script>
-  <script src="js/fantasy-draft.js?v=18ec00082af5d9f6" defer></script>
-  <script src="js/analysis.js?v=18ec00082af5d9f6" defer></script>
-  <script src="js/rankings.js?v=18ec00082af5d9f6" defer></script>
+  <script src="js/common.js?v=18ecce9dbb206a36" defer></script>
+  <script src="js/fantasy-draft.js?v=18ecce9dbb206a36" defer></script>
+  <script src="js/analysis.js?v=18ecce9dbb206a36" defer></script>
+  <script src="js/rankings.js?v=18ecce9dbb206a36" defer></script>
 </body>
 </html>

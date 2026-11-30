@@ -13,7 +13,7 @@
       <article class="sf-prediction-card">
         <div class="sf-prediction-card-head">${esc(awayTeam)} at ${esc(homeTeam)}</div>
         <div class="sf-prediction-card-pick">${esc(row.favorite_team)} ${Number(row.favorite_win_prob || 0).toFixed(1)}%</div>
-        <div class="sf-prediction-card-meta">${formatGameDateTime(row)}</div>
+        <div class="sf-prediction-card-meta">${esc(formatGameDateTime(row))}</div>
         <div class="sf-prediction-card-sub">Edge ${Number(row.confidence_edge || 0).toFixed(1)} pts</div>
         ${factorItems.length ? `
           <ol class="sf-factor-list">
@@ -34,24 +34,8 @@
   function renderPredictionCards(rows, unavailableReason) {
     const el = document.getElementById('homeTodayGames');
     if (!el) return;
-    if (unavailableReason) {
-      el.innerHTML = `<div class="sf-empty-state">${esc(unavailableReason)}</div>`;
-      return;
-    }
-    if (!rows.length) {
-      el.innerHTML = '<div class="sf-empty-state">No games are scheduled today in the current prediction window.</div>';
-      return;
-    }
-    const cards = rows.slice(0, 3).map((row) => renderPredictionCard(row));
-    cards.push(`
-      <a class="sf-prediction-card sf-prediction-card--cta" href="/predictions.html" aria-label="See all predictions for today">
-        <div class="sf-prediction-card-cta-kicker">More Predictions</div>
-        <div class="sf-prediction-card-cta-title">See all predictions for today</div>
-        <div class="sf-prediction-card-cta-sub">Open the full prediction board.</div>
-        <span class="sf-prediction-card-chevron" aria-hidden="true">&rsaquo;</span>
-      </a>
-    `);
-    el.innerHTML = cards.join('');
+    const cards = unavailableReason ? '' : rows.slice(0, 3).map(renderPredictionCard).join('');
+    el.innerHTML = cards || '<div class="sf-empty-state">' + esc(unavailableReason || el.dataset.emptyMessage) + '</div>';
   }
 
   function waitForD3(timeoutMs = 5000) {
