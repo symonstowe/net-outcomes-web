@@ -34,8 +34,10 @@
   function renderPredictionCards(rows, unavailableReason) {
     const el = document.getElementById('homeTodayGames');
     if (!el) return;
+    const allPredictionsCard = el.querySelector('.sf-prediction-card--cta');
     const cards = unavailableReason ? '' : rows.slice(0, 3).map(renderPredictionCard).join('');
     el.innerHTML = cards || '<div class="sf-empty-state">' + esc(unavailableReason || el.dataset.emptyMessage) + '</div>';
+    if (allPredictionsCard) el.append(allPredictionsCard);
   }
 
   function waitForD3(timeoutMs = 5000) {
@@ -135,8 +137,7 @@
     wireRankTabs();
     init().catch((error) => {
       console.error(error);
-      const el = document.getElementById('homeTodayGames');
-      if (el) el.innerHTML = `<div class="sf-empty-state">${esc(error.message)}</div>`;
+      renderPredictionCards([], error.message);
     });
   });
 })();

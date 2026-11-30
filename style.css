@@ -557,11 +557,17 @@ body.lato {
 
 .sf-prediction-card-grid--home {
   grid-auto-flow: column;
-  grid-auto-columns: minmax(min(16rem, 85%), 1fr);
+  grid-auto-columns: minmax(min(11rem, 85%), 1fr);
   grid-template-columns: none;
   overflow-x: auto;
   padding-bottom: 4px;
   scroll-snap-type: x proximity;
+}
+
+@media (max-width: 720px) {
+  .sf-prediction-card-grid--home {
+    grid-auto-columns: minmax(min(16rem, 85%), 1fr);
+  }
 }
 
 .sf-home-grid {
@@ -710,6 +716,51 @@ body.lato {
 .sf-prediction-card-factors {
   display: grid;
   gap: 6px;
+}
+
+.sf-prediction-card--cta {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-decoration: none;
+  color: inherit;
+  background: linear-gradient(135deg, #eef7fb 0%, #f7fbfd 100%);
+  border-color: #cfe0e8;
+}
+
+.sf-prediction-card--cta:hover {
+  border-color: var(--sf-blue);
+  background: #edf8fc;
+}
+
+.sf-prediction-card-cta-kicker {
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #617569;
+}
+
+.sf-prediction-card-cta-title {
+  margin-top: 8px;
+  font-family: "LatoWebSemibold", "LatoWeb", sans-serif;
+  font-size: 1.08rem;
+  line-height: 1.35;
+  color: var(--sf-dark);
+}
+
+.sf-prediction-card-cta-sub {
+  margin-top: 10px;
+  padding-right: 34px;
+  color: #59695e;
+  font-size: 0.9rem;
+}
+
+.sf-prediction-card-chevron {
+  align-self: flex-end;
+  margin-top: 16px;
+  font-size: 2.6rem;
+  line-height: 1;
+  color: var(--sf-blue);
 }
 
 .sf-factor-list {
@@ -1014,36 +1065,8 @@ body.lato {
   display: none;
 }
 
-.sf-fantasy-draft-help {
-  max-width: 42ch;
-  margin-top: 4px;
-  font-size: 0.85rem;
-}
-
-.sf-fantasy-draft-help summary {
-  color: var(--sf-pos);
-  cursor: pointer;
-}
-
-.sf-fantasy-draft-help p {
-  margin: 6px 0 0;
-  line-height: 1.45;
-}
-
 .sf-fantasy-draft-reset {
   flex: 0 0 auto;
-}
-
-.sf-fantasy-draft-table .sf-badge--good {
-  display: inline-block;
-  margin-left: 6px;
-  padding: 1px 6px;
-  border-radius: 8px;
-  background: var(--sf-light);
-  color: var(--sf-pos);
-  font-size: 0.75em;
-  font-weight: 700;
-  white-space: nowrap;
 }
 
 .sf-fantasy-draft-reason {
@@ -1052,6 +1075,7 @@ body.lato {
   font-size: 0.78em;
   line-height: 1.3;
   max-width: 340px;
+  white-space: normal;
 }
 
 .sf-fantasy-draft-table .sf-fantasy-draft-goalie td:first-child,

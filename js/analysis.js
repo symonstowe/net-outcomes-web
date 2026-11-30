@@ -2119,10 +2119,8 @@
     const board = engine.buildDraftBoard(skaters, goalies, weights, roster);
     const query = normalizeText(document.getElementById('fantasyDraftSearch')?.value || '');
     const group = String(document.getElementById('fantasyDraftPosition')?.value || 'ALL');
-    const onlyUnderrated = Boolean(document.getElementById('fantasyDraftUnderrated')?.checked);
     const visible = board.rows.filter((row) => {
       if (group !== 'ALL' && row.position_group !== group) return false;
-      if (onlyUnderrated && !row.market_underrated) return false;
       return !query || normalizeText(`${row.player_name} ${row.team}`).includes(query);
     });
     tbody.innerHTML = visible.length ? visible.map((row) => {
@@ -2130,13 +2128,15 @@
       const player = row.player_url
         ? `<a class="sf-player-link" href="${esc(row.player_url)}">${esc(row.player_name)}</a>`
         : esc(row.player_name);
-      const flag = row.market_underrated
-        ? ` <span class="sf-badge sf-badge--good" title="${esc(row.market_reason || '')}">Underrated vs ESPN</span>`
-          + (row.market_reason ? `<div class="sf-fantasy-draft-reason">${esc(row.market_reason)}</div>` : '')
+      const comparisons = String(row.market_reason || '').split(';')
+        .map((part) => part.trim())
+        .filter((part) => /^[A-Z%]+ -?\d+(?:\.\d+)? vs ESPN -?\d+(?:\.\d+)?$/.test(part));
+      const note = comparisons.length
+        ? '<div class="sf-fantasy-draft-reason">' + esc(comparisons.join('; ')) + '</div>'
         : '';
       const gap = row.market_gap == null ? '—' : `${row.market_gap > 0 ? '+' : ''}${row.market_gap}`;
       return `<tr class="${goalie ? 'sf-fantasy-draft-goalie' : ''}">
-        <td>${row.draft_rank}</td><td>${player}${flag}</td><td>${esc(row.team || '')}</td><td>${esc(row.position)}</td>
+        <td>${row.draft_rank}</td><td>${player}${note}</td><td>${esc(row.team || '')}</td><td>${esc(row.position)}</td>
         <td class="${classForSigned(row.draft_value)}">${row.draft_value >= 0 ? '+' : ''}${fantasyDraftCell(row.draft_value)}</td>
         <td>${row.market_pct_owned == null ? '—' : `${Number(row.market_pct_owned).toFixed(1)}%`}</td>
         <td>${fantasyDraftCell(row.market_adp)}</td>
@@ -2176,7 +2176,6 @@
     });
     document.getElementById('fantasyDraftSearch')?.addEventListener('input', renderFantasyDraft);
     document.getElementById('fantasyDraftPosition')?.addEventListener('change', renderFantasyDraft);
-    document.getElementById('fantasyDraftUnderrated')?.addEventListener('change', renderFantasyDraft);
     document.getElementById('fantasyDraftReset')?.addEventListener('click', () => {
       document.querySelectorAll('[data-draft-weight]').forEach((input) => {
         input.value = engine.DEFAULT_WEIGHTS[input.dataset.draftWeight];
