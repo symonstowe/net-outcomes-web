@@ -2100,15 +2100,18 @@
 
   function renderFantasyDraft() {
     const tbody = document.querySelector('#fantasyDraftTable tbody');
-    const summary = document.getElementById('fantasyDraftSummary');
     const engine = window.NetOutcomesFantasyDraft;
     if (!tbody || !engine) return;
     const payload = state.fantasyDraftPayload || {};
+    const marketNote = document.getElementById('fantasyDraftMarketNote');
+    if (marketNote) {
+      const asOf = payload.fantasy_market?.as_of;
+      marketNote.textContent = asOf ? 'ESPN data · ' + asOf : 'ESPN data unavailable.';
+    }
     const skaters = Array.isArray(payload.fantasy_rankings) ? payload.fantasy_rankings : [];
     const goalies = Array.isArray(payload.goalie_fantasy_rankings) ? payload.goalie_fantasy_rankings : [];
     if (!skaters.length && !goalies.length) {
       tbody.innerHTML = '<tr><td colspan="29">Fantasy projections are unavailable for this build.</td></tr>';
-      if (summary) summary.textContent = 'No draft-board projections are available.';
       return;
     }
     const weights = readFantasyDraftInputs('[data-draft-weight]', engine.DEFAULT_WEIGHTS);
@@ -2162,33 +2165,6 @@
         <td>${goalie ? fantasyDraftCell(row.fantasy_gaa, 2) : '—'}</td>
       </tr>`;
     }).join('') : '<tr><td colspan="29">No players match this filter.</td></tr>';
-    if (summary) {
-      const topGoalie = board.rows.find((row) => row.position_group === 'G');
-      const cutoffs = `F${engine.replacementCount('F', board.roster)} / D${engine.replacementCount('D', board.roster)} / G${engine.replacementCount('G', board.roster)}`;
-      summary.textContent = `${board.roster.teams}-team replacement cutoffs: ${cutoffs}. `
-        + `Top goalie: ${topGoalie ? `${topGoalie.player_name} (#${topGoalie.draft_rank})` : 'unavailable'}. `
-        + 'Draft Value is projected scoring above the replacement player in the same roster group.';
-    }
-    const marketNote = document.getElementById('fantasyDraftMarketNote');
-    const market = payload.fantasy_market || {};
-    if (marketNote) {
-      if (!market.as_of) {
-        marketNote.textContent = 'No ESPN market snapshot in this build.';
-      } else {
-        const rho = engine.scoringAgreement(board.rows);
-        const cats = (market.skater_categories || []).join(', ');
-        let text = `ESPN market as of ${market.as_of}: ${market.matched} of ${market.market_players} ESPN players matched, `
-          + `${market.underrated} flagged underrated. Market # orders ESPN players by roster share, then ADP. `
-          + `ESPN-default # is our projection valued as ESPN's default league scores it (${market.teams}-team rotisserie: ${cats}; `
-          + `${(market.not_compared || []).join(', ')} is not projected and is left out). Gap = Market # − ESPN-default #. `
-          + `${market.goalies || ''} ${market.backtest || 'This is a disagreement with the market, not yet a backtested edge.'}`;
-        if (rho != null && rho < engine.MARKET_AGREEMENT_WARN) {
-          text = `Your scoring orders skaters differently from ESPN's default (rank agreement ρ = ${rho.toFixed(2)}): `
-            + 'the Gap compares at ESPN default scoring, not yours. ' + text;
-        }
-        marketNote.textContent = text;
-      }
-    }
   }
 
   function setupFantasyDraft() {
