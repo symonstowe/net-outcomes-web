@@ -556,17 +556,26 @@ body.lato {
 }
 
 .sf-prediction-card-grid--home {
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(min(11rem, 85%), 1fr);
-  grid-template-columns: none;
+  --home-game-card-width: min(11rem, 85%);
+  display: flex;
   overflow-x: auto;
   padding-bottom: 4px;
   scroll-snap-type: x proximity;
 }
 
+.sf-prediction-card-grid--home > * {
+  flex: 2 0 var(--home-game-card-width);
+  min-width: 0;
+}
+
+.sf-prediction-card-grid--home > .sf-prediction-card--cta {
+  flex: 1 0 calc(var(--home-game-card-width) / 2);
+  overflow-wrap: anywhere;
+}
+
 @media (max-width: 720px) {
   .sf-prediction-card-grid--home {
-    grid-auto-columns: minmax(min(16rem, 85%), 1fr);
+    --home-game-card-width: min(16rem, 85%);
   }
 }
 
@@ -750,7 +759,6 @@ body.lato {
 
 .sf-prediction-card-cta-sub {
   margin-top: 10px;
-  padding-right: 34px;
   color: #59695e;
   font-size: 0.9rem;
 }
