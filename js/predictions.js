@@ -43,16 +43,21 @@
       estimated: 'Estimated lineup',
       unverified: 'T−75 check · lineup still estimated',
       dressed: 'T−75 dressed roster update',
+      final: 'Official dressed roster update',
     }[row.lineup_status];
     if (!label) return '';
+    const confirmed = row.lineup_status === 'final'
+      ? Object.keys((row.lineup_update || {}).skaters || {}).join(', ')
+      : '';
     const before = row.before_lineups;
     let detail = '';
-    if (row.lineup_status === 'dressed' && before) {
+    if ((row.lineup_status === 'dressed' || row.lineup_status === 'final') && before) {
       const delta = Number(before.home_change_pct_points);
       const signed = delta > 0 ? `+${delta.toFixed(1)}` : delta.toFixed(1);
       detail = `<div>${esc(row.home_team)} ${Number(before.home_win_prob).toFixed(1)}% (${esc(formatMoneyline(before.home_fair_moneyline))}) → ${Number(row.home_win_prob).toFixed(1)}% (${esc(formatMoneyline(row.home_fair_moneyline))}) · ${signed} pp</div>`;
     }
-    return `<div class="sf-prediction-card-sub">${label}${detail}</div>`;
+    const clubs = confirmed ? ` · ${esc(confirmed)}` : '';
+    return `<div class="sf-prediction-card-sub">${label}${clubs}${detail}</div>`;
   }
 
   function renderFairLines(row) {
