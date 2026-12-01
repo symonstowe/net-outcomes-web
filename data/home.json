@@ -4726,16 +4726,16 @@
       "home_team": "WSH",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-      "home_win_prob": 77.2,
-      "away_win_prob": 22.8,
+      "home_win_prob": 77.4,
+      "away_win_prob": 22.6,
       "probability_model": "game-model-v6/20262027/season-platt",
-      "ot_prob": 17.3,
-      "home_expected_goals": 3.82,
-      "away_expected_goals": 2.4,
+      "ot_prob": 17.8,
+      "home_expected_goals": 3.83,
+      "away_expected_goals": 2.39,
       "home_pp_minutes": 5.03,
       "away_pp_minutes": 4.91,
-      "simulated_home_pp_minutes": 5.64,
-      "simulated_away_pp_minutes": 5.81,
+      "simulated_home_pp_minutes": 5.63,
+      "simulated_away_pp_minutes": 5.82,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 2,
       "away_rest_days": 1,
@@ -4744,36 +4744,36 @@
       "home_travel_48h_km": 1142.3,
       "away_travel_48h_km": 633.4,
       "home_goalie_mix": "Thompson 96% (adj 0.914), Lindgren 2% (adj 1.092), Stevenson 2% (adj 1.010)",
-      "away_goalie_mix": "Merilainen 70% (adj 1.129), Lankinen 30% (adj 1.066)",
+      "away_goalie_mix": "Lankinen 96% (adj 1.066), Merilainen 4% (adj 1.129)",
       "home_goalie_mix_html": "<strong>Thompson 96% (adj 0.914)</strong>, Lindgren 2% (adj 1.092), Stevenson 2% (adj 1.010)",
-      "away_goalie_mix_html": "<strong>Merilainen 70% (adj 1.129)</strong>, Lankinen 30% (adj 1.066)",
-      "top_deciding_factors": "Team strength (+0.372); Skater quality (+0.282); Shot attempts (Corsi/Fenwick) (+0.179); Simulator (+0.160); Recent form (+0.079)",
-      "home_factor_pushes": "Team strength (+0.372); Skater quality (+0.282); Shot attempts (Corsi/Fenwick) (+0.179); Simulator (+0.160); Recent form (+0.079)",
+      "away_goalie_mix_html": "<strong>Lankinen 96% (adj 1.066)</strong>, Merilainen 4% (adj 1.129)",
+      "top_deciding_factors": "Team strength (+0.370); Skater quality (+0.283); Shot attempts (Corsi/Fenwick) (+0.180); Simulator (+0.159); Recent form (+0.079)",
+      "home_factor_pushes": "Team strength (+0.370); Skater quality (+0.283); Shot attempts (Corsi/Fenwick) (+0.180); Simulator (+0.159); Recent form (+0.079)",
       "away_factor_pushes": "",
       "top_deciding_factor_items": [
         {
           "label": "Team strength",
           "edge_team": "WSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-          "contribution": 0.372
+          "contribution": 0.37
         },
         {
           "label": "Skater quality",
           "edge_team": "WSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-          "contribution": 0.282
+          "contribution": 0.283
         },
         {
           "label": "Shot attempts (Corsi/Fenwick)",
           "edge_team": "WSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-          "contribution": 0.179
+          "contribution": 0.18
         },
         {
           "label": "Simulator",
           "edge_team": "WSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-          "contribution": 0.16
+          "contribution": 0.159
         },
         {
           "label": "Recent form",
@@ -4787,18 +4787,18 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 1, 2026 7:00 PM EST",
       "favorite_team": "WSH",
-      "favorite_win_prob": 77.2,
-      "confidence_edge": 54.5,
-      "home_fair_moneyline": -339,
-      "away_fair_moneyline": 339,
-      "forecast_as_of_utc": "2026-12-01T16:02:05.072886+00:00",
+      "favorite_win_prob": 77.4,
+      "confidence_edge": 54.7,
+      "home_fair_moneyline": -342,
+      "away_fair_moneyline": 342,
+      "forecast_as_of_utc": "2026-12-01T17:20:50.272644+00:00",
       "lineup_cutoff_utc": "2026-12-01T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
-        "Team strength (+0.372)",
-        "Skater quality (+0.282)",
-        "Shot attempts (Corsi/Fenwick) (+0.179)",
-        "Simulator (+0.160)",
+        "Team strength (+0.370)",
+        "Skater quality (+0.283)",
+        "Shot attempts (Corsi/Fenwick) (+0.180)",
+        "Simulator (+0.159)",
         "Recent form (+0.079)"
       ],
       "top_factor_items": [
@@ -4806,25 +4806,25 @@
           "label": "Team strength",
           "edge_team": "WSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-          "contribution": 0.372
+          "contribution": 0.37
         },
         {
           "label": "Skater quality",
           "edge_team": "WSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-          "contribution": 0.282
+          "contribution": 0.283
         },
         {
           "label": "Shot attempts (Corsi/Fenwick)",
           "edge_team": "WSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-          "contribution": 0.179
+          "contribution": 0.18
         },
         {
           "label": "Simulator",
           "edge_team": "WSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-          "contribution": 0.16
+          "contribution": 0.159
         },
         {
           "label": "Recent form",
@@ -4961,13 +4961,13 @@
       "home_win_prob": 45.3,
       "away_win_prob": 54.7,
       "probability_model": "game-model-v6/20262027/season-platt",
-      "ot_prob": 21.2,
+      "ot_prob": 21.5,
       "home_expected_goals": 2.69,
-      "away_expected_goals": 3.2,
-      "home_pp_minutes": 4.99,
-      "away_pp_minutes": 4.89,
+      "away_expected_goals": 3.21,
+      "home_pp_minutes": 5.01,
+      "away_pp_minutes": 4.93,
       "simulated_home_pp_minutes": 5.78,
-      "simulated_away_pp_minutes": 5.56,
+      "simulated_away_pp_minutes": 5.59,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 1,
       "away_rest_days": 2,
@@ -4975,13 +4975,13 @@
       "away_rest_hours": 71.0,
       "home_travel_48h_km": 0.0,
       "away_travel_48h_km": 2842.1,
-      "home_goalie_mix": "Swayman 91% (adj 0.941), DiPietro 9% (adj 0.805)",
+      "home_goalie_mix": "Swayman 96% (adj 0.941), DiPietro 4% (adj 0.805)",
       "away_goalie_mix": "Blackwood 79% (adj 0.941), Wedgewood 21% (adj 0.920)",
-      "home_goalie_mix_html": "<strong>Swayman 91% (adj 0.941)</strong>, DiPietro 9% (adj 0.805)",
+      "home_goalie_mix_html": "<strong>Swayman 96% (adj 0.941)</strong>, DiPietro 4% (adj 0.805)",
       "away_goalie_mix_html": "<strong>Blackwood 79% (adj 0.941)</strong>, Wedgewood 21% (adj 0.920)",
-      "top_deciding_factors": "Skater quality (-0.102); Simulator (-0.069); Team strength (-0.037); Lineup & availability (-0.031); Recent form (-0.018)",
+      "top_deciding_factors": "Skater quality (-0.102); Simulator (-0.067); Team strength (-0.038); Lineup & availability (-0.031); Recent form (-0.018)",
       "home_factor_pushes": "Season & series context (+0.014); Special teams & discipline (+0.013); Rest & travel (+0.009); Shot attempts (Corsi/Fenwick) (+0.007); Standings & motivation (+0.002)",
-      "away_factor_pushes": "Skater quality (-0.102); Simulator (-0.069); Team strength (-0.037); Lineup & availability (-0.031); Recent form (-0.018)",
+      "away_factor_pushes": "Skater quality (-0.102); Simulator (-0.067); Team strength (-0.038); Lineup & availability (-0.031); Recent form (-0.018)",
       "top_deciding_factor_items": [
         {
           "label": "Skater quality",
@@ -4993,13 +4993,13 @@
           "label": "Simulator",
           "edge_team": "COL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.069
+          "contribution": -0.067
         },
         {
           "label": "Team strength",
           "edge_team": "COL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.037
+          "contribution": -0.038
         },
         {
           "label": "Lineup & availability",
@@ -5020,16 +5020,16 @@
       "start_time_label": "Dec 1, 2026 8:00 PM EST",
       "favorite_team": "COL",
       "favorite_win_prob": 54.7,
-      "confidence_edge": 9.5,
+      "confidence_edge": 9.4,
       "home_fair_moneyline": 121,
       "away_fair_moneyline": -121,
-      "forecast_as_of_utc": "2026-12-01T15:31:32.038049+00:00",
+      "forecast_as_of_utc": "2026-12-01T17:23:52.501267+00:00",
       "lineup_cutoff_utc": "2026-12-01T23:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
         "Skater quality (-0.102)",
-        "Simulator (-0.069)",
-        "Team strength (-0.037)",
+        "Simulator (-0.067)",
+        "Team strength (-0.038)",
         "Lineup & availability (-0.031)",
         "Recent form (-0.018)"
       ],
@@ -5044,13 +5044,13 @@
           "label": "Simulator",
           "edge_team": "COL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.069
+          "contribution": -0.067
         },
         {
           "label": "Team strength",
           "edge_team": "COL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.037
+          "contribution": -0.038
         },
         {
           "label": "Lineup & availability",
