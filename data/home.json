@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01 11:46 UTC",
-  "last_updated_utc": "2026-12-01 11:46 UTC",
-  "last_updated_iso": "2026-12-01T11:46:06.761977+00:00",
+  "generated_at": "2026-12-01 13:58 UTC",
+  "last_updated_utc": "2026-12-01 13:58 UTC",
+  "last_updated_iso": "2026-12-01T13:58:11.341027+00:00",
   "season_label": "2026-2027",
   "model_performance": {
     "lookback_days": 30,
@@ -387,7 +387,7 @@
   ],
   "playoff_bracket": {
     "playoffs": {
-      "built_at": "2026-12-01T11:28:06.858751+00:00",
+      "built_at": "2026-12-01T13:50:11.224518+00:00",
       "season": 20262027,
       "season_year": 2027,
       "mode": "in_season",
@@ -4599,7 +4599,7 @@
       "confidence_edge": 23.0,
       "home_fair_moneyline": -160,
       "away_fair_moneyline": 160,
-      "forecast_as_of_utc": "2026-12-01T11:21:56.964693+00:00",
+      "forecast_as_of_utc": "2026-12-01T13:46:46.992236+00:00",
       "lineup_cutoff_utc": "2026-12-01T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4715,7 +4715,7 @@
       "confidence_edge": 39.8,
       "home_fair_moneyline": -233,
       "away_fair_moneyline": 233,
-      "forecast_as_of_utc": "2026-12-01T11:21:56.964693+00:00",
+      "forecast_as_of_utc": "2026-12-01T13:46:46.992236+00:00",
       "lineup_cutoff_utc": "2026-12-01T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4766,16 +4766,16 @@
       "home_team": "NYI",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-      "home_win_prob": 43.5,
-      "away_win_prob": 56.5,
+      "home_win_prob": 43.4,
+      "away_win_prob": 56.6,
       "probability_model": "game-model-v6/20262027/season-platt",
-      "ot_prob": 20.0,
+      "ot_prob": 21.1,
       "home_expected_goals": 2.89,
-      "away_expected_goals": 3.09,
+      "away_expected_goals": 3.1,
       "home_pp_minutes": 5.05,
       "away_pp_minutes": 4.86,
-      "simulated_home_pp_minutes": 5.76,
-      "simulated_away_pp_minutes": 5.55,
+      "simulated_home_pp_minutes": 5.77,
+      "simulated_away_pp_minutes": 5.49,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 2,
       "away_rest_days": 2,
@@ -4787,15 +4787,15 @@
       "away_goalie_mix": "Markstrom 82% (adj 1.020), Schmid 18% (adj 0.990)",
       "home_goalie_mix_html": "<strong>Sorokin 83% (adj 0.870)</strong>, Varlamov 17% (adj 0.971)",
       "away_goalie_mix_html": "<strong>Markstrom 82% (adj 1.020)</strong>, Schmid 18% (adj 0.990)",
-      "top_deciding_factors": "Skater quality (-0.111); Special teams & discipline (-0.085); Recent form (-0.038); Shot attempts (Corsi/Fenwick) (-0.036); Simulator (-0.025)",
-      "home_factor_pushes": "Season & series context (+0.014); Goaltending (+0.012); Rest & travel (+0.009); Team strength (+0.003)",
-      "away_factor_pushes": "Skater quality (-0.111); Special teams & discipline (-0.085); Recent form (-0.038); Shot attempts (Corsi/Fenwick) (-0.036); Simulator (-0.025)",
+      "top_deciding_factors": "Skater quality (-0.112); Special teams & discipline (-0.085); Recent form (-0.038); Shot attempts (Corsi/Fenwick) (-0.036); Simulator (-0.027)",
+      "home_factor_pushes": "Season & series context (+0.014); Goaltending (+0.012); Rest & travel (+0.009); Team strength (+0.000)",
+      "away_factor_pushes": "Skater quality (-0.112); Special teams & discipline (-0.085); Recent form (-0.038); Shot attempts (Corsi/Fenwick) (-0.036); Simulator (-0.027)",
       "top_deciding_factor_items": [
         {
           "label": "Skater quality",
           "edge_team": "FLA",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-          "contribution": -0.111
+          "contribution": -0.112
         },
         {
           "label": "Special teams & discipline",
@@ -4819,7 +4819,7 @@
           "label": "Simulator",
           "edge_team": "FLA",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-          "contribution": -0.025
+          "contribution": -0.027
         }
       ],
       "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
@@ -4827,26 +4827,26 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 1, 2026 7:00 PM EST",
       "favorite_team": "FLA",
-      "favorite_win_prob": 56.5,
-      "confidence_edge": 13.0,
-      "home_fair_moneyline": 130,
-      "away_fair_moneyline": -130,
-      "forecast_as_of_utc": "2026-12-01T11:21:56.964693+00:00",
+      "favorite_win_prob": 56.6,
+      "confidence_edge": 13.3,
+      "home_fair_moneyline": 131,
+      "away_fair_moneyline": -131,
+      "forecast_as_of_utc": "2026-12-01T13:46:46.992236+00:00",
       "lineup_cutoff_utc": "2026-12-01T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
-        "Skater quality (-0.111)",
+        "Skater quality (-0.112)",
         "Special teams & discipline (-0.085)",
         "Recent form (-0.038)",
         "Shot attempts (Corsi/Fenwick) (-0.036)",
-        "Simulator (-0.025)"
+        "Simulator (-0.027)"
       ],
       "top_factor_items": [
         {
           "label": "Skater quality",
           "edge_team": "FLA",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-          "contribution": -0.111
+          "contribution": -0.112
         },
         {
           "label": "Special teams & discipline",
@@ -4870,7 +4870,7 @@
           "label": "Simulator",
           "edge_team": "FLA",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-          "contribution": -0.025
+          "contribution": -0.027
         }
       ]
     },
@@ -4947,7 +4947,7 @@
       "confidence_edge": 54.4,
       "home_fair_moneyline": -339,
       "away_fair_moneyline": 339,
-      "forecast_as_of_utc": "2026-12-01T11:21:56.964693+00:00",
+      "forecast_as_of_utc": "2026-12-01T13:46:46.992236+00:00",
       "lineup_cutoff_utc": "2026-12-01T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5063,7 +5063,7 @@
       "confidence_edge": 9.4,
       "home_fair_moneyline": 121,
       "away_fair_moneyline": -121,
-      "forecast_as_of_utc": "2026-12-01T11:21:56.964693+00:00",
+      "forecast_as_of_utc": "2026-12-01T13:46:46.992236+00:00",
       "lineup_cutoff_utc": "2026-12-01T23:15:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5179,7 +5179,7 @@
       "confidence_edge": 12.1,
       "home_fair_moneyline": -127,
       "away_fair_moneyline": 127,
-      "forecast_as_of_utc": "2026-12-01T11:21:56.964693+00:00",
+      "forecast_as_of_utc": "2026-12-01T13:46:46.992236+00:00",
       "lineup_cutoff_utc": "2026-12-01T23:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5295,7 +5295,7 @@
       "confidence_edge": 19.2,
       "home_fair_moneyline": 147,
       "away_fair_moneyline": -147,
-      "forecast_as_of_utc": "2026-12-01T11:21:56.964693+00:00",
+      "forecast_as_of_utc": "2026-12-01T13:46:46.992236+00:00",
       "lineup_cutoff_utc": "2026-12-02T01:25:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5411,7 +5411,7 @@
       "confidence_edge": 26.2,
       "home_fair_moneyline": 171,
       "away_fair_moneyline": -171,
-      "forecast_as_of_utc": "2026-12-01T11:21:56.964693+00:00",
+      "forecast_as_of_utc": "2026-12-01T13:46:46.992236+00:00",
       "lineup_cutoff_utc": "2026-12-02T01:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5527,7 +5527,7 @@
       "confidence_edge": 14.6,
       "home_fair_moneyline": 134,
       "away_fair_moneyline": -134,
-      "forecast_as_of_utc": "2026-12-01T11:21:56.964693+00:00",
+      "forecast_as_of_utc": "2026-12-01T13:46:46.992236+00:00",
       "lineup_cutoff_utc": "2026-12-02T01:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5928,7 +5928,7 @@
     }
   ],
   "prediction_window": {
-    "start_utc": "2026-12-01T11:00:00+00:00",
-    "end_utc": "2026-12-03T11:00:00+00:00"
+    "start_utc": "2026-12-01T13:00:00+00:00",
+    "end_utc": "2026-12-03T13:00:00+00:00"
   }
 }
