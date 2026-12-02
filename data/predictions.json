@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02 16:26 UTC",
-  "last_updated_utc": "2026-12-02 16:26 UTC",
-  "last_updated_iso": "2026-12-02T16:26:39.235056+00:00",
+  "generated_at": "2026-12-02 23:31 UTC",
+  "last_updated_utc": "2026-12-02 23:31 UTC",
+  "last_updated_iso": "2026-12-02T23:31:27.409518+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -997,13 +997,13 @@
         "home_win_prob": 49.9,
         "away_win_prob": 50.1,
         "probability_model": "game-model-v6/20262027/season-platt",
-        "ot_prob": 21.5,
+        "ot_prob": 22.7,
         "home_expected_goals": 2.95,
         "away_expected_goals": 2.9,
         "home_pp_minutes": 5.01,
         "away_pp_minutes": 4.89,
-        "simulated_home_pp_minutes": 5.68,
-        "simulated_away_pp_minutes": 5.6,
+        "simulated_home_pp_minutes": 5.71,
+        "simulated_away_pp_minutes": 5.61,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 1,
         "away_rest_days": 3,
@@ -1015,8 +1015,8 @@
         "away_goalie_mix": "Vasilevskiy 90% (adj 0.865), Hildeby 10% (adj 1.013)",
         "home_goalie_mix_html": "<strong>Fowler 96% (adj 0.886)</strong>, Dobes 4% (adj 1.006)",
         "away_goalie_mix_html": "<strong>Vasilevskiy 90% (adj 0.865)</strong>, Hildeby 10% (adj 1.013)",
-        "top_deciding_factors": "Lineup & availability (+0.036); Shot attempts (Corsi/Fenwick) (-0.032); Simulator (+0.031); Special teams & discipline (-0.026); Rest & travel (-0.019)",
-        "home_factor_pushes": "Lineup & availability (+0.036); Simulator (+0.031); Season & series context (+0.014); Skater quality (+0.003); Goaltending (+0.003)",
+        "top_deciding_factors": "Lineup & availability (+0.036); Shot attempts (Corsi/Fenwick) (-0.032); Simulator (+0.030); Special teams & discipline (-0.026); Rest & travel (-0.019)",
+        "home_factor_pushes": "Lineup & availability (+0.036); Simulator (+0.030); Season & series context (+0.014); Skater quality (+0.003); Goaltending (+0.003)",
         "away_factor_pushes": "Shot attempts (Corsi/Fenwick) (-0.032); Special teams & discipline (-0.026); Rest & travel (-0.019); Recent form (-0.018); Team strength (-0.010)",
         "top_deciding_factor_items": [
           {
@@ -1035,7 +1035,7 @@
             "label": "Simulator",
             "edge_team": "MTL",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-            "contribution": 0.031
+            "contribution": 0.03
           },
           {
             "label": "Special teams & discipline",
@@ -1059,9 +1059,18 @@
         "confidence_edge": 0.2,
         "home_fair_moneyline": 100,
         "away_fair_moneyline": -100,
-        "forecast_as_of_utc": "2026-12-02T16:26:39.235056+00:00",
+        "forecast_as_of_utc": "2026-12-02T23:31:27.409518+00:00",
         "lineup_cutoff_utc": "2026-12-02T23:15:00+00:00",
-        "lineup_status": "estimated"
+        "lineup_status": "unverified",
+        "before_lineups": {
+          "forecast_as_of_utc": "2026-12-02T16:26:39.235056+00:00",
+          "home_win_prob": 49.9,
+          "away_win_prob": 50.1,
+          "home_fair_moneyline": 100,
+          "away_fair_moneyline": -100,
+          "home_change_pct_points": -0.02
+        },
+        "lineup_checked_at_utc": "2026-12-02T23:31:27.409518+00:00"
       },
       {
         "game_id": 2026020446,
