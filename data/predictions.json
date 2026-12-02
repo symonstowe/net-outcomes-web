@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02 00:58 UTC",
-  "last_updated_utc": "2026-12-02 00:58 UTC",
-  "last_updated_iso": "2026-12-02T00:58:44.744717+00:00",
+  "generated_at": "2026-12-02 01:27 UTC",
+  "last_updated_utc": "2026-12-02 01:27 UTC",
+  "last_updated_iso": "2026-12-02T01:27:16.603380+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -672,13 +672,13 @@
         "home_win_prob": 40.4,
         "away_win_prob": 59.6,
         "probability_model": "game-model-v6/20262027/season-platt",
-        "ot_prob": 19.6,
+        "ot_prob": 21.1,
         "home_expected_goals": 2.78,
         "away_expected_goals": 3.12,
         "home_pp_minutes": 5.13,
-        "away_pp_minutes": 4.64,
-        "simulated_home_pp_minutes": 5.81,
-        "simulated_away_pp_minutes": 5.31,
+        "away_pp_minutes": 4.65,
+        "simulated_home_pp_minutes": 5.78,
+        "simulated_away_pp_minutes": 5.36,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 2,
         "away_rest_days": 2,
@@ -734,9 +734,18 @@
         "confidence_edge": 19.2,
         "home_fair_moneyline": 147,
         "away_fair_moneyline": -147,
-        "forecast_as_of_utc": "2026-12-01T21:07:30.954060+00:00",
+        "forecast_as_of_utc": "2026-12-02T01:27:16.603380+00:00",
         "lineup_cutoff_utc": "2026-12-02T01:25:00+00:00",
-        "lineup_status": "estimated"
+        "lineup_status": "unverified",
+        "before_lineups": {
+          "forecast_as_of_utc": "2026-12-01T21:07:30.954060+00:00",
+          "home_win_prob": 40.4,
+          "away_win_prob": 59.6,
+          "home_fair_moneyline": 148,
+          "away_fair_moneyline": -148,
+          "home_change_pct_points": 0.02
+        },
+        "lineup_checked_at_utc": "2026-12-02T01:27:16.603380+00:00"
       },
       {
         "game_id": 2026020443,
