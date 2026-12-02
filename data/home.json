@@ -5080,16 +5080,16 @@
       "home_team": "BOS",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-      "home_win_prob": 45.3,
-      "away_win_prob": 54.7,
+      "home_win_prob": 45.7,
+      "away_win_prob": 54.3,
       "probability_model": "game-model-v6/20262027/season-platt",
-      "ot_prob": 21.2,
-      "home_expected_goals": 2.69,
-      "away_expected_goals": 3.21,
+      "ot_prob": 21.6,
+      "home_expected_goals": 2.71,
+      "away_expected_goals": 3.16,
       "home_pp_minutes": 5.01,
-      "away_pp_minutes": 4.93,
-      "simulated_home_pp_minutes": 5.82,
-      "simulated_away_pp_minutes": 5.54,
+      "away_pp_minutes": 4.92,
+      "simulated_home_pp_minutes": 5.73,
+      "simulated_away_pp_minutes": 5.53,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 1,
       "away_rest_days": 2,
@@ -5101,99 +5101,124 @@
       "away_goalie_mix": "Blackwood 96% (adj 0.941), Wedgewood 4% (adj 0.920)",
       "home_goalie_mix_html": "<strong>Swayman 96% (adj 0.941)</strong>, DiPietro 4% (adj 0.805)",
       "away_goalie_mix_html": "<strong>Blackwood 96% (adj 0.941)</strong>, Wedgewood 4% (adj 0.920)",
-      "top_deciding_factors": "Skater quality (-0.103); Simulator (-0.064); Team strength (-0.038); Lineup & availability (-0.031); Recent form (-0.018)",
-      "home_factor_pushes": "Season & series context (+0.014); Special teams & discipline (+0.013); Rest & travel (+0.010); Shot attempts (Corsi/Fenwick) (+0.007); Standings & motivation (+0.002)",
-      "away_factor_pushes": "Skater quality (-0.103); Simulator (-0.064); Team strength (-0.038); Lineup & availability (-0.031); Recent form (-0.018)",
+      "top_deciding_factors": "Skater quality (-0.099); Simulator (-0.047); Recent form (-0.026); Lineup & availability (-0.024); Team strength (-0.022)",
+      "home_factor_pushes": "Season & series context (+0.014); Rest & travel (+0.011); Shot attempts (Corsi/Fenwick) (+0.003); Standings & motivation (+0.000)",
+      "away_factor_pushes": "Skater quality (-0.099); Simulator (-0.047); Recent form (-0.026); Lineup & availability (-0.024); Team strength (-0.022)",
       "top_deciding_factor_items": [
         {
           "label": "Skater quality",
           "edge_team": "COL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.103
+          "contribution": -0.099
         },
         {
           "label": "Simulator",
           "edge_team": "COL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.064
-        },
-        {
-          "label": "Team strength",
-          "edge_team": "COL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.038
-        },
-        {
-          "label": "Lineup & availability",
-          "edge_team": "COL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.031
+          "contribution": -0.047
         },
         {
           "label": "Recent form",
           "edge_team": "COL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.018
+          "contribution": -0.026
+        },
+        {
+          "label": "Lineup & availability",
+          "edge_team": "COL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+          "contribution": -0.024
+        },
+        {
+          "label": "Team strength",
+          "edge_team": "COL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+          "contribution": -0.022
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
       "venue_timezone": "US/Eastern",
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 1, 2026 8:00 PM EST",
       "favorite_team": "COL",
-      "favorite_win_prob": 54.7,
-      "confidence_edge": 9.3,
-      "home_fair_moneyline": 121,
-      "away_fair_moneyline": -121,
-      "forecast_as_of_utc": "2026-12-01T23:47:11.514842+00:00",
+      "favorite_win_prob": 54.3,
+      "confidence_edge": 8.5,
+      "home_fair_moneyline": 119,
+      "away_fair_moneyline": -119,
+      "forecast_as_of_utc": "2026-12-02T00:58:44.744717+00:00",
       "lineup_cutoff_utc": "2026-12-01T23:45:00+00:00",
-      "lineup_status": "unverified",
+      "lineup_status": "final",
+      "lineup_update": {
+        "cutoff_utc": "2026-12-02T00:58:44.744717+00:00",
+        "evidence_utc": "2026-12-02T00:56:21.615903+00:00",
+        "skaters": {
+          "COL": {
+            "in": [
+              8482953
+            ],
+            "out": [
+              8480039
+            ]
+          },
+          "BOS": {
+            "in": [
+              8481219,
+              8482213,
+              8485395
+            ],
+            "out": [
+              8477365,
+              8477496,
+              8477956
+            ]
+          }
+        }
+      },
       "before_lineups": {
         "forecast_as_of_utc": "2026-12-01T21:07:30.954060+00:00",
         "home_win_prob": 45.3,
         "away_win_prob": 54.7,
         "home_fair_moneyline": 121,
         "away_fair_moneyline": -121,
-        "home_change_pct_points": 0.03
+        "home_change_pct_points": 0.43
       },
-      "lineup_checked_at_utc": "2026-12-01T23:47:11.514842+00:00",
       "top_factors": [
-        "Skater quality (-0.103)",
-        "Simulator (-0.064)",
-        "Team strength (-0.038)",
-        "Lineup & availability (-0.031)",
-        "Recent form (-0.018)"
+        "Skater quality (-0.099)",
+        "Simulator (-0.047)",
+        "Recent form (-0.026)",
+        "Lineup & availability (-0.024)",
+        "Team strength (-0.022)"
       ],
       "top_factor_items": [
         {
           "label": "Skater quality",
           "edge_team": "COL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.103
+          "contribution": -0.099
         },
         {
           "label": "Simulator",
           "edge_team": "COL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.064
-        },
-        {
-          "label": "Team strength",
-          "edge_team": "COL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.038
-        },
-        {
-          "label": "Lineup & availability",
-          "edge_team": "COL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.031
+          "contribution": -0.047
         },
         {
           "label": "Recent form",
           "edge_team": "COL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-          "contribution": -0.018
+          "contribution": -0.026
+        },
+        {
+          "label": "Lineup & availability",
+          "edge_team": "COL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+          "contribution": -0.024
+        },
+        {
+          "label": "Team strength",
+          "edge_team": "COL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
+          "contribution": -0.022
         }
       ]
     },
@@ -5205,16 +5230,16 @@
       "home_team": "EDM",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-      "home_win_prob": 56.2,
-      "away_win_prob": 43.8,
+      "home_win_prob": 56.7,
+      "away_win_prob": 43.3,
       "probability_model": "game-model-v6/20262027/season-platt",
-      "ot_prob": 21.6,
-      "home_expected_goals": 3.13,
-      "away_expected_goals": 2.92,
-      "home_pp_minutes": 5.11,
-      "away_pp_minutes": 4.92,
-      "simulated_home_pp_minutes": 5.71,
-      "simulated_away_pp_minutes": 5.68,
+      "ot_prob": 20.0,
+      "home_expected_goals": 3.19,
+      "away_expected_goals": 2.87,
+      "home_pp_minutes": 5.07,
+      "away_pp_minutes": 4.87,
+      "simulated_home_pp_minutes": 5.63,
+      "simulated_away_pp_minutes": 5.71,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 2,
       "away_rest_days": 3,
@@ -5223,102 +5248,127 @@
       "home_travel_48h_km": 907.0,
       "away_travel_48h_km": 2790.5,
       "home_goalie_mix": "Levi 96% (adj 1.127), Jarry 4% (adj 1.072)",
-      "away_goalie_mix": "Lyon 54% (adj 0.927), Luukkonen 24% (adj 1.017), Ellis 22% (adj 1.048)",
+      "away_goalie_mix": "Lyon 71% (adj 0.927), Ellis 29% (adj 1.048)",
       "home_goalie_mix_html": "<strong>Levi 96% (adj 1.127)</strong>, Jarry 4% (adj 1.072)",
-      "away_goalie_mix_html": "<strong>Lyon 54% (adj 0.927)</strong>, Luukkonen 24% (adj 1.017), Ellis 22% (adj 1.048)",
-      "top_deciding_factors": "Special teams & discipline (+0.074); Team strength (+0.055); Simulator (+0.043); Lineup & availability (+0.032); Skater quality (+0.030)",
-      "home_factor_pushes": "Special teams & discipline (+0.074); Team strength (+0.055); Simulator (+0.043); Lineup & availability (+0.032); Skater quality (+0.030)",
-      "away_factor_pushes": "Recent form (-0.017); Shot attempts (Corsi/Fenwick) (-0.013); Rest & travel (-0.001)",
+      "away_goalie_mix_html": "<strong>Lyon 71% (adj 0.927)</strong>, Ellis 29% (adj 1.048)",
+      "top_deciding_factors": "Team strength (+0.072); Special teams & discipline (+0.064); Simulator (+0.048); Lineup & availability (+0.041); Skater quality (+0.024)",
+      "home_factor_pushes": "Team strength (+0.072); Special teams & discipline (+0.064); Simulator (+0.048); Lineup & availability (+0.041); Skater quality (+0.024)",
+      "away_factor_pushes": "Recent form (-0.014); Shot attempts (Corsi/Fenwick) (-0.013); Rest & travel (-0.001)",
       "top_deciding_factor_items": [
-        {
-          "label": "Special teams & discipline",
-          "edge_team": "EDM",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-          "contribution": 0.074
-        },
         {
           "label": "Team strength",
           "edge_team": "EDM",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-          "contribution": 0.055
+          "contribution": 0.072
+        },
+        {
+          "label": "Special teams & discipline",
+          "edge_team": "EDM",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+          "contribution": 0.064
         },
         {
           "label": "Simulator",
           "edge_team": "EDM",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-          "contribution": 0.043
+          "contribution": 0.048
         },
         {
           "label": "Lineup & availability",
           "edge_team": "EDM",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-          "contribution": 0.032
+          "contribution": 0.041
         },
         {
           "label": "Skater quality",
           "edge_team": "EDM",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-          "contribution": 0.03
+          "contribution": 0.024
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
       "venue_timezone": "America/Edmonton",
       "venue_utc_offset": "-06:00",
       "start_time_label": "Dec 1, 2026 7:00 PM CST",
       "favorite_team": "EDM",
-      "favorite_win_prob": 56.2,
-      "confidence_edge": 12.3,
-      "home_fair_moneyline": -128,
-      "away_fair_moneyline": 128,
-      "forecast_as_of_utc": "2026-12-01T23:47:11.514842+00:00",
+      "favorite_win_prob": 56.7,
+      "confidence_edge": 13.3,
+      "home_fair_moneyline": -131,
+      "away_fair_moneyline": 131,
+      "forecast_as_of_utc": "2026-12-02T00:51:18.248959+00:00",
       "lineup_cutoff_utc": "2026-12-01T23:45:00+00:00",
-      "lineup_status": "unverified",
+      "lineup_status": "final",
+      "lineup_update": {
+        "cutoff_utc": "2026-12-02T00:51:18.248959+00:00",
+        "evidence_utc": "2026-12-02T00:43:22.568592+00:00",
+        "skaters": {
+          "EDM": {
+            "in": [
+              8478013,
+              8483455
+            ],
+            "out": [
+              8477450,
+              8479368
+            ]
+          },
+          "BUF": {
+            "in": [
+              8479941,
+              8484797
+            ],
+            "out": [
+              8483500,
+              8484145
+            ]
+          }
+        }
+      },
       "before_lineups": {
         "forecast_as_of_utc": "2026-12-01T15:31:32.038049+00:00",
         "home_win_prob": 56.2,
         "away_win_prob": 43.8,
         "home_fair_moneyline": -128,
         "away_fair_moneyline": 128,
-        "home_change_pct_points": -0.03
+        "home_change_pct_points": 0.46
       },
-      "lineup_checked_at_utc": "2026-12-01T23:47:11.514842+00:00",
       "top_factors": [
-        "Special teams & discipline (+0.074)",
-        "Team strength (+0.055)",
-        "Simulator (+0.043)",
-        "Lineup & availability (+0.032)",
-        "Skater quality (+0.030)"
+        "Team strength (+0.072)",
+        "Special teams & discipline (+0.064)",
+        "Simulator (+0.048)",
+        "Lineup & availability (+0.041)",
+        "Skater quality (+0.024)"
       ],
       "top_factor_items": [
-        {
-          "label": "Special teams & discipline",
-          "edge_team": "EDM",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-          "contribution": 0.074
-        },
         {
           "label": "Team strength",
           "edge_team": "EDM",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-          "contribution": 0.055
+          "contribution": 0.072
+        },
+        {
+          "label": "Special teams & discipline",
+          "edge_team": "EDM",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
+          "contribution": 0.064
         },
         {
           "label": "Simulator",
           "edge_team": "EDM",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-          "contribution": 0.043
+          "contribution": 0.048
         },
         {
           "label": "Lineup & availability",
           "edge_team": "EDM",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-          "contribution": 0.032
+          "contribution": 0.041
         },
         {
           "label": "Skater quality",
           "edge_team": "EDM",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-          "contribution": 0.03
+          "contribution": 0.024
         }
       ]
     },
