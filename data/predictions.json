@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02 13:03 UTC",
-  "last_updated_utc": "2026-12-02 13:03 UTC",
-  "last_updated_iso": "2026-12-02T13:03:21.735588+00:00",
+  "generated_at": "2026-12-02 16:26 UTC",
+  "last_updated_utc": "2026-12-02 16:26 UTC",
+  "last_updated_iso": "2026-12-02T16:26:39.235056+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -994,16 +994,16 @@
         "home_team": "MTL",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-        "home_win_prob": 49.5,
-        "away_win_prob": 50.5,
+        "home_win_prob": 49.9,
+        "away_win_prob": 50.1,
         "probability_model": "game-model-v6/20262027/season-platt",
-        "ot_prob": 21.9,
-        "home_expected_goals": 2.96,
-        "away_expected_goals": 2.91,
+        "ot_prob": 21.5,
+        "home_expected_goals": 2.95,
+        "away_expected_goals": 2.9,
         "home_pp_minutes": 5.01,
         "away_pp_minutes": 4.89,
-        "simulated_home_pp_minutes": 5.72,
-        "simulated_away_pp_minutes": 5.61,
+        "simulated_home_pp_minutes": 5.68,
+        "simulated_away_pp_minutes": 5.6,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 1,
         "away_rest_days": 3,
@@ -1011,13 +1011,13 @@
         "away_rest_hours": 97.5,
         "home_travel_48h_km": 3716.2,
         "away_travel_48h_km": 2232.8,
-        "home_goalie_mix": "Dobes 54% (adj 1.006), Fowler 46% (adj 0.886)",
+        "home_goalie_mix": "Fowler 96% (adj 0.886), Dobes 4% (adj 1.006)",
         "away_goalie_mix": "Vasilevskiy 90% (adj 0.865), Hildeby 10% (adj 1.013)",
-        "home_goalie_mix_html": "<strong>Dobes 54% (adj 1.006)</strong>, Fowler 46% (adj 0.886)",
+        "home_goalie_mix_html": "<strong>Fowler 96% (adj 0.886)</strong>, Dobes 4% (adj 1.006)",
         "away_goalie_mix_html": "<strong>Vasilevskiy 90% (adj 0.865)</strong>, Hildeby 10% (adj 1.013)",
-        "top_deciding_factors": "Lineup & availability (+0.036); Shot attempts (Corsi/Fenwick) (-0.033); Simulator (+0.027); Special teams & discipline (-0.026); Rest & travel (-0.020)",
-        "home_factor_pushes": "Lineup & availability (+0.036); Simulator (+0.027); Season & series context (+0.014); Skater quality (+0.003)",
-        "away_factor_pushes": "Shot attempts (Corsi/Fenwick) (-0.033); Special teams & discipline (-0.026); Rest & travel (-0.020); Recent form (-0.018); Team strength (-0.013)",
+        "top_deciding_factors": "Lineup & availability (+0.036); Shot attempts (Corsi/Fenwick) (-0.032); Simulator (+0.031); Special teams & discipline (-0.026); Rest & travel (-0.019)",
+        "home_factor_pushes": "Lineup & availability (+0.036); Simulator (+0.031); Season & series context (+0.014); Skater quality (+0.003); Goaltending (+0.003)",
+        "away_factor_pushes": "Shot attempts (Corsi/Fenwick) (-0.032); Special teams & discipline (-0.026); Rest & travel (-0.019); Recent form (-0.018); Team strength (-0.010)",
         "top_deciding_factor_items": [
           {
             "label": "Lineup & availability",
@@ -1029,13 +1029,13 @@
             "label": "Shot attempts (Corsi/Fenwick)",
             "edge_team": "TBL",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-            "contribution": -0.033
+            "contribution": -0.032
           },
           {
             "label": "Simulator",
             "edge_team": "MTL",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-            "contribution": 0.027
+            "contribution": 0.031
           },
           {
             "label": "Special teams & discipline",
@@ -1047,7 +1047,7 @@
             "label": "Rest & travel",
             "edge_team": "TBL",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-            "contribution": -0.02
+            "contribution": -0.019
           }
         ],
         "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/TBL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/TBL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/TBL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
@@ -1055,11 +1055,11 @@
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 2, 2026 7:30 PM EST",
         "favorite_team": "TBL",
-        "favorite_win_prob": 50.5,
-        "confidence_edge": 1.0,
-        "home_fair_moneyline": 102,
-        "away_fair_moneyline": -102,
-        "forecast_as_of_utc": "2026-12-02T11:08:03.732377+00:00",
+        "favorite_win_prob": 50.1,
+        "confidence_edge": 0.2,
+        "home_fair_moneyline": 100,
+        "away_fair_moneyline": -100,
+        "forecast_as_of_utc": "2026-12-02T16:26:39.235056+00:00",
         "lineup_cutoff_utc": "2026-12-02T23:15:00+00:00",
         "lineup_status": "estimated"
       },
