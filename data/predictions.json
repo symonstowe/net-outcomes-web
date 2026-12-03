@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-03 00:54 UTC",
-  "last_updated_utc": "2026-12-03 00:54 UTC",
-  "last_updated_iso": "2026-12-03T00:54:34.788005+00:00",
+  "generated_at": "2026-12-03 01:16 UTC",
+  "last_updated_utc": "2026-12-03 01:16 UTC",
+  "last_updated_iso": "2026-12-03T01:16:29.110622+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -1273,9 +1273,18 @@
         "confidence_edge": 4.8,
         "home_fair_moneyline": -110,
         "away_fair_moneyline": 110,
-        "forecast_as_of_utc": "2026-12-02T11:08:03.732377+00:00",
+        "forecast_as_of_utc": "2026-12-03T01:16:29.110622+00:00",
         "lineup_cutoff_utc": "2026-12-03T01:15:00+00:00",
-        "lineup_status": "estimated"
+        "lineup_status": "unverified",
+        "before_lineups": {
+          "forecast_as_of_utc": "2026-12-02T11:08:03.732377+00:00",
+          "home_win_prob": 52.4,
+          "away_win_prob": 47.6,
+          "home_fair_moneyline": -110,
+          "away_fair_moneyline": 110,
+          "home_change_pct_points": -0.02
+        },
+        "lineup_checked_at_utc": "2026-12-03T01:16:29.110622+00:00"
       }
     ],
     "model_summary": {
