@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-11 22:18 UTC",
-  "last_updated_utc": "2026-12-11 22:18 UTC",
-  "last_updated_iso": "2026-12-11T22:18:12.253787+00:00",
+  "generated_at": "2026-12-11 22:46 UTC",
+  "last_updated_utc": "2026-12-11 22:46 UTC",
+  "last_updated_iso": "2026-12-11T22:46:46.164432+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -77,9 +77,18 @@
         "confidence_edge": 1.9,
         "home_fair_moneyline": -104,
         "away_fair_moneyline": 104,
-        "forecast_as_of_utc": "2026-12-11T21:01:30.048181+00:00",
+        "forecast_as_of_utc": "2026-12-11T22:46:46.164432+00:00",
         "lineup_cutoff_utc": "2026-12-11T22:45:00+00:00",
-        "lineup_status": "estimated"
+        "lineup_status": "unverified",
+        "before_lineups": {
+          "forecast_as_of_utc": "2026-12-11T21:01:30.048181+00:00",
+          "home_win_prob": 51.0,
+          "away_win_prob": 49.0,
+          "home_fair_moneyline": -104,
+          "away_fair_moneyline": 104,
+          "home_change_pct_points": -0.04
+        },
+        "lineup_checked_at_utc": "2026-12-11T22:46:46.164432+00:00"
       },
       {
         "game_id": 2026020511,
@@ -149,9 +158,18 @@
         "confidence_edge": 27.8,
         "home_fair_moneyline": -177,
         "away_fair_moneyline": 177,
-        "forecast_as_of_utc": "2026-12-11T21:37:11.619028+00:00",
+        "forecast_as_of_utc": "2026-12-11T22:46:46.164432+00:00",
         "lineup_cutoff_utc": "2026-12-11T22:45:00+00:00",
-        "lineup_status": "estimated"
+        "lineup_status": "unverified",
+        "before_lineups": {
+          "forecast_as_of_utc": "2026-12-11T21:37:11.619028+00:00",
+          "home_win_prob": 63.9,
+          "away_win_prob": 36.1,
+          "home_fair_moneyline": -177,
+          "away_fair_moneyline": 177,
+          "home_change_pct_points": 0.01
+        },
+        "lineup_checked_at_utc": "2026-12-11T22:46:46.164432+00:00"
       },
       {
         "game_id": 2026020512,
@@ -221,9 +239,18 @@
         "confidence_edge": 51.2,
         "home_fair_moneyline": -310,
         "away_fair_moneyline": 310,
-        "forecast_as_of_utc": "2026-12-11T22:18:12.253787+00:00",
+        "forecast_as_of_utc": "2026-12-11T22:46:46.164432+00:00",
         "lineup_cutoff_utc": "2026-12-11T22:45:00+00:00",
-        "lineup_status": "estimated"
+        "lineup_status": "unverified",
+        "before_lineups": {
+          "forecast_as_of_utc": "2026-12-11T22:18:12.253787+00:00",
+          "home_win_prob": 75.6,
+          "away_win_prob": 24.4,
+          "home_fair_moneyline": -310,
+          "away_fair_moneyline": 310,
+          "home_change_pct_points": -0.0
+        },
+        "lineup_checked_at_utc": "2026-12-11T22:46:46.164432+00:00"
       },
       {
         "game_id": 2026020513,
