@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="NHL playoff bracket with live series scores and model-simulated win probabilities. Includes Stanley Cup odds, conference odds, and season outcome probabilities for all 32 teams." />
+  <meta name="robots" content="index,follow,max-image-preview:large" />
+  <meta property="og:locale" content="en_CA" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Net Outcomes | NHL Playoff Bracket &amp; Probabilities" />
+  <meta property="og:description" content="NHL playoff bracket with live series scores and model-simulated win probabilities. Includes Stanley Cup odds, conference odds, and season outcome probabilities for all 32 teams." />
+  <meta property="og:url" content="https://netoutcomes.ca/playoffs.html" />
+  <meta property="og:site_name" content="Net Outcomes" />
+  <meta property="og:image" content="https://netoutcomes.ca/imgs/social/playoffs-preview.png" />
+  <meta property="og:image:secure_url" content="https://netoutcomes.ca/imgs/social/playoffs-preview.png" />
+  <meta property="og:image:alt" content="Net Outcomes NHL playoff bracket probability flow chart" />
+  <meta name="twitter:image" content="https://netoutcomes.ca/imgs/social/playoffs-preview.png" />
+  <meta name="twitter:image:alt" content="Net Outcomes NHL playoff bracket probability flow chart" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Net Outcomes | NHL Playoff Bracket &amp; Probabilities" />
+  <meta name="twitter:description" content="NHL playoff bracket with live series scores and model-simulated win probabilities. Includes Stanley Cup odds, conference odds, and season outcome probabilities for all 32 teams." />
+  <link rel="canonical" href="https://netoutcomes.ca/playoffs.html" />
+  <link rel="icon" href="imgs/netoutcomes_favicon.svg" />
+  <link rel="stylesheet" href="latofonts.css?v=18effbe885bb0124" />
+  <link rel="stylesheet" href="style.css?v=18effbe885bb0124" />
+  <title>Net Outcomes | NHL Playoff Bracket &amp; Probabilities</title>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://netoutcomes.ca/#organization","name":"Net Outcomes","url":"https://netoutcomes.ca/","logo":{"@type":"ImageObject","url":"https://netoutcomes.ca/imgs/netoutcomes_favicon.svg"}},{"@type":"WebSite","@id":"https://netoutcomes.ca/#website","url":"https://netoutcomes.ca/","name":"Net Outcomes","description":"Net Outcomes delivers NHL player rankings, goalie rankings, line analysis, and team expected goals visualizations.","inLanguage":"en-CA","publisher":{"@id":"https://netoutcomes.ca/#organization"}},{"@type":"WebPage","@id":"https://netoutcomes.ca/playoffs.html#webpage","url":"https://netoutcomes.ca/playoffs.html","name":"Net Outcomes | NHL Playoff Bracket & Probabilities","description":"NHL playoff bracket with live series scores and model-simulated win probabilities. Includes Stanley Cup odds, conference odds, and season outcome probabilities for all 32 teams.","inLanguage":"en-CA","isPartOf":{"@id":"https://netoutcomes.ca/#website"},"publisher":{"@id":"https://netoutcomes.ca/#organization"}},{"@type":"BreadcrumbList","@id":"https://netoutcomes.ca/playoffs.html#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://netoutcomes.ca/"},{"@type":"ListItem","position":2,"name":"Playoffs","item":"https://netoutcomes.ca/playoffs.html"}]}]}</script>
+</head>
+<body class="lato sf-background">
+  <div id="container" class="sf-container">
+    <header class="sf-header sf-header--page sf-header--compact">
+      <div class="sf-header-top">
+        <a class="brand_name brand_name--link" href="/" aria-label="Net Outcomes home">
+          <img class="name_pic" src="imgs/netoutcomes_favicon.svg" alt="Net Outcomes logo" />
+          <div class="name">Net Outcomes</div>
+        </a>
+        <nav class="sf-page-nav"><a class="sf-page-nav-link" href="/">Home</a><a class="sf-page-nav-link" href="/rankings.html">Rankings</a><a class="sf-page-nav-link" href="/predictions.html">Predictions</a><a class="sf-page-nav-link is-active" href="/playoffs.html">Playoffs</a><a class="sf-page-nav-link" href="/rankings.html#analysis-overview">Analysis</a></nav>
+      </div>
+
+    </header>
+    <section class="sf-page-intro"><p class="sf-subtitle">NHL static analytics for season 2026-27</p><h1 class="sf-page-title">Playoffs</h1><p class="sf-global-analysis-note">Unless otherwise specified empty net goals are excluded from all analysis.</p></section>
+    <main class="sf-main">
+      
+      <script src="https://cdn.jsdelivr.net/npm/d3@7" defer></script>
+
+      <style>
+        .sf-playoff-bracket-panel { padding: 0; overflow: hidden; }
+        .sf-playoff-bracket-panel > .sf-panel-header { padding: 20px 22px 10px; }
+        .sf-bracket-controls {
+          display: flex; gap: 10px; align-items: center; justify-content: flex-end;
+          padding: 0 22px 10px; flex-wrap: wrap;
+        }
+        .sf-bracket-controls label { color: #7d959c; font-size: 15px; }
+        .sf-bracket-controls select {
+          color: var(--sf-dark); background: var(--sf-white);
+          border: 1px solid var(--sf-border); border-radius: 9px;
+          padding: 7px 10px; font: inherit;
+        }
+        .sf-bracket-chart-shell {
+          position: relative;
+          background: transparent;
+          border-top: 1px solid var(--sf-border);
+          border-bottom: 1px solid var(--sf-border);
+          /* Overflow lives on the inner scroll wrapper, not here, so the
+             absolute-positioned details panel doesn't scroll with the chart. */
+          overflow: visible;
+        }
+        .sf-bracket-chart-scroll {
+          overflow-x: auto;
+          overflow-y: hidden;
+          -webkit-overflow-scrolling: touch;
+        }
+        .sf-bracket-scroll-hint {
+          display: none;
+          margin: 8px 0 0;
+          font-size: 12px;
+          color: var(--sf-muted);
+          text-align: center;
+        }
+        .sf-bracket-chart-shell svg {
+          display: block; width: 100%; height: auto;
+          /* Stops the chart from shrinking to the point of being unreadable.
+             Below this width the wrapper scrolls horizontally instead. */
+          min-width: 1000px;
+        }
+        .sf-bracket-details {
+          /* Anchored to the bottom of the chart so it stays in the empty
+             zone below the Cup node at any scale, instead of drifting onto
+             ribbons when the SVG height changes. */
+          position: absolute; left: 50%; bottom: 24px;
+          transform: translateX(-50%);
+          min-width: 280px; pointer-events: none;
+          background: rgba(255,255,255,.94);
+          border: 1px solid var(--sf-border); border-radius: 12px;
+          padding: 12px 14px; box-shadow: 0 10px 28px rgba(59,71,59,.12);
+          color: var(--sf-dark);
+          font-family: "LatoWebSemibold", "LatoWeb", sans-serif;
+        }
+        .sf-bracket-details .team {
+          font-weight: 750; font-size: 16px; margin-bottom: 8px;
+        }
+        .sf-bracket-details .metric-row {
+          display: grid; grid-template-columns: 1fr auto; gap: 10px;
+          font-size: 13px; padding: 3px 0; color: #7d959c;
+        }
+        .sf-bracket-details .metric-row b { color: var(--sf-dark); }
+        .sf-bracket-chart-shell .team-card .card-bg {
+          fill: var(--sf-white);
+          stroke: var(--sf-border);
+          stroke-width: 1;
+        }
+        .sf-bracket-chart-shell .round-node .node-border {
+          fill: rgba(255,255,255,0);
+          stroke: var(--sf-border);
+          stroke-width: 1.2;
+          shape-rendering: crispEdges;
+        }
+        .sf-bracket-chart-shell .round-node .node-fill {
+          stroke: none; shape-rendering: crispEdges;
+          transition: opacity 120ms ease;
+        }
+        .sf-bracket-chart-shell .team-card text,
+        .sf-bracket-chart-shell .round-node text {
+          fill: var(--sf-dark); font-size: 17px; dominant-baseline: middle;
+          font-family: "LatoWebSemibold", "LatoWeb", sans-serif;
+        }
+        .sf-bracket-chart-shell .team-card .small,
+        .sf-bracket-chart-shell .round-node .small {
+          fill: #7d959c; font-size: 14px;
+        }
+        .sf-bracket-chart-shell .team-card:not(.selected):hover .selection-outline {
+          stroke: var(--sf-blue); stroke-width: 1.5;
+        }
+        .sf-bracket-chart-shell .flow-ribbon {
+          cursor: pointer; mix-blend-mode: multiply;
+          transition: opacity 120ms ease, filter 120ms ease;
+        }
+        .sf-bracket-chart-shell .round-label {
+          fill: #7d959c; font-size: 17px; text-transform: uppercase;
+          letter-spacing: 0.08em;
+          font-family: "LatoWebSemibold", "LatoWeb", sans-serif;
+        }
+        .sf-bracket-chart-shell .conf-label {
+          font-weight: 800; font-size: 22px; letter-spacing: 0.08em;
+          text-transform: uppercase;
+          font-family: "LatoWebSemibold", "LatoWeb", sans-serif;
+        }
+        .sf-bracket-chart-shell .series-score {
+          fill: #3b473b; font-size: 16px; font-weight: 600;
+          font-family: "LatoWebSemibold", "LatoWeb", sans-serif;
+          paint-order: stroke;
+          stroke: rgba(255,255,255,.92); stroke-width: 3px; stroke-linejoin: round;
+        }
+        .sf-bracket-chart-shell .annotation {
+          fill: var(--sf-dark); font-size: 17px; font-weight: 700;
+          paint-order: stroke;
+          stroke: rgba(255,255,255,.92); stroke-width: 4px; stroke-linejoin: round;
+          font-family: "LatoWebSemibold", "LatoWeb", sans-serif;
+        }
+        .sf-bracket-chart-shell .tooltip {
+          position: absolute; pointer-events: none; opacity: 0;
+          background: var(--sf-white);
+          border: 1px solid var(--sf-border);
+          border-radius: 10px; padding: 8px 10px; color: var(--sf-dark);
+          font-size: 14px; transform: translate(-50%,-120%);
+          white-space: nowrap; box-shadow: 0 10px 28px rgba(59,71,59,.14);
+          font-family: "LatoWeb", sans-serif;
+        }
+        @media (max-width: 1024px) {
+          .sf-bracket-scroll-hint {
+            display: block;
+          }
+          .sf-bracket-details {
+            position: static;
+            left: auto;
+            bottom: auto;
+            transform: none;
+            width: auto;
+            min-width: 0;
+            margin: 12px 0 4px;
+            pointer-events: auto;
+            background: var(--sf-white);
+            box-shadow: none;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            column-gap: 16px;
+            row-gap: 2px;
+          }
+          .sf-bracket-details .team {
+            grid-column: 1 / -1;
+            margin-bottom: 4px;
+          }
+        }
+        @media (max-width: 560px) {
+          .sf-bracket-details {
+            grid-template-columns: 1fr;
+          }
+        }
+      </style>
+
+      <section class="sf-panel sf-playoff-bracket-panel" id="playoffBracketSection">
+        <div class="sf-panel-header">
+          <h2>Playoff Bracket</h2>
+        </div>
+        <div class="sf-bracket-controls">
+          <label for="bracketTeamSelect">Highlight</label>
+          <select id="bracketTeamSelect"></select>
+        </div>
+        <div id="bracketLoading" class="sf-loading-state">Loading bracket&hellip;</div>
+        <div id="bracketContainer" class="sf-bracket-chart-shell" hidden>
+          <div class="sf-bracket-chart-scroll">
+            <svg id="bracketChart" viewBox="0 0 1600 820"></svg>
+          </div>
+          <div class="sf-bracket-scroll-hint">Swipe horizontally to explore the full bracket</div>
+          <div class="sf-bracket-details" id="bracketDetails"></div>
+          <div class="tooltip" id="bracketTooltip"></div>
+        </div>
+      </section>
+
+      <section class="sf-panel" id="standingsSection">
+        <div class="sf-panel-header">
+          <h2>Season Outcome Probabilities</h2>
+        </div>
+        <p id="standingsNotice" class="sf-panel-note" hidden></p>
+        <div id="standingsLoading" class="sf-loading-state">Loading standings&hellip;</div>
+        <div id="standingsTableMount" class="sf-table-wrap" hidden>
+          <table id="standingsTable" class="sf-table sf-playoff-standings-table">
+            <thead>
+              <tr>
+                <th class="sf-col-rank">#</th>
+                <th class="sf-col-team sf-sortable" data-sort-key="team" data-sort-default="asc" aria-sort="none"><span class="sf-sort-head">Team<span class="sf-sort-arrow"></span></span></th>
+                <th class="sf-col-pts sf-sortable" data-sort-key="points" data-sort-default="desc" aria-sort="descending" title="Regular-season points"><span class="sf-sort-head">PTS<span class="sf-sort-arrow">↓</span></span></th>
+                <th class="sf-col-pts sf-sortable" data-sort-key="projected_points" data-sort-default="desc" aria-sort="none" title="Projected final regular-season points"><span class="sf-sort-head">Proj PTS<span class="sf-sort-arrow"></span></span></th>
+                <th class="sf-col-pct sf-sortable" data-sort-key="win_cup_pct" data-sort-default="desc" aria-sort="none" title="Probability to win the Stanley Cup"><span class="sf-sort-head">Win Cup<span class="sf-sort-arrow"></span></span></th>
+                <th class="sf-col-pct sf-sortable" data-sort-key="win_conf_pct" data-sort-default="desc" aria-sort="none" title="Probability to win the Conference"><span class="sf-sort-head">Win Conf.<span class="sf-sort-arrow"></span></span></th>
+                <th class="sf-col-pct sf-sortable" data-sort-key="win_division_pct" data-sort-default="desc" aria-sort="none" title="Probability to win the Division"><span class="sf-sort-head">Win Div.<span class="sf-sort-arrow"></span></span></th>
+                <th class="sf-col-pct sf-sortable" data-sort-key="make_playoffs_pct" data-sort-default="desc" aria-sort="none" title="Probability to qualify for the playoffs"><span class="sf-sort-head">Make Playoffs<span class="sf-sort-arrow"></span></span></th>
+              </tr>
+            </thead>
+            <tbody id="standingsBody"></tbody>
+          </table>
+        </div>
+      </section>
+    
+    </main>
+    <footer class="sf-site-footer"><div class="sf-site-footer-inner"><p class="sf-site-footer-copy">&copy; <!--NETOUTCOMES_COPYRIGHT_YEAR-->2026<!--/NETOUTCOMES_COPYRIGHT_YEAR--> Net Outcomes</p><a href="/legal.html">Legal &amp; site use</a></div></footer>
+  </div>
+  <script src="js/common.js?v=18effbe885bb0124" defer></script>
+  <script src="js/playoffs-bracket.js?v=18effbe885bb0124" defer></script>
+  <script src="js/playoffs.js?v=18effbe885bb0124" defer></script>
+</body>
+</html>
