@@ -5524,16 +5524,16 @@
       "home_team": "DAL",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-      "home_win_prob": 67.4,
-      "away_win_prob": 32.6,
+      "home_win_prob": 66.8,
+      "away_win_prob": 33.2,
       "probability_model": "game-model-v7.2-multitarget/20262027/season-platt",
-      "ot_prob": 20.0,
-      "home_expected_goals": 3.21,
-      "away_expected_goals": 2.73,
-      "home_pp_minutes": 4.79,
-      "away_pp_minutes": 4.8,
-      "simulated_home_pp_minutes": 5.66,
-      "simulated_away_pp_minutes": 5.3,
+      "ot_prob": 20.9,
+      "home_expected_goals": 3.17,
+      "away_expected_goals": 2.72,
+      "home_pp_minutes": 4.78,
+      "away_pp_minutes": 4.79,
+      "simulated_home_pp_minutes": 5.72,
+      "simulated_away_pp_minutes": 5.22,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 2,
       "away_rest_days": 1,
@@ -5542,11 +5542,11 @@
       "home_travel_48h_km": 0.0,
       "away_travel_48h_km": 3473.6,
       "home_goalie_mix": "Oettinger 96%, DeSmith 4%",
-      "away_goalie_mix": "Hofer 56%, Binnington 44%",
+      "away_goalie_mix": "Hofer 96%, Binnington 4%",
       "home_goalie_mix_html": "<strong>Oettinger 96%</strong>, DeSmith 4%",
-      "away_goalie_mix_html": "<strong>Hofer 56%</strong>, Binnington 44%",
-      "home_factor_pushes": "Skater quality; Team strength; Shot attempts (Corsi/Fenwick); Simulator; Special teams & discipline",
-      "away_factor_pushes": "",
+      "away_goalie_mix_html": "<strong>Hofer 96%</strong>, Binnington 4%",
+      "home_factor_pushes": "Skater quality; Team strength; Shot attempts (Corsi/Fenwick); Lineup & availability; Special teams & discipline",
+      "away_factor_pushes": "Goaltending",
       "top_deciding_factor_items": [
         {
           "label": "Skater quality",
@@ -5564,7 +5564,7 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         },
         {
-          "label": "Simulator",
+          "label": "Lineup & availability",
           "edge_team": "DAL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         },
@@ -5574,24 +5574,24 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Skater quality (DAL); Team strength (DAL); Shot attempts (Corsi/Fenwick) (DAL); Simulator (DAL); Special teams & discipline (DAL)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Skater quality (DAL); Team strength (DAL); Shot attempts (Corsi/Fenwick) (DAL); Lineup & availability (DAL); Special teams & discipline (DAL)",
       "venue_timezone": "US/Central",
       "venue_utc_offset": "-06:00",
       "start_time_label": "Dec 12, 2026 7:00 PM CST",
       "favorite_team": "DAL",
-      "favorite_win_prob": 67.4,
-      "confidence_edge": 34.8,
-      "home_fair_moneyline": -207,
-      "away_fair_moneyline": 207,
-      "forecast_as_of_utc": "2026-12-12T17:54:39.184760+00:00",
+      "favorite_win_prob": 66.8,
+      "confidence_edge": 33.5,
+      "home_fair_moneyline": -201,
+      "away_fair_moneyline": 201,
+      "forecast_as_of_utc": "2026-12-12T18:18:57.602939+00:00",
       "lineup_cutoff_utc": "2026-12-12T23:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
         "Skater quality (DAL)",
         "Team strength (DAL)",
         "Shot attempts (Corsi/Fenwick) (DAL)",
-        "Simulator (DAL)",
+        "Lineup & availability (DAL)",
         "Special teams & discipline (DAL)"
       ],
       "top_factor_items": [
@@ -5611,7 +5611,7 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         },
         {
-          "label": "Simulator",
+          "label": "Lineup & availability",
           "edge_team": "DAL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         },
