@@ -4520,9 +4520,18 @@
       "confidence_edge": 54.8,
       "home_fair_moneyline": -343,
       "away_fair_moneyline": 343,
-      "forecast_as_of_utc": "2026-12-13T16:16:34.726296+00:00",
+      "forecast_as_of_utc": "2026-12-13T16:46:41.795182+00:00",
       "lineup_cutoff_utc": "2026-12-13T16:45:00+00:00",
-      "lineup_status": "estimated",
+      "lineup_status": "unverified",
+      "before_lineups": {
+        "forecast_as_of_utc": "2026-12-13T16:16:34.726296+00:00",
+        "home_win_prob": 77.4,
+        "away_win_prob": 22.6,
+        "home_fair_moneyline": -342,
+        "away_fair_moneyline": 342,
+        "home_change_pct_points": 0.02
+      },
+      "lineup_checked_at_utc": "2026-12-13T16:46:41.795182+00:00",
       "top_factors": [
         "Team strength (CAR)",
         "Shot attempts (Corsi/Fenwick) (CAR)",
