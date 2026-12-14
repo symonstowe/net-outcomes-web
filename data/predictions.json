@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14 19:22 UTC",
-  "last_updated_utc": "2026-12-14 19:22 UTC",
-  "last_updated_iso": "2026-12-14T19:22:57.254211+00:00",
+  "generated_at": "2026-12-14 19:28 UTC",
+  "last_updated_utc": "2026-12-14 19:28 UTC",
+  "last_updated_iso": "2026-12-14T19:28:24.246091+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -313,16 +313,16 @@
         "home_team": "SJS",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-        "home_win_prob": 77.4,
-        "away_win_prob": 22.6,
+        "home_win_prob": 77.3,
+        "away_win_prob": 22.7,
         "probability_model": "game-model-v7.4-multitarget/20262027/season-platt",
-        "ot_prob": 20.7,
-        "home_expected_goals": 3.51,
+        "ot_prob": 20.3,
+        "home_expected_goals": 3.5,
         "away_expected_goals": 2.61,
         "home_pp_minutes": 5.01,
         "away_pp_minutes": 4.84,
-        "simulated_home_pp_minutes": 5.92,
-        "simulated_away_pp_minutes": 5.32,
+        "simulated_home_pp_minutes": 5.89,
+        "simulated_away_pp_minutes": 5.21,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 2,
         "away_rest_days": 1,
@@ -331,10 +331,10 @@
         "home_travel_48h_km": 0.0,
         "away_travel_48h_km": 2231.5,
         "home_goalie_mix": "Askarov 96%, Nedeljkovic 4%",
-        "away_goalie_mix": "Lankinen 61%, Merilainen 39%",
+        "away_goalie_mix": "Lankinen 88%, Merilainen 12%",
         "home_goalie_mix_html": "<strong>Askarov 96%</strong>, Nedeljkovic 4%",
-        "away_goalie_mix_html": "<strong>Lankinen 61%</strong>, Merilainen 39%",
-        "home_factor_pushes": "Skater quality; Team strength; Simulator; Recent form; Special teams & discipline",
+        "away_goalie_mix_html": "<strong>Lankinen 88%</strong>, Merilainen 12%",
+        "home_factor_pushes": "Skater quality; Team strength; Recent form; Simulator; Special teams & discipline",
         "away_factor_pushes": "Standings & motivation",
         "top_deciding_factor_items": [
           {
@@ -348,12 +348,12 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
           },
           {
-            "label": "Simulator",
+            "label": "Recent form",
             "edge_team": "SJS",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
           },
           {
-            "label": "Recent form",
+            "label": "Simulator",
             "edge_team": "SJS",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
           },
@@ -363,17 +363,17 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Skater quality (SJS); Team strength (SJS); Simulator (SJS); Recent form (SJS); Special teams & discipline (SJS)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Skater quality (SJS); Team strength (SJS); Recent form (SJS); Simulator (SJS); Special teams & discipline (SJS)",
         "venue_timezone": "US/Pacific",
         "venue_utc_offset": "-08:00",
         "start_time_label": "Dec 14, 2026 7:00 PM PST",
         "favorite_team": "SJS",
-        "favorite_win_prob": 77.4,
-        "confidence_edge": 54.8,
-        "home_fair_moneyline": -343,
-        "away_fair_moneyline": 343,
-        "forecast_as_of_utc": "2026-12-14T19:22:57.254211+00:00",
+        "favorite_win_prob": 77.3,
+        "confidence_edge": 54.6,
+        "home_fair_moneyline": -340,
+        "away_fair_moneyline": 340,
+        "forecast_as_of_utc": "2026-12-14T19:28:24.246091+00:00",
         "lineup_cutoff_utc": "2026-12-15T01:45:00+00:00",
         "lineup_status": "estimated"
       },
