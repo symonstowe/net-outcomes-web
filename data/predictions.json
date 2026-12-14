@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14 12:00 UTC",
-  "last_updated_utc": "2026-12-14 12:00 UTC",
-  "last_updated_iso": "2026-12-14T12:00:23.413417+00:00",
+  "generated_at": "2026-12-14 12:33 UTC",
+  "last_updated_utc": "2026-12-14 12:33 UTC",
+  "last_updated_iso": "2026-12-14T12:33:17.975263+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -164,13 +164,13 @@
         "home_win_prob": 58.7,
         "away_win_prob": 41.3,
         "probability_model": "game-model-v7.4-multitarget/20262027/season-platt",
-        "ot_prob": 20.9,
-        "home_expected_goals": 3.18,
-        "away_expected_goals": 2.76,
+        "ot_prob": 20.6,
+        "home_expected_goals": 3.19,
+        "away_expected_goals": 2.75,
         "home_pp_minutes": 4.92,
         "away_pp_minutes": 4.88,
-        "simulated_home_pp_minutes": 5.44,
-        "simulated_away_pp_minutes": 5.76,
+        "simulated_home_pp_minutes": 5.4,
+        "simulated_away_pp_minutes": 5.74,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 1,
         "away_rest_days": 1,
@@ -182,9 +182,14 @@
         "away_goalie_mix": "Levi 94%, Jarry 6%",
         "home_goalie_mix_html": "<strong>Fowler 74%</strong>, Dobes 26%",
         "away_goalie_mix_html": "<strong>Levi 94%</strong>, Jarry 6%",
-        "home_factor_pushes": "Skater quality; Team strength; Simulator; Shot attempts (Corsi/Fenwick); Goaltending",
+        "home_factor_pushes": "Team strength; Skater quality; Simulator; Shot attempts (Corsi/Fenwick); Goaltending",
         "away_factor_pushes": "Special teams & discipline; Standings & motivation",
         "top_deciding_factor_items": [
+          {
+            "label": "Team strength",
+            "edge_team": "MTL",
+            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+          },
           {
             "label": "Special teams & discipline",
             "edge_team": "EDM",
@@ -192,11 +197,6 @@
           },
           {
             "label": "Skater quality",
-            "edge_team": "MTL",
-            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-          },
-          {
-            "label": "Team strength",
             "edge_team": "MTL",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
           },
@@ -211,8 +211,8 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Special teams & discipline (EDM); Skater quality (MTL); Team strength (MTL); Simulator (MTL); Shot attempts (Corsi/Fenwick) (MTL)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Team strength (MTL); Special teams & discipline (EDM); Skater quality (MTL); Simulator (MTL); Shot attempts (Corsi/Fenwick) (MTL)",
         "venue_timezone": "America/Montreal",
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 14, 2026 7:30 PM EST",
@@ -221,7 +221,7 @@
         "confidence_edge": 17.3,
         "home_fair_moneyline": -142,
         "away_fair_moneyline": 142,
-        "forecast_as_of_utc": "2026-12-14T07:21:26.143968+00:00",
+        "forecast_as_of_utc": "2026-12-14T12:33:17.975263+00:00",
         "lineup_cutoff_utc": "2026-12-14T23:15:00+00:00",
         "lineup_status": "estimated"
       },
