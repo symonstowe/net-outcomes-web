@@ -4596,16 +4596,16 @@
       "home_team": "PHI",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-      "home_win_prob": 43.1,
-      "away_win_prob": 56.9,
+      "home_win_prob": 44.0,
+      "away_win_prob": 56.0,
       "probability_model": "game-model-v7.4-multitarget/20262027/season-platt",
-      "ot_prob": 21.0,
+      "ot_prob": 21.1,
       "home_expected_goals": 2.82,
       "away_expected_goals": 3.16,
       "home_pp_minutes": 4.98,
       "away_pp_minutes": 4.8,
-      "simulated_home_pp_minutes": 5.83,
-      "simulated_away_pp_minutes": 5.37,
+      "simulated_home_pp_minutes": 5.85,
+      "simulated_away_pp_minutes": 5.31,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 2,
       "away_rest_days": 1,
@@ -4631,14 +4631,14 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
         },
         {
-          "label": "Special teams & discipline",
-          "edge_team": "FLA",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
-        },
-        {
           "label": "Rest & travel",
           "edge_team": "PHI",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
+        },
+        {
+          "label": "Special teams & discipline",
+          "edge_team": "FLA",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
         },
         {
           "label": "Skater quality",
@@ -4646,24 +4646,24 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Team strength (FLA); Shot attempts (Corsi/Fenwick) (FLA); Special teams & discipline (FLA); Rest & travel (PHI); Skater quality (FLA)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Team strength (FLA); Shot attempts (Corsi/Fenwick) (FLA); Rest & travel (PHI); Special teams & discipline (FLA); Skater quality (FLA)",
       "venue_timezone": "US/Eastern",
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 14, 2026 7:00 PM EST",
       "favorite_team": "FLA",
-      "favorite_win_prob": 56.9,
-      "confidence_edge": 13.7,
-      "home_fair_moneyline": 132,
-      "away_fair_moneyline": -132,
-      "forecast_as_of_utc": "2026-12-14T12:00:23.413417+00:00",
+      "favorite_win_prob": 56.0,
+      "confidence_edge": 11.9,
+      "home_fair_moneyline": 127,
+      "away_fair_moneyline": -127,
+      "forecast_as_of_utc": "2026-12-14T16:00:47.174488+00:00",
       "lineup_cutoff_utc": "2026-12-14T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
         "Team strength (FLA)",
         "Shot attempts (Corsi/Fenwick) (FLA)",
-        "Special teams & discipline (FLA)",
         "Rest & travel (PHI)",
+        "Special teams & discipline (FLA)",
         "Skater quality (FLA)"
       ],
       "top_factor_items": [
@@ -4678,14 +4678,14 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
         },
         {
-          "label": "Special teams & discipline",
-          "edge_team": "FLA",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
-        },
-        {
           "label": "Rest & travel",
           "edge_team": "PHI",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
+        },
+        {
+          "label": "Special teams & discipline",
+          "edge_team": "FLA",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
         },
         {
           "label": "Skater quality",
