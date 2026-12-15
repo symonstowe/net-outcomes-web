@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15 23:35 UTC",
-  "last_updated_utc": "2026-12-15 23:35 UTC",
-  "last_updated_iso": "2026-12-15T23:35:29.462719+00:00",
+  "generated_at": "2026-12-15 23:39 UTC",
+  "last_updated_utc": "2026-12-15 23:39 UTC",
+  "last_updated_iso": "2026-12-15T23:39:17.998796+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -75,11 +75,11 @@
         "favorite_team": "BOS",
         "favorite_win_prob": 52.6,
         "confidence_edge": 5.2,
-        "forecast_as_of_utc": "2026-12-15T23:35:29.462719+00:00",
+        "forecast_as_of_utc": "2026-12-15T23:39:17.998796+00:00",
         "lineup_cutoff_utc": "2026-12-15T22:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "cutoff_utc": "2026-12-15T23:35:29.462719+00:00",
+          "cutoff_utc": "2026-12-15T23:39:17.998796+00:00",
           "evidence_utc": "2026-12-15T23:34:32.700808+00:00",
           "skaters": {
             "FLA": {
@@ -191,16 +191,16 @@
         "home_team": "NJD",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-        "home_win_prob": 72.0,
-        "away_win_prob": 28.0,
+        "home_win_prob": 71.9,
+        "away_win_prob": 28.1,
         "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-        "ot_prob": 19.4,
+        "ot_prob": 20.9,
         "home_expected_goals": 3.6,
         "away_expected_goals": 2.5,
         "home_pp_minutes": 4.9,
         "away_pp_minutes": 4.6,
         "simulated_home_pp_minutes": 5.3,
-        "simulated_away_pp_minutes": 5.4,
+        "simulated_away_pp_minutes": 5.5,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 2,
         "away_rest_days": 1,
@@ -247,14 +247,14 @@
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 15, 2026 7:00 PM EST",
         "favorite_team": "NJD",
-        "favorite_win_prob": 72.0,
-        "confidence_edge": 44.0,
-        "forecast_as_of_utc": "2026-12-15T23:35:29.462719+00:00",
+        "favorite_win_prob": 71.9,
+        "confidence_edge": 43.8,
+        "forecast_as_of_utc": "2026-12-15T23:39:17.998796+00:00",
         "lineup_cutoff_utc": "2026-12-15T22:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "cutoff_utc": "2026-12-15T23:35:29.462719+00:00",
-          "evidence_utc": "2026-12-15T23:34:35.520689+00:00",
+          "cutoff_utc": "2026-12-15T23:39:17.998796+00:00",
+          "evidence_utc": "2026-12-15T23:38:15.081928+00:00",
           "skaters": {
             "NJD": {
               "in": [
@@ -265,6 +265,10 @@
                 8476474,
                 8484177
               ]
+            },
+            "NYR": {
+              "in": [],
+              "out": []
             }
           }
         },
@@ -272,7 +276,7 @@
           "forecast_as_of_utc": "2026-12-15T17:18:32.122506+00:00",
           "home_win_prob": 71.3,
           "away_win_prob": 28.7,
-          "home_change_pct_points": 0.7
+          "home_change_pct_points": 0.6
         }
       },
       {
@@ -341,11 +345,11 @@
         "favorite_team": "TBL",
         "favorite_win_prob": 60.7,
         "confidence_edge": 21.4,
-        "forecast_as_of_utc": "2026-12-15T23:35:29.462719+00:00",
+        "forecast_as_of_utc": "2026-12-15T23:39:17.998796+00:00",
         "lineup_cutoff_utc": "2026-12-15T22:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "cutoff_utc": "2026-12-15T23:35:29.462719+00:00",
+          "cutoff_utc": "2026-12-15T23:39:17.998796+00:00",
           "evidence_utc": "2026-12-15T23:34:36.843007+00:00",
           "skaters": {
             "PIT": {
@@ -375,16 +379,16 @@
         "home_team": "CBJ",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-        "home_win_prob": 32.5,
-        "away_win_prob": 67.5,
+        "home_win_prob": 29.3,
+        "away_win_prob": 70.7,
         "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
         "ot_prob": 18.9,
         "home_expected_goals": 2.5,
-        "away_expected_goals": 3.4,
-        "home_pp_minutes": 4.9,
+        "away_expected_goals": 3.5,
+        "home_pp_minutes": 4.8,
         "away_pp_minutes": 4.7,
-        "simulated_home_pp_minutes": 6.1,
-        "simulated_away_pp_minutes": 5.0,
+        "simulated_home_pp_minutes": 6.0,
+        "simulated_away_pp_minutes": 4.9,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 1,
         "away_rest_days": 1,
@@ -431,16 +435,30 @@
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 15, 2026 7:00 PM EST",
         "favorite_team": "CAR",
-        "favorite_win_prob": 67.5,
-        "confidence_edge": 35.0,
-        "forecast_as_of_utc": "2026-12-15T23:31:41.630928+00:00",
+        "favorite_win_prob": 70.7,
+        "confidence_edge": 41.4,
+        "forecast_as_of_utc": "2026-12-15T23:39:17.998796+00:00",
         "lineup_cutoff_utc": "2026-12-15T22:45:00+00:00",
-        "lineup_status": "unverified",
+        "lineup_status": "final",
+        "lineup_update": {
+          "cutoff_utc": "2026-12-15T23:39:17.998796+00:00",
+          "evidence_utc": "2026-12-15T23:38:17.979823+00:00",
+          "skaters": {
+            "CAR": {
+              "in": [
+                8477940
+              ],
+              "out": [
+                8475235
+              ]
+            }
+          }
+        },
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-15T18:46:26.849391+00:00",
           "home_win_prob": 32.4,
           "away_win_prob": 67.6,
-          "home_change_pct_points": 0.1
+          "home_change_pct_points": -3.1
         }
       },
       {
