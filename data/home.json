@@ -4592,16 +4592,16 @@
       "home_team": "BUF",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-      "home_win_prob": 60.1,
-      "away_win_prob": 39.9,
+      "home_win_prob": 59.7,
+      "away_win_prob": 40.3,
       "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-      "ot_prob": 21.3,
+      "ot_prob": 20.9,
       "home_expected_goals": 3.3,
       "away_expected_goals": 2.7,
       "home_pp_minutes": 5.0,
       "away_pp_minutes": 4.6,
-      "simulated_home_pp_minutes": 6.0,
-      "simulated_away_pp_minutes": 5.2,
+      "simulated_home_pp_minutes": 5.9,
+      "simulated_away_pp_minutes": 5.1,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 0,
       "away_rest_days": 3,
@@ -4609,9 +4609,9 @@
       "away_rest_hours": 96.0,
       "home_travel_48h_km": 715.5,
       "away_travel_48h_km": 452.5,
-      "home_goalie_mix": "Luukkonen 96%, Lyon 4%, Ellis 0%",
+      "home_goalie_mix": "Luukkonen 96%, Lyon 4%",
       "away_goalie_mix": "Wolf 96%, Cooley 4%",
-      "home_goalie_mix_html": "<strong>Luukkonen 96%</strong>, Lyon 4%, Ellis 0%",
+      "home_goalie_mix_html": "<strong>Luukkonen 96%</strong>, Lyon 4%",
       "away_goalie_mix_html": "<strong>Wolf 96%</strong>, Cooley 4%",
       "home_factor_pushes": "Skater quality; Team strength; Special teams & discipline; Simulator; Lineup & availability",
       "away_factor_pushes": "Rest & travel; Goaltending",
@@ -4648,14 +4648,14 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 15, 2026 7:00 PM EST",
       "favorite_team": "BUF",
-      "favorite_win_prob": 60.1,
-      "confidence_edge": 20.2,
-      "forecast_as_of_utc": "2026-12-15T23:54:20.060424+00:00",
+      "favorite_win_prob": 59.7,
+      "confidence_edge": 19.4,
+      "forecast_as_of_utc": "2026-12-15T23:58:05.388859+00:00",
       "lineup_cutoff_utc": "2026-12-15T22:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "cutoff_utc": "2026-12-15T23:54:20.060424+00:00",
-        "evidence_utc": "2026-12-15T23:53:27.077604+00:00",
+        "cutoff_utc": "2026-12-15T23:58:05.388859+00:00",
+        "evidence_utc": "2026-12-15T23:54:40.027128+00:00",
         "skaters": {
           "CGY": {
             "in": [
@@ -4664,6 +4664,10 @@
             "out": [
               8484958
             ]
+          },
+          "BUF": {
+            "in": [],
+            "out": []
           }
         }
       },
@@ -4671,7 +4675,7 @@
         "forecast_as_of_utc": "2026-12-15T17:18:32.122506+00:00",
         "home_win_prob": 60.3,
         "away_win_prob": 39.7,
-        "home_change_pct_points": -0.2
+        "home_change_pct_points": -0.6
       },
       "top_factors": [
         "Skater quality (BUF)",
@@ -4853,9 +4857,9 @@
       "home_expected_goals": 2.8,
       "away_expected_goals": 3.2,
       "home_pp_minutes": 4.8,
-      "away_pp_minutes": 4.5,
+      "away_pp_minutes": 4.6,
       "simulated_home_pp_minutes": 5.5,
-      "simulated_away_pp_minutes": 5.2,
+      "simulated_away_pp_minutes": 5.3,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 2,
       "away_rest_days": 1,
@@ -4867,7 +4871,7 @@
       "away_goalie_mix": "Vasilevskiy 96%, Hildeby 4%",
       "home_goalie_mix_html": "<strong>Silovs 96%</strong>, Murashov 4%",
       "away_goalie_mix_html": "<strong>Vasilevskiy 96%</strong>, Hildeby 4%",
-      "home_factor_pushes": "Rest & travel; Recent form; Season & series context",
+      "home_factor_pushes": "Rest & travel; Season & series context; Recent form",
       "away_factor_pushes": "Team strength; Skater quality; Special teams & discipline; Shot attempts (Corsi/Fenwick); Goaltending",
       "top_deciding_factor_items": [
         {
@@ -4904,12 +4908,12 @@
       "favorite_team": "TBL",
       "favorite_win_prob": 60.7,
       "confidence_edge": 21.4,
-      "forecast_as_of_utc": "2026-12-15T23:46:47.051499+00:00",
+      "forecast_as_of_utc": "2026-12-15T23:58:05.388859+00:00",
       "lineup_cutoff_utc": "2026-12-15T22:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "cutoff_utc": "2026-12-15T23:46:47.051499+00:00",
-        "evidence_utc": "2026-12-15T23:34:36.843007+00:00",
+        "cutoff_utc": "2026-12-15T23:58:05.388859+00:00",
+        "evidence_utc": "2026-12-15T23:54:42.702295+00:00",
         "skaters": {
           "PIT": {
             "in": [
@@ -4919,6 +4923,17 @@
             "out": [
               8477845,
               8483833
+            ]
+          },
+          "TBL": {
+            "in": [
+              8475167,
+              8476878,
+              8478519,
+              8484770
+            ],
+            "out": [
+              8481592
             ]
           }
         }
@@ -5030,12 +5045,12 @@
       "favorite_team": "CAR",
       "favorite_win_prob": 69.7,
       "confidence_edge": 39.4,
-      "forecast_as_of_utc": "2026-12-15T23:50:34.212180+00:00",
+      "forecast_as_of_utc": "2026-12-15T23:58:05.388859+00:00",
       "lineup_cutoff_utc": "2026-12-15T22:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "cutoff_utc": "2026-12-15T23:50:34.212180+00:00",
-        "evidence_utc": "2026-12-15T23:48:21.765283+00:00",
+        "cutoff_utc": "2026-12-15T23:58:05.388859+00:00",
+        "evidence_utc": "2026-12-15T23:53:31.335785+00:00",
         "skaters": {
           "CAR": {
             "in": [
