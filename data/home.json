@@ -4592,10 +4592,10 @@
       "home_team": "BUF",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-      "home_win_prob": 60.3,
-      "away_win_prob": 39.7,
+      "home_win_prob": 60.1,
+      "away_win_prob": 39.9,
       "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-      "ot_prob": 21.2,
+      "ot_prob": 21.3,
       "home_expected_goals": 3.3,
       "away_expected_goals": 2.7,
       "home_pp_minutes": 5.0,
@@ -4614,7 +4614,7 @@
       "home_goalie_mix_html": "<strong>Luukkonen 96%</strong>, Lyon 4%, Ellis 0%",
       "away_goalie_mix_html": "<strong>Wolf 96%</strong>, Cooley 4%",
       "home_factor_pushes": "Skater quality; Team strength; Special teams & discipline; Simulator; Lineup & availability",
-      "away_factor_pushes": "Rest & travel",
+      "away_factor_pushes": "Rest & travel; Goaltending",
       "top_deciding_factor_items": [
         {
           "label": "Skater quality",
@@ -4648,16 +4648,30 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 15, 2026 7:00 PM EST",
       "favorite_team": "BUF",
-      "favorite_win_prob": 60.3,
-      "confidence_edge": 20.6,
-      "forecast_as_of_utc": "2026-12-15T23:46:47.051499+00:00",
+      "favorite_win_prob": 60.1,
+      "confidence_edge": 20.2,
+      "forecast_as_of_utc": "2026-12-15T23:54:20.060424+00:00",
       "lineup_cutoff_utc": "2026-12-15T22:45:00+00:00",
-      "lineup_status": "unverified",
+      "lineup_status": "final",
+      "lineup_update": {
+        "cutoff_utc": "2026-12-15T23:54:20.060424+00:00",
+        "evidence_utc": "2026-12-15T23:53:27.077604+00:00",
+        "skaters": {
+          "CGY": {
+            "in": [
+              8476456
+            ],
+            "out": [
+              8484958
+            ]
+          }
+        }
+      },
       "before_lineups": {
         "forecast_as_of_utc": "2026-12-15T17:18:32.122506+00:00",
         "home_win_prob": 60.3,
         "away_win_prob": 39.7,
-        "home_change_pct_points": 0.0
+        "home_change_pct_points": -0.2
       },
       "top_factors": [
         "Skater quality (BUF)",
@@ -5639,16 +5653,16 @@
       "home_team": "DAL",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-      "home_win_prob": 50.1,
-      "away_win_prob": 49.9,
+      "home_win_prob": 50.3,
+      "away_win_prob": 49.7,
       "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-      "ot_prob": 21.8,
+      "ot_prob": 20.9,
       "home_expected_goals": 2.9,
       "away_expected_goals": 2.9,
       "home_pp_minutes": 5.0,
       "away_pp_minutes": 4.9,
       "simulated_home_pp_minutes": 5.6,
-      "simulated_away_pp_minutes": 5.8,
+      "simulated_away_pp_minutes": 5.7,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 2,
       "away_rest_days": 2,
@@ -5657,9 +5671,9 @@
       "home_travel_48h_km": 0.0,
       "away_travel_48h_km": 1066.1,
       "home_goalie_mix": "Oettinger 96%, DeSmith 4%",
-      "away_goalie_mix": "Thompson 88%, Lindgren 12%",
+      "away_goalie_mix": "Thompson 96%, Lindgren 4%",
       "home_goalie_mix_html": "<strong>Oettinger 96%</strong>, DeSmith 4%",
-      "away_goalie_mix_html": "<strong>Thompson 88%</strong>, Lindgren 12%",
+      "away_goalie_mix_html": "<strong>Thompson 96%</strong>, Lindgren 4%",
       "home_factor_pushes": "Special teams & discipline; Skater quality; Team strength; Lineup & availability; Season & series context",
       "away_factor_pushes": "Shot attempts (Corsi/Fenwick); Recent form",
       "top_deciding_factor_items": [
@@ -5695,9 +5709,9 @@
       "venue_utc_offset": "-06:00",
       "start_time_label": "Dec 15, 2026 8:30 PM CST",
       "favorite_team": "DAL",
-      "favorite_win_prob": 50.1,
-      "confidence_edge": 0.2,
-      "forecast_as_of_utc": "2026-12-15T19:13:02.944132+00:00",
+      "favorite_win_prob": 50.3,
+      "confidence_edge": 0.6,
+      "forecast_as_of_utc": "2026-12-15T23:54:20.060424+00:00",
       "lineup_cutoff_utc": "2026-12-16T01:15:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
