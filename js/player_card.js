@@ -18,7 +18,7 @@
     const teen = n % 100 >= 11 && n % 100 <= 13;
     return `${n}${teen ? 'th' : ({ 1: 'st', 2: 'nd', 3: 'rd' }[n % 10] || 'th')}`;
   };
-  const sgn = (v, d = 3) => (v == null ? '—' : `${v >= 0 ? '+' : ''}${Number(v).toFixed(d)}`);
+  const sgn = (v, d = 2) => (v == null ? '—' : `${v >= 0 ? '+' : ''}${Number(v).toFixed(d)}`);
   let GROUP = 'pg'; // pg | all | tm | xp
   let DATA = null;
   let RINK = '';
@@ -27,7 +27,7 @@
 
   // fmt formats the value (default: signed impact); a value without a peer
   // percentile is shown without a fill, never as a 50% bar.
-  function bar(label, m, digits = 3, fmt = null) {
+  function bar(label, m, digits = 2, fmt = null) {
     const pct = mp(m);
     const v = m ? m.v : null;
     const shown = v == null ? '—' : (fmt ? fmt(v) : sgn(v, digits));
@@ -196,10 +196,10 @@
     const support = unc.support_coverage == null ? null : Math.round(unc.support_coverage * 100);
     const fmtShare = (v) => v == null ? '—' : `${Math.round(v * 100)}% of minutes`;
     return `
-  <section class="decision-shell" aria-label="SOAI player decision card">
+  <section class="decision-shell" aria-label="Player impact breakdown">
     <div class="decision-title">
-      <div><span class="eyebrow">SOAI player decision card</span><h2>Impact by decision context</h2></div>
-      <span class="decision-unit">Projected 5v5 goals above replacement /60</span>
+      <div><span class="eyebrow">Player impact breakdown</span><h2>Impact by role context</h2></div>
+      <span class="decision-unit">Projected 5v5 impact /60</span>
     </div>
 
     <div class="decision-values">
@@ -214,18 +214,17 @@
 
     <div class="decision-grid">
       <article class="decision-panel">
-        <div class="decision-panel-head"><div><span class="eyebrow">Attribution</span><h3>Actor and on-ice value</h3></div><span>${esc(cp.unit || '')}</span></div>
+        <div class="decision-panel-head"><div><span class="eyebrow">Impact split</span><h3>On-ice impact</h3></div><span>${esc(cp.unit || '')}</span></div>
         ${thinSample
-          ? `<div class="note">Not enough 5v5 ice time yet for a stable attribution (${Math.round(Number(unc.additive_toi_minutes))} of ${ATTRIBUTION_MIN_MINUTES} minutes).</div>`
+          ? `<div class="note">Not enough 5v5 ice time yet for a stable split (${Math.round(Number(unc.additive_toi_minutes))} of ${ATTRIBUTION_MIN_MINUTES} minutes).</div>`
           : `<div class="component-stack">
           ${componentRows.map((item) => `<div class="component-row">
             <div><b>${esc(item.label)}</b><small>${esc(item.description)}</small></div>
-            <div class="component-number ${Number(item.value) < 0 ? 'negative' : ''}">${sgn(item.value)}</div>
+            <div class="component-number ${Number(item.value) < 0 ? 'negative' : ''}">${sgn(item.value, 2)}</div>
             <span class="component-status">${esc(item.status)}</span>
-          </div>`).join('') || '<div class="note">Current additive attribution is unavailable.</div>'}
+          </div>`).join('') || '<div class="note">Current on-ice split is unavailable.</div>'}
         </div>
-        <div class="component-total"><span>Combined on-ice SOAI</span><strong class="${Number(cp.net_total) < 0 ? 'negative' : ''}">${sgn(cp.net_total)}</strong></div>
-        <div class="decision-note">${cp.reconciles ? 'Direct + enabling + suppression reconcile to the on-ice total.' : 'Component reconciliation is unavailable for this player.'}</div>`}
+        <div class="component-total"><span>Combined on-ice impact</span><strong class="${Number(cp.net_total) < 0 ? 'negative' : ''}">${sgn(cp.net_total, 2)}</strong></div>`}
       </article>
 
       <article class="decision-panel">
@@ -241,14 +240,13 @@
       </article>
 
       <article class="decision-panel">
-        <div class="decision-panel-head"><div><span class="eyebrow">Uncertainty</span><h3>Evidence behind the estimate</h3></div><span>${support == null ? 'Coverage unavailable' : `${support}% state support`}</span></div>
+        <div class="decision-panel-head"><div><span class="eyebrow">Sample &amp; uncertainty</span><h3>Sample behind the estimate</h3></div><span>${support == null ? 'Coverage unavailable' : `${support}% coverage`}</span></div>
         <div class="evidence-grid">
-          <div><b>${unc.additive_toi_minutes == null ? '—' : Math.round(unc.additive_toi_minutes)}</b><span>Additive TOI minutes</span></div>
-          <div><b>${unc.direct_actor_events == null ? '—' : Math.round(unc.direct_actor_events)}</b><span>Owned actions</span></div>
-          <div><b>${unc.effective_sample_size == null ? '—' : Math.round(unc.effective_sample_size)}</b><span>Effective episodes</span></div>
-          <div><b>${unc.neutral_sd_per60 == null ? '—' : `±${Number(unc.neutral_sd_per60).toFixed(2)}`}</b><span>Neutral uncertainty /60</span></div>
+          <div><b>${unc.additive_toi_minutes == null ? '—' : Math.round(unc.additive_toi_minutes)}</b><span>5v5 TOI minutes</span></div>
+          <div><b>${unc.direct_actor_events == null ? '—' : Math.round(unc.direct_actor_events)}</b><span>Tracked events</span></div>
+          <div><b>${unc.effective_sample_size == null ? '—' : Math.round(unc.effective_sample_size)}</b><span>Effective sample</span></div>
+          <div><b>${unc.neutral_sd_per60 == null ? '—' : `±${Number(unc.neutral_sd_per60).toFixed(2)}`}</b><span>Uncertainty /60</span></div>
         </div>
-        <div class="evidence-list">${(dc.evidence || []).map((item) => `<div><b>${esc(item.label)}</b><span>${esc(item.status)}</span></div>`).join('')}</div>
       </article>
 
       <article class="decision-panel portability-panel">
@@ -335,8 +333,8 @@
     <article class="panel">
       <div class="head"><h2>Defence</h2><span>vs ${esc(vsLabel)} · goals of impact /60</span></div>
       ${bar('Overall Defence /60', comp.def)}
-      ${bar('DZ-Faceoff Defence', c.dz_set, 4)}
-      ${bar('Rush Defence', c.dz_rush, 4)}
+      ${bar('DZ-Faceoff Defence', c.dz_set, 2)}
+      ${bar('Rush Defence', c.dz_rush, 2)}
       ${bar('Entry Prevention', sk.dv_def)}
       ${bar('Penalty Kill', comp.pk)}
       ${bar('Penalty Differential', comp.pen)}
@@ -410,16 +408,15 @@
       ${st.pace_pct != null
         ? `<div class="split"><div class="l" style="width:${st.pace_pct}%">${st.pace_pct}% pace</div><div class="r" style="width:${100 - st.pace_pct}%">${100 - st.pace_pct}% control</div></div>`
         : '<div class="note" style="margin:2px 0 12px">Not measured this season</div>'}
-      <b style="font-size:13px">Zone Entry Style (proxy)</b>
+      <b style="font-size:13px">Zone Entry Style</b>
       ${carryShare != null
-        ? `<div class="split"><div class="l" style="width:${100 - carryShare}%">${100 - carryShare}% dump</div><div class="r" style="width:${carryShare}%">${carryShare}% carry</div></div>
-      <div class="note" style="margin:-8px 0 12px">Experimental proxy: carry ~ ΔV offence pct, dump ~ territory-push pct</div>`
+        ? `<div class="split"><div class="l" style="width:${100 - carryShare}%">${100 - carryShare}% dump</div><div class="r" style="width:${carryShare}%">${carryShare}% carry</div></div>`
         : '<div class="note" style="margin:2px 0 12px">Not qualified</div>'}
       ${bar('Hits /60', st.hits60, 1)}
-      ${bar('Penalties drawn /60', st.pen_drawn60, 2)}
-      ${bar('Penalties taken /60', st.pen_taken60, 2)}
-      ${bar('Takeaways − Giveaways /60', st.tkgv60, 2)}
-      ${bar('Blocked shots /60', st.blk60, 2)}
+      ${bar('Penalties drawn /60', st.pen_drawn60, 1)}
+      ${bar('Penalties taken /60', st.pen_taken60, 1)}
+      ${bar('Takeaways − Giveaways /60', st.tkgv60, 1)}
+      ${bar('Blocked shots /60', st.blk60, 1)}
     </article>
   </section>
 

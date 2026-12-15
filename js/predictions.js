@@ -34,10 +34,6 @@
     return row.top_deciding_factors_html ? String(row.top_deciding_factors_html) : esc(row.top_deciding_factors || '');
   }
 
-  function formatMoneyline(value) {
-    return Number(value) > 0 ? `+${value}` : String(value);
-  }
-
   function renderLineupStatus(row) {
     const label = {
       estimated: 'Estimated lineup',
@@ -54,15 +50,10 @@
     if ((row.lineup_status === 'dressed' || row.lineup_status === 'final') && before) {
       const delta = Number(before.home_change_pct_points);
       const signed = delta > 0 ? `+${delta.toFixed(1)}` : delta.toFixed(1);
-      detail = `<div>${esc(row.home_team)} ${Number(before.home_win_prob).toFixed(1)}% (${esc(formatMoneyline(before.home_fair_moneyline))}) → ${Number(row.home_win_prob).toFixed(1)}% (${esc(formatMoneyline(row.home_fair_moneyline))}) · ${signed} pp</div>`;
+      detail = `<div>${esc(row.home_team)} ${Number(before.home_win_prob).toFixed(1)}% → ${Number(row.home_win_prob).toFixed(1)}% · ${signed} pp</div>`;
     }
     const clubs = confirmed ? ` · ${esc(confirmed)}` : '';
     return `<div class="sf-prediction-card-sub">${label}${clubs}${detail}</div>`;
-  }
-
-  function renderFairLines(row) {
-    if (row.away_fair_moneyline == null || row.home_fair_moneyline == null) return '';
-    return `<div class="sf-prediction-card-sub">Fair moneyline (away / home) ${esc(formatMoneyline(row.away_fair_moneyline))} / ${esc(formatMoneyline(row.home_fair_moneyline))}</div>`;
   }
 
   function renderPredictionCard(row) {
@@ -77,7 +68,6 @@
         <div class="sf-prediction-card-pick">${esc(row.favorite_team)} ${Number(row.favorite_win_prob || 0).toFixed(1)}%</div>
         <div class="sf-prediction-card-meta">${esc(formatGameDateTime(row))}</div>
         ${renderLineupStatus(row)}
-        ${renderFairLines(row)}
         <div class="sf-prediction-card-sub">Edge ${Number(row.confidence_edge || 0).toFixed(1)} pts</div>
         <div class="sf-prediction-card-prob-grid">
           <div class="sf-prediction-card-prob"><span class="sf-prediction-card-prob-label">${esc(awayTeam)} Win</span><span class="sf-prediction-card-prob-value">${Number(row.away_win_prob || 0).toFixed(1)}%</span></div>
@@ -85,7 +75,7 @@
           <div class="sf-prediction-card-prob"><span class="sf-prediction-card-prob-label">OT</span><span class="sf-prediction-card-prob-value">${Number(row.ot_prob || 0).toFixed(1)}%</span></div>
         </div>
         <div class="sf-prediction-card-detail-grid">
-          <div class="sf-prediction-card-detail"><span class="sf-prediction-card-detail-label">xG</span><span class="sf-prediction-card-detail-value">${Number(row.away_expected_goals || 0).toFixed(2)} - ${Number(row.home_expected_goals || 0).toFixed(2)}</span></div>
+          <div class="sf-prediction-card-detail"><span class="sf-prediction-card-detail-label">xG</span><span class="sf-prediction-card-detail-value">${Number(row.away_expected_goals || 0).toFixed(1)} - ${Number(row.home_expected_goals || 0).toFixed(1)}</span></div>
           <div class="sf-prediction-card-detail"><span class="sf-prediction-card-detail-label">Sim PP time</span><span class="sf-prediction-card-detail-value">${Number(row.simulated_away_pp_minutes || 0).toFixed(1)} - ${Number(row.simulated_home_pp_minutes || 0).toFixed(1)}</span></div>
           <div class="sf-prediction-card-detail"><span class="sf-prediction-card-detail-label">Rest</span><span class="sf-prediction-card-detail-value">${formatRestHours(row.away_rest_hours, row.away_rest_days)} / ${formatRestHours(row.home_rest_hours, row.home_rest_days)}</span></div>
           <div class="sf-prediction-card-detail"><span class="sf-prediction-card-detail-label">Travel 48h</span><span class="sf-prediction-card-detail-value">${formatTravelKm(row.away_travel_48h_km)} / ${formatTravelKm(row.home_travel_48h_km)}</span></div>

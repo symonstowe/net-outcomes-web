@@ -27,18 +27,18 @@
   // dimensions span four orders of magnitude, so a single shared format
   // rendered the whole puck-recovery column as 0.00.
   const DECIMALS = {
-  'soai_overall_per100': 3,
-  'soai_total_offense_per100': 3,
-  'soai_total_defense_per100': 3,
+  'soai_overall_per100': 2,
+  'soai_total_offense_per100': 2,
+  'soai_total_defense_per100': 2,
   'soai_all_situations_gar': 1,
   'soai_powerplay_gar': 1,
   'soai_pk_gar': 1,
   'median_ev_toi_min': 1,
   'median_all_toi_min': 1,
-  'kalman_trade_5v5_per100': 3,
-  'kalman_trade_off_per100': 3,
-  'kalman_trade_def_per100': 3,
-  'kalman_trend_per100': 3,
+  'kalman_trade_5v5_per100': 2,
+  'kalman_trade_off_per100': 2,
+  'kalman_trade_def_per100': 2,
+  'kalman_trend_per100': 2,
   'soai_discipline_per100': 4,
   'soai_pp_generation': 2
 };
