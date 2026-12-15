@@ -4710,16 +4710,16 @@
       "home_team": "MTL",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-      "home_win_prob": 61.0,
-      "away_win_prob": 39.0,
+      "home_win_prob": 58.9,
+      "away_win_prob": 41.1,
       "probability_model": "game-model-v7.4-multitarget/20262027/season-platt",
-      "ot_prob": 22.3,
-      "home_expected_goals": 3.24,
-      "away_expected_goals": 2.74,
-      "home_pp_minutes": 4.93,
-      "away_pp_minutes": 4.91,
-      "simulated_home_pp_minutes": 5.39,
-      "simulated_away_pp_minutes": 5.76,
+      "ot_prob": 21.9,
+      "home_expected_goals": 3.16,
+      "away_expected_goals": 2.82,
+      "home_pp_minutes": 4.98,
+      "away_pp_minutes": 4.96,
+      "simulated_home_pp_minutes": 5.49,
+      "simulated_away_pp_minutes": 5.82,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 1,
       "away_rest_days": 1,
@@ -4731,7 +4731,7 @@
       "away_goalie_mix": "Levi 96%, Jarry 4%",
       "home_goalie_mix_html": "<strong>Dobes 96%</strong>, Fowler 4%",
       "away_goalie_mix_html": "<strong>Levi 96%</strong>, Jarry 4%",
-      "home_factor_pushes": "Skater quality; Team strength; Simulator; Shot attempts (Corsi/Fenwick); Lineup & availability",
+      "home_factor_pushes": "Skater quality; Team strength; Simulator; Shot attempts (Corsi/Fenwick); Recent form",
       "away_factor_pushes": "Special teams & discipline; Standings & motivation",
       "top_deciding_factor_items": [
         {
@@ -4766,17 +4766,25 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 14, 2026 7:30 PM EST",
       "favorite_team": "MTL",
-      "favorite_win_prob": 61.0,
-      "confidence_edge": 22.1,
-      "home_fair_moneyline": -157,
-      "away_fair_moneyline": 157,
-      "forecast_as_of_utc": "2026-12-15T00:16:52.709343+00:00",
+      "favorite_win_prob": 58.9,
+      "confidence_edge": 17.8,
+      "home_fair_moneyline": -143,
+      "away_fair_moneyline": 143,
+      "forecast_as_of_utc": "2026-12-15T00:22:53.182809+00:00",
       "lineup_cutoff_utc": "2026-12-14T23:15:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "cutoff_utc": "2026-12-15T00:16:52.709343+00:00",
-        "evidence_utc": "2026-12-15T00:08:21.789309+00:00",
+        "cutoff_utc": "2026-12-15T00:22:53.182809+00:00",
+        "evidence_utc": "2026-12-15T00:22:03.857479+00:00",
         "skaters": {
+          "EDM": {
+            "in": [
+              8479368
+            ],
+            "out": [
+              8482759
+            ]
+          },
           "MTL": {
             "in": [
               8482737,
@@ -4795,7 +4803,7 @@
         "away_win_prob": 41.0,
         "home_fair_moneyline": -144,
         "away_fair_moneyline": 144,
-        "home_change_pct_points": 2.03
+        "home_change_pct_points": -0.1
       },
       "top_factors": [
         "Skater quality (MTL)",
