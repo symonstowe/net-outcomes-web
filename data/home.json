@@ -5255,16 +5255,16 @@
       "home_team": "STL",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-      "home_win_prob": 50.5,
-      "away_win_prob": 49.5,
+      "home_win_prob": 51.5,
+      "away_win_prob": 48.5,
       "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-      "ot_prob": 21.2,
+      "ot_prob": 21.4,
       "home_expected_goals": 3.0,
       "away_expected_goals": 3.0,
       "home_pp_minutes": 4.8,
       "away_pp_minutes": 4.6,
-      "simulated_home_pp_minutes": 5.6,
-      "simulated_away_pp_minutes": 5.2,
+      "simulated_home_pp_minutes": 5.5,
+      "simulated_away_pp_minutes": 5.1,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 1,
       "away_rest_days": 2,
@@ -5276,14 +5276,9 @@
       "away_goalie_mix": "Skinner 96%, Daws 4%",
       "home_goalie_mix_html": "<strong>Hofer 96%</strong>, Binnington 4%",
       "away_goalie_mix_html": "<strong>Skinner 96%</strong>, Daws 4%",
-      "home_factor_pushes": "Special teams & discipline; Team strength; Simulator; Goaltending; Season & series context",
-      "away_factor_pushes": "Lineup & availability; Rest & travel; Skater quality; Recent form",
+      "home_factor_pushes": "Special teams & discipline; Team strength; Goaltending; Season & series context; Simulator",
+      "away_factor_pushes": "Rest & travel; Skater quality; Lineup & availability; Recent form",
       "top_deciding_factor_items": [
-        {
-          "label": "Lineup & availability",
-          "edge_team": "WPG",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-        },
         {
           "label": "Special teams & discipline",
           "edge_team": "STL",
@@ -5303,23 +5298,36 @@
           "label": "Skater quality",
           "edge_team": "WPG",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
+        },
+        {
+          "label": "Lineup & availability",
+          "edge_team": "WPG",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WPG_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/STL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/STL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WPG_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WPG_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Lineup & availability (WPG); Special teams & discipline (STL); Team strength (STL); Rest & travel (WPG); Skater quality (WPG)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/STL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/STL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WPG_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WPG_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WPG_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Special teams & discipline (STL); Team strength (STL); Rest & travel (WPG); Skater quality (WPG); Lineup & availability (WPG)",
       "venue_timezone": "US/Central",
       "venue_utc_offset": "-06:00",
       "start_time_label": "Dec 15, 2026 7:00 PM CST",
       "favorite_team": "STL",
-      "favorite_win_prob": 50.5,
-      "confidence_edge": 1.0,
-      "forecast_as_of_utc": "2026-12-16T00:46:51.427302+00:00",
+      "favorite_win_prob": 51.5,
+      "confidence_edge": 3.0,
+      "forecast_as_of_utc": "2026-12-16T00:55:21.784710+00:00",
       "lineup_cutoff_utc": "2026-12-15T23:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "cutoff_utc": "2026-12-16T00:46:51.427302+00:00",
-        "evidence_utc": "2026-12-16T00:38:30.252647+00:00",
+        "cutoff_utc": "2026-12-16T00:55:21.784710+00:00",
+        "evidence_utc": "2026-12-16T00:53:14.486968+00:00",
         "skaters": {
+          "STL": {
+            "in": [
+              8481580
+            ],
+            "out": [
+              8480023
+            ]
+          },
           "WPG": {
             "in": [
               8476480,
@@ -5339,21 +5347,16 @@
         "forecast_as_of_utc": "2026-12-15T17:49:12.963294+00:00",
         "home_win_prob": 50.7,
         "away_win_prob": 49.3,
-        "home_change_pct_points": -0.2
+        "home_change_pct_points": 0.8
       },
       "top_factors": [
-        "Lineup & availability (WPG)",
         "Special teams & discipline (STL)",
         "Team strength (STL)",
         "Rest & travel (WPG)",
-        "Skater quality (WPG)"
+        "Skater quality (WPG)",
+        "Lineup & availability (WPG)"
       ],
       "top_factor_items": [
-        {
-          "label": "Lineup & availability",
-          "edge_team": "WPG",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
-        },
         {
           "label": "Special teams & discipline",
           "edge_team": "STL",
@@ -5371,6 +5374,11 @@
         },
         {
           "label": "Skater quality",
+          "edge_team": "WPG",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
+        },
+        {
+          "label": "Lineup & availability",
           "edge_team": "WPG",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg"
         }
