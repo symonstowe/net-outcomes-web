@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16 00:58 UTC",
-  "last_updated_utc": "2026-12-16 00:58 UTC",
-  "last_updated_iso": "2026-12-16T00:58:53.022001+00:00",
+  "generated_at": "2026-12-16 01:16 UTC",
+  "last_updated_utc": "2026-12-16 01:16 UTC",
+  "last_updated_iso": "2026-12-16T01:16:56.735469+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -984,10 +984,10 @@
         "home_team": "DAL",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-        "home_win_prob": 50.3,
-        "away_win_prob": 49.7,
+        "home_win_prob": 50.2,
+        "away_win_prob": 49.8,
         "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-        "ot_prob": 20.9,
+        "ot_prob": 22.2,
         "home_expected_goals": 2.9,
         "away_expected_goals": 2.9,
         "home_pp_minutes": 5.0,
@@ -1040,11 +1040,18 @@
         "venue_utc_offset": "-06:00",
         "start_time_label": "Dec 15, 2026 8:30 PM CST",
         "favorite_team": "DAL",
-        "favorite_win_prob": 50.3,
-        "confidence_edge": 0.6,
-        "forecast_as_of_utc": "2026-12-15T23:54:20.060424+00:00",
+        "favorite_win_prob": 50.2,
+        "confidence_edge": 0.4,
+        "forecast_as_of_utc": "2026-12-16T01:16:56.735469+00:00",
         "lineup_cutoff_utc": "2026-12-16T01:15:00+00:00",
-        "lineup_status": "estimated"
+        "lineup_status": "unverified",
+        "before_lineups": {
+          "forecast_as_of_utc": "2026-12-15T23:54:20.060424+00:00",
+          "home_win_prob": 50.3,
+          "away_win_prob": 49.7,
+          "home_change_pct_points": -0.1
+        },
+        "lineup_checked_at_utc": "2026-12-16T01:16:56.735469+00:00"
       },
       {
         "game_id": 2026020547,
