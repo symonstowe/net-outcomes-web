@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16 01:16 UTC",
-  "last_updated_utc": "2026-12-16 01:16 UTC",
-  "last_updated_iso": "2026-12-16T01:16:56.735469+00:00",
+  "generated_at": "2026-12-16 01:50 UTC",
+  "last_updated_utc": "2026-12-16 01:50 UTC",
+  "last_updated_iso": "2026-12-16T01:50:10.005781+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -907,15 +907,15 @@
         "home_team": "UTA",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027",
-        "home_win_prob": 48.4,
-        "away_win_prob": 51.6,
+        "home_win_prob": 48.7,
+        "away_win_prob": 51.3,
         "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-        "ot_prob": 21.9,
+        "ot_prob": 21.4,
         "home_expected_goals": 2.9,
         "away_expected_goals": 3.1,
         "home_pp_minutes": 4.9,
         "away_pp_minutes": 4.7,
-        "simulated_home_pp_minutes": 5.7,
+        "simulated_home_pp_minutes": 5.8,
         "simulated_away_pp_minutes": 5.3,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 0,
@@ -924,12 +924,12 @@
         "away_rest_hours": 98.0,
         "home_travel_48h_km": 2070.9,
         "away_travel_48h_km": 2929.9,
-        "home_goalie_mix": "Cossa 88%, Vejmelka 12%",
+        "home_goalie_mix": "Cossa 96%, Vejmelka 4%",
         "away_goalie_mix": "Sorokin 96%, Varlamov 4%",
-        "home_goalie_mix_html": "<strong>Cossa 88%</strong>, Vejmelka 12%",
+        "home_goalie_mix_html": "<strong>Cossa 96%</strong>, Vejmelka 4%",
         "away_goalie_mix_html": "<strong>Sorokin 96%</strong>, Varlamov 4%",
-        "home_factor_pushes": "Special teams & discipline; Skater quality; Shot attempts (Corsi/Fenwick); Recent form; Team strength",
-        "away_factor_pushes": "Rest & travel; Goaltending; Simulator",
+        "home_factor_pushes": "Special teams & discipline; Skater quality; Team strength; Shot attempts (Corsi/Fenwick); Recent form",
+        "away_factor_pushes": "Rest & travel; Goaltending; Simulator; Lineup & availability",
         "top_deciding_factor_items": [
           {
             "label": "Rest & travel",
@@ -952,29 +952,46 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg"
           },
           {
-            "label": "Shot attempts (Corsi/Fenwick)",
+            "label": "Team strength",
             "edge_team": "UTA",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Rest & travel (NYI); Special teams & discipline (UTA); Skater quality (UTA); Goaltending (NYI); Shot attempts (Corsi/Fenwick) (UTA)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Rest & travel (NYI); Special teams & discipline (UTA); Skater quality (UTA); Goaltending (NYI); Team strength (UTA)",
         "venue_timezone": "America/Denver",
         "venue_utc_offset": "-07:00",
         "start_time_label": "Dec 15, 2026 7:00 PM MST",
         "favorite_team": "NYI",
-        "favorite_win_prob": 51.6,
-        "confidence_edge": 3.2,
-        "forecast_as_of_utc": "2026-12-16T00:46:51.427302+00:00",
+        "favorite_win_prob": 51.3,
+        "confidence_edge": 2.6,
+        "forecast_as_of_utc": "2026-12-16T01:50:10.005781+00:00",
         "lineup_cutoff_utc": "2026-12-16T00:45:00+00:00",
-        "lineup_status": "unverified",
+        "lineup_status": "final",
+        "lineup_update": {
+          "cutoff_utc": "2026-12-16T01:50:10.005781+00:00",
+          "evidence_utc": "2026-12-16T01:37:09.997447+00:00",
+          "skaters": {
+            "NYI": {
+              "in": [
+                8483441
+              ],
+              "out": [
+                8484221
+              ]
+            },
+            "UTA": {
+              "in": [],
+              "out": []
+            }
+          }
+        },
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-15T18:53:58.010102+00:00",
           "home_win_prob": 48.1,
           "away_win_prob": 51.9,
-          "home_change_pct_points": 0.3
-        },
-        "lineup_checked_at_utc": "2026-12-16T00:46:51.427302+00:00"
+          "home_change_pct_points": 0.6
+        }
       },
       {
         "game_id": 2026020546,
