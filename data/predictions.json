@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16 00:41 UTC",
-  "last_updated_utc": "2026-12-16 00:41 UTC",
-  "last_updated_iso": "2026-12-16T00:41:52.571125+00:00",
+  "generated_at": "2026-12-16 00:46 UTC",
+  "last_updated_utc": "2026-12-16 00:46 UTC",
+  "last_updated_iso": "2026-12-16T00:46:51.427302+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -666,11 +666,11 @@
         "favorite_team": "STL",
         "favorite_win_prob": 50.5,
         "confidence_edge": 1.0,
-        "forecast_as_of_utc": "2026-12-16T00:41:52.571125+00:00",
+        "forecast_as_of_utc": "2026-12-16T00:46:51.427302+00:00",
         "lineup_cutoff_utc": "2026-12-15T23:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "cutoff_utc": "2026-12-16T00:41:52.571125+00:00",
+          "cutoff_utc": "2026-12-16T00:46:51.427302+00:00",
           "evidence_utc": "2026-12-16T00:38:30.252647+00:00",
           "skaters": {
             "WPG": {
@@ -761,11 +761,11 @@
         "favorite_team": "NSH",
         "favorite_win_prob": 67.1,
         "confidence_edge": 34.2,
-        "forecast_as_of_utc": "2026-12-16T00:38:20.028801+00:00",
+        "forecast_as_of_utc": "2026-12-16T00:46:51.427302+00:00",
         "lineup_cutoff_utc": "2026-12-15T23:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "cutoff_utc": "2026-12-16T00:38:20.028801+00:00",
+          "cutoff_utc": "2026-12-16T00:46:51.427302+00:00",
           "evidence_utc": "2026-12-16T00:34:03.443225+00:00",
           "skaters": {
             "SEA": {
@@ -847,11 +847,11 @@
         "favorite_team": "MIN",
         "favorite_win_prob": 66.6,
         "confidence_edge": 33.2,
-        "forecast_as_of_utc": "2026-12-16T00:38:20.028801+00:00",
+        "forecast_as_of_utc": "2026-12-16T00:46:51.427302+00:00",
         "lineup_cutoff_utc": "2026-12-15T23:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "cutoff_utc": "2026-12-16T00:38:20.028801+00:00",
+          "cutoff_utc": "2026-12-16T00:46:51.427302+00:00",
           "evidence_utc": "2026-12-16T00:34:04.811251+00:00",
           "skaters": {
             "MIN": {
@@ -891,15 +891,15 @@
         "home_team": "UTA",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027",
-        "home_win_prob": 48.1,
-        "away_win_prob": 51.9,
+        "home_win_prob": 48.4,
+        "away_win_prob": 51.6,
         "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-        "ot_prob": 21.4,
+        "ot_prob": 21.9,
         "home_expected_goals": 2.9,
         "away_expected_goals": 3.1,
         "home_pp_minutes": 4.9,
         "away_pp_minutes": 4.7,
-        "simulated_home_pp_minutes": 5.8,
+        "simulated_home_pp_minutes": 5.7,
         "simulated_away_pp_minutes": 5.3,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 0,
@@ -913,7 +913,7 @@
         "home_goalie_mix_html": "<strong>Cossa 88%</strong>, Vejmelka 12%",
         "away_goalie_mix_html": "<strong>Sorokin 96%</strong>, Varlamov 4%",
         "home_factor_pushes": "Special teams & discipline; Skater quality; Shot attempts (Corsi/Fenwick); Recent form; Team strength",
-        "away_factor_pushes": "Rest & travel; Goaltending; Simulator; Lineup & availability",
+        "away_factor_pushes": "Rest & travel; Goaltending; Simulator",
         "top_deciding_factor_items": [
           {
             "label": "Rest & travel",
@@ -947,11 +947,18 @@
         "venue_utc_offset": "-07:00",
         "start_time_label": "Dec 15, 2026 7:00 PM MST",
         "favorite_team": "NYI",
-        "favorite_win_prob": 51.9,
-        "confidence_edge": 3.8,
-        "forecast_as_of_utc": "2026-12-15T18:53:58.010102+00:00",
+        "favorite_win_prob": 51.6,
+        "confidence_edge": 3.2,
+        "forecast_as_of_utc": "2026-12-16T00:46:51.427302+00:00",
         "lineup_cutoff_utc": "2026-12-16T00:45:00+00:00",
-        "lineup_status": "estimated"
+        "lineup_status": "unverified",
+        "before_lineups": {
+          "forecast_as_of_utc": "2026-12-15T18:53:58.010102+00:00",
+          "home_win_prob": 48.1,
+          "away_win_prob": 51.9,
+          "home_change_pct_points": 0.3
+        },
+        "lineup_checked_at_utc": "2026-12-16T00:46:51.427302+00:00"
       },
       {
         "game_id": 2026020546,
