@@ -4622,11 +4622,11 @@
       "favorite_team": "COL",
       "favorite_win_prob": 75.3,
       "confidence_edge": 50.6,
-      "forecast_as_of_utc": "2026-12-17T01:44:15.538141+00:00",
+      "forecast_as_of_utc": "2026-12-17T01:47:22.022442+00:00",
       "lineup_cutoff_utc": "2026-12-17T00:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "cutoff_utc": "2026-12-17T01:44:15.538141+00:00",
+        "cutoff_utc": "2026-12-17T01:47:22.022442+00:00",
         "evidence_utc": "2026-12-17T01:41:11.862773+00:00",
         "skaters": {
           "COL": {
@@ -4758,7 +4758,7 @@
       "favorite_team": "ANA",
       "favorite_win_prob": 71.7,
       "confidence_edge": 43.4,
-      "forecast_as_of_utc": "2026-12-17T01:32:08.439890+00:00",
+      "forecast_as_of_utc": "2026-12-17T01:47:22.022442+00:00",
       "lineup_cutoff_utc": "2026-12-17T00:45:00+00:00",
       "lineup_status": "unverified",
       "before_lineups": {
@@ -4868,9 +4868,16 @@
       "favorite_team": "VGK",
       "favorite_win_prob": 66.2,
       "confidence_edge": 32.4,
-      "forecast_as_of_utc": "2026-12-17T00:33:59.447642+00:00",
+      "forecast_as_of_utc": "2026-12-17T01:47:22.022442+00:00",
       "lineup_cutoff_utc": "2026-12-17T01:45:00+00:00",
-      "lineup_status": "estimated",
+      "lineup_status": "unverified",
+      "before_lineups": {
+        "forecast_as_of_utc": "2026-12-17T00:33:59.447642+00:00",
+        "home_win_prob": 66.2,
+        "away_win_prob": 33.8,
+        "home_change_pct_points": 0.0
+      },
+      "lineup_checked_at_utc": "2026-12-17T01:47:22.022442+00:00",
       "top_factors": [
         "Team strength (VGK)",
         "Simulator (VGK)",
