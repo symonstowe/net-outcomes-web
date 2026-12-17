@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-17 16:46 UTC",
-  "last_updated_utc": "2026-12-17 16:46 UTC",
-  "last_updated_iso": "2026-12-17T16:46:55.211414+00:00",
+  "generated_at": "2026-12-17 17:01 UTC",
+  "last_updated_utc": "2026-12-17 17:01 UTC",
+  "last_updated_iso": "2026-12-17T17:01:47.195937+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -227,16 +227,16 @@
         "home_team": "WSH",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-        "home_win_prob": 69.7,
-        "away_win_prob": 30.3,
+        "home_win_prob": 68.7,
+        "away_win_prob": 31.3,
         "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-        "ot_prob": 20.7,
+        "ot_prob": 21.1,
         "home_expected_goals": 3.2,
         "away_expected_goals": 2.7,
         "home_pp_minutes": 4.9,
         "away_pp_minutes": 4.8,
         "simulated_home_pp_minutes": 5.4,
-        "simulated_away_pp_minutes": 5.6,
+        "simulated_away_pp_minutes": 5.5,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 1,
         "away_rest_days": 1,
@@ -248,16 +248,16 @@
         "away_goalie_mix": "Postava 96%, Tarasov 2%, Gibson 2%",
         "home_goalie_mix_html": "<strong>Thompson 96%</strong>, Lindgren 4%",
         "away_goalie_mix_html": "<strong>Postava 96%</strong>, Tarasov 2%, Gibson 2%",
-        "home_factor_pushes": "Team strength; Skater quality; Simulator; Recent form; Shot attempts (Corsi/Fenwick)",
-        "away_factor_pushes": "Goaltending; Rest & travel",
+        "home_factor_pushes": "Skater quality; Team strength; Simulator; Recent form; Shot attempts (Corsi/Fenwick)",
+        "away_factor_pushes": "Lineup & availability; Goaltending; Rest & travel",
         "top_deciding_factor_items": [
           {
-            "label": "Team strength",
+            "label": "Skater quality",
             "edge_team": "WSH",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
           },
           {
-            "label": "Skater quality",
+            "label": "Team strength",
             "edge_team": "WSH",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
           },
@@ -277,15 +277,15 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Team strength (WSH); Skater quality (WSH); Simulator (WSH); Recent form (WSH); Shot attempts (Corsi/Fenwick) (WSH)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Skater quality (WSH); Team strength (WSH); Simulator (WSH); Recent form (WSH); Shot attempts (Corsi/Fenwick) (WSH)",
         "venue_timezone": "US/Eastern",
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 17, 2026 7:00 PM EST",
         "favorite_team": "WSH",
-        "favorite_win_prob": 69.7,
-        "confidence_edge": 39.4,
-        "forecast_as_of_utc": "2026-12-17T16:46:55.211414+00:00",
+        "favorite_win_prob": 68.7,
+        "confidence_edge": 37.4,
+        "forecast_as_of_utc": "2026-12-17T17:01:47.195937+00:00",
         "lineup_cutoff_utc": "2026-12-17T22:45:00+00:00",
         "lineup_status": "estimated"
       },
