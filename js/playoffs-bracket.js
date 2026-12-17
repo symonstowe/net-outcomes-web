@@ -953,14 +953,29 @@
         if (teamId) selectTeam(teamId, true);
       });
 
+    const selectableTeamsMap = new Map();
+    teams
+      .filter((team) => team.teamId)
+      .forEach((team) => {
+        if (!selectableTeamsMap.has(team.teamId)) {
+          selectableTeamsMap.set(team.teamId, team);
+        }
+      });
+    (standings || []).forEach((row) => {
+      const teamId = row && row.team;
+      if (!teamId || selectableTeamsMap.has(teamId)) return;
+      selectableTeamsMap.set(teamId, {
+        teamId,
+        conf: CONF_TO_SIDE[row.conference] || row.conference || '',
+        name: row.full_name || teamId,
+        color: teamColor(teamId),
+        probs: { start: 0, r2: 0, cf: 0, final: 0, cup: 0 },
+      });
+    });
+
     if (select) {
-      const selectableTeams = Array.from(
-        new Map(
-          teams
-            .filter((team) => team.teamId)
-            .map((team) => [team.teamId, team]),
-        ).values(),
-      ).sort((a, b) => a.name.localeCompare(b.name));
+      const selectableTeams = Array.from(selectableTeamsMap.values())
+        .sort((a, b) => a.name.localeCompare(b.name));
       select.selectAll('option').remove();
       select.append('option').attr('value', '').text('None — show all teams');
       select.selectAll('option.team-option')
@@ -1058,7 +1073,7 @@
     }
 
     function selectTeam(id, update) {
-      const t = teams.find((x) => x.teamId === id);
+      const t = teams.find((x) => x.teamId === id) || selectableTeamsMap.get(id);
       if (!t) return;
       if (update && select) select.property('value', id);
       flows.selectAll('.flow-ribbon')
@@ -1100,7 +1115,7 @@
       }
       if (details) {
         const sRow = standingsMap.get(id) || {};
-        const possibleSeeds = Array.from(new Set(teamPaths.map((path) => path.seed))).join(', ');
+        const possibleSeeds = Array.from(new Set(teamPaths.map((path) => path.seed))).join(', ') || 'None';
         const totalR1 = Number(sRow.win_round1_pct ?? (t.probs.r2 * 100)) / 100;
         const totalR2 = Number(sRow.win_round2_pct ?? (t.probs.cf * 100)) / 100;
         const totalConf = Number(sRow.win_conf_pct ?? (t.probs.final * 100)) / 100;
