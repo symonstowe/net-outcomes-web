@@ -5104,15 +5104,15 @@
       "home_team": "COL",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-      "home_win_prob": 56.4,
-      "away_win_prob": 43.6,
+      "home_win_prob": 57.0,
+      "away_win_prob": 43.0,
       "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-      "ot_prob": 21.2,
+      "ot_prob": 20.7,
       "home_expected_goals": 3.1,
       "away_expected_goals": 2.8,
       "home_pp_minutes": 5.0,
       "away_pp_minutes": 4.7,
-      "simulated_home_pp_minutes": 5.5,
+      "simulated_home_pp_minutes": 5.6,
       "simulated_away_pp_minutes": 5.6,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 1,
@@ -5121,12 +5121,12 @@
       "away_rest_hours": 24.0,
       "home_travel_48h_km": 0.0,
       "away_travel_48h_km": 3034.1,
-      "home_goalie_mix": "Wedgewood 48%, Blackwood 39%, Nabokov 13%",
+      "home_goalie_mix": "Wedgewood 96%, Blackwood 3%, Nabokov 1%",
       "away_goalie_mix": "Kochetkov 88%, Bussi 12%",
-      "home_goalie_mix_html": "<strong>Wedgewood 48%</strong>, Blackwood 39%, Nabokov 13%",
+      "home_goalie_mix_html": "<strong>Wedgewood 96%</strong>, Blackwood 3%, Nabokov 1%",
       "away_goalie_mix_html": "<strong>Kochetkov 88%</strong>, Bussi 12%",
-      "home_factor_pushes": "Rest & travel; Lineup & availability; Simulator; Season & series context; Skater quality",
-      "away_factor_pushes": "Special teams & discipline; Team strength; Shot attempts (Corsi/Fenwick); Standings & motivation; Goaltending",
+      "home_factor_pushes": "Rest & travel; Simulator; Lineup & availability; Season & series context; Skater quality",
+      "away_factor_pushes": "Special teams & discipline; Shot attempts (Corsi/Fenwick); Team strength; Standings & motivation; Goaltending",
       "top_deciding_factor_items": [
         {
           "label": "Rest & travel",
@@ -5139,9 +5139,9 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
         },
         {
-          "label": "Team strength",
-          "edge_team": "CAR",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
+          "label": "Simulator",
+          "edge_team": "COL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
         },
         {
           "label": "Shot attempts (Corsi/Fenwick)",
@@ -5149,28 +5149,28 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
         },
         {
-          "label": "Lineup & availability",
-          "edge_team": "COL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
+          "label": "Team strength",
+          "edge_team": "CAR",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CAR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CAR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CAR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Rest & travel (COL); Special teams & discipline (CAR); Team strength (CAR); Shot attempts (Corsi/Fenwick) (CAR); Lineup & availability (COL)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CAR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Shot attempts (Corsi/Fenwick)</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CAR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CAR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Rest & travel (COL); Special teams & discipline (CAR); Simulator (COL); Shot attempts (Corsi/Fenwick) (CAR); Team strength (CAR)",
       "venue_timezone": "America/Denver",
       "venue_utc_offset": "-07:00",
       "start_time_label": "Dec 18, 2026 7:00 PM MST",
       "favorite_team": "COL",
-      "favorite_win_prob": 56.4,
-      "confidence_edge": 12.8,
-      "forecast_as_of_utc": "2026-12-18T16:11:18.898583+00:00",
+      "favorite_win_prob": 57.0,
+      "confidence_edge": 14.0,
+      "forecast_as_of_utc": "2026-12-18T18:30:33.655220+00:00",
       "lineup_cutoff_utc": "2026-12-19T00:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
         "Rest & travel (COL)",
         "Special teams & discipline (CAR)",
-        "Team strength (CAR)",
+        "Simulator (COL)",
         "Shot attempts (Corsi/Fenwick) (CAR)",
-        "Lineup & availability (COL)"
+        "Team strength (CAR)"
       ],
       "top_factor_items": [
         {
@@ -5184,9 +5184,9 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
         },
         {
-          "label": "Team strength",
-          "edge_team": "CAR",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
+          "label": "Simulator",
+          "edge_team": "COL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
         },
         {
           "label": "Shot attempts (Corsi/Fenwick)",
@@ -5194,9 +5194,9 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
         },
         {
-          "label": "Lineup & availability",
-          "edge_team": "COL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
+          "label": "Team strength",
+          "edge_team": "CAR",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
         }
       ]
     },
