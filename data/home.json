@@ -4538,11 +4538,11 @@
       "favorite_team": "NSH",
       "favorite_win_prob": 57.4,
       "confidence_edge": 14.8,
-      "forecast_as_of_utc": "2026-12-18T23:40:17.820743+00:00",
+      "forecast_as_of_utc": "2026-12-18T23:46:17.796964+00:00",
       "lineup_cutoff_utc": "2026-12-18T22:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "cutoff_utc": "2026-12-18T23:40:17.820743+00:00",
+        "cutoff_utc": "2026-12-18T23:46:17.796964+00:00",
         "evidence_utc": "2026-12-18T23:40:05.949989+00:00",
         "skaters": {
           "NSH": {
@@ -4664,7 +4664,7 @@
       "favorite_team": "PHI",
       "favorite_win_prob": 64.5,
       "confidence_edge": 29.0,
-      "forecast_as_of_utc": "2026-12-18T23:33:23.921313+00:00",
+      "forecast_as_of_utc": "2026-12-18T23:46:17.796964+00:00",
       "lineup_cutoff_utc": "2026-12-18T22:45:00+00:00",
       "lineup_status": "unverified",
       "before_lineups": {
@@ -4774,11 +4774,11 @@
       "favorite_team": "PIT",
       "favorite_win_prob": 57.9,
       "confidence_edge": 15.8,
-      "forecast_as_of_utc": "2026-12-18T23:41:46.288156+00:00",
+      "forecast_as_of_utc": "2026-12-18T23:46:17.796964+00:00",
       "lineup_cutoff_utc": "2026-12-18T22:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "cutoff_utc": "2026-12-18T23:41:46.288156+00:00",
+        "cutoff_utc": "2026-12-18T23:46:17.796964+00:00",
         "evidence_utc": "2026-12-18T23:33:24.132520+00:00",
         "skaters": {
           "PIT": {
@@ -5020,10 +5020,15 @@
       "favorite_team": "MIN",
       "favorite_win_prob": 69.4,
       "confidence_edge": 38.8,
-      "forecast_as_of_utc": "2026-12-18T22:03:51.572249+00:00",
+      "forecast_as_of_utc": "2026-12-18T23:46:17.796964+00:00",
       "lineup_cutoff_utc": "2026-12-18T23:45:00+00:00",
       "lineup_status": "unverified",
-      "lineup_checked_at_utc": "2026-12-18T23:45:08.240283+00:00",
+      "before_lineups": {
+        "forecast_as_of_utc": "2026-12-18T22:03:51.572249+00:00",
+        "home_win_prob": 69.4,
+        "away_win_prob": 30.6,
+        "home_change_pct_points": 0.0
+      },
       "top_factors": [
         "Team strength (MIN)",
         "Skater quality (MIN)",
