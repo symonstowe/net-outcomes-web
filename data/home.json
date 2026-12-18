@@ -4564,16 +4564,16 @@
       "home_team": "NYR",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-      "home_win_prob": 44.4,
-      "away_win_prob": 55.6,
+      "home_win_prob": 44.5,
+      "away_win_prob": 55.5,
       "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-      "ot_prob": 20.9,
+      "ot_prob": 20.6,
       "home_expected_goals": 2.8,
       "away_expected_goals": 3.2,
       "home_pp_minutes": 4.8,
       "away_pp_minutes": 4.7,
       "simulated_home_pp_minutes": 5.5,
-      "simulated_away_pp_minutes": 5.4,
+      "simulated_away_pp_minutes": 5.3,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 1,
       "away_rest_days": 2,
@@ -4585,21 +4585,21 @@
       "away_goalie_mix": "Saros 64%, Annunen 36%",
       "home_goalie_mix_html": "<strong>Korpisalo 75%</strong>, Garand 25%",
       "away_goalie_mix_html": "<strong>Saros 64%</strong>, Annunen 36%",
-      "home_factor_pushes": "Special teams & discipline; Season & series context; Team strength",
-      "away_factor_pushes": "Rest & travel; Standings & motivation; Simulator; Skater quality; Lineup & availability",
+      "home_factor_pushes": "Special teams & discipline; Season & series context",
+      "away_factor_pushes": "Rest & travel; Skater quality; Simulator; Lineup & availability; Shot attempts (Corsi/Fenwick)",
       "top_deciding_factor_items": [
-        {
-          "label": "Rest & travel",
-          "edge_team": "NSH",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-        },
         {
           "label": "Special teams & discipline",
           "edge_team": "NYR",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
         },
         {
-          "label": "Standings & motivation",
+          "label": "Rest & travel",
+          "edge_team": "NSH",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
+        },
+        {
+          "label": "Skater quality",
           "edge_team": "NSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
         },
@@ -4609,42 +4609,42 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
         },
         {
-          "label": "Skater quality",
+          "label": "Lineup & availability",
           "edge_team": "NSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Standings &amp; motivation</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Rest & travel (NSH); Special teams & discipline (NYR); Standings & motivation (NSH); Simulator (NSH); Skater quality (NSH)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Simulator</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Special teams & discipline (NYR); Rest & travel (NSH); Skater quality (NSH); Simulator (NSH); Lineup & availability (NSH)",
       "venue_timezone": "America/New_York",
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 18, 2026 7:00 PM EST",
       "favorite_team": "NSH",
-      "favorite_win_prob": 55.6,
-      "confidence_edge": 11.2,
-      "forecast_as_of_utc": "2026-12-17T07:56:27.608394+00:00",
+      "favorite_win_prob": 55.5,
+      "confidence_edge": 11.0,
+      "forecast_as_of_utc": "2026-12-18T12:02:51.382852+00:00",
       "lineup_cutoff_utc": "2026-12-18T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
-        "Rest & travel (NSH)",
         "Special teams & discipline (NYR)",
-        "Standings & motivation (NSH)",
+        "Rest & travel (NSH)",
+        "Skater quality (NSH)",
         "Simulator (NSH)",
-        "Skater quality (NSH)"
+        "Lineup & availability (NSH)"
       ],
       "top_factor_items": [
-        {
-          "label": "Rest & travel",
-          "edge_team": "NSH",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
-        },
         {
           "label": "Special teams & discipline",
           "edge_team": "NYR",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
         },
         {
-          "label": "Standings & motivation",
+          "label": "Rest & travel",
+          "edge_team": "NSH",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
+        },
+        {
+          "label": "Skater quality",
           "edge_team": "NSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
         },
@@ -4654,7 +4654,7 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
         },
         {
-          "label": "Skater quality",
+          "label": "Lineup & availability",
           "edge_team": "NSH",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg"
         }
@@ -4668,16 +4668,16 @@
       "home_team": "PHI",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-      "home_win_prob": 64.4,
-      "away_win_prob": 35.6,
+      "home_win_prob": 65.6,
+      "away_win_prob": 34.4,
       "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-      "ot_prob": 21.3,
+      "ot_prob": 20.5,
       "home_expected_goals": 3.1,
       "away_expected_goals": 2.8,
       "home_pp_minutes": 4.8,
-      "away_pp_minutes": 4.7,
-      "simulated_home_pp_minutes": 5.4,
-      "simulated_away_pp_minutes": 5.3,
+      "away_pp_minutes": 4.6,
+      "simulated_home_pp_minutes": 5.7,
+      "simulated_away_pp_minutes": 5.0,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 1,
       "away_rest_days": 0,
@@ -4686,9 +4686,9 @@
       "home_travel_48h_km": 0.0,
       "away_travel_48h_km": 831.0,
       "home_goalie_mix": "Woll 86%, Kolosov 14%",
-      "away_goalie_mix": "Tarasov 47%, Gibson 38%, Postava 15%",
+      "away_goalie_mix": "Tarasov 88%, Gibson 11%, Postava 1%",
       "home_goalie_mix_html": "<strong>Woll 86%</strong>, Kolosov 14%",
-      "away_goalie_mix_html": "<strong>Tarasov 47%</strong>, Gibson 38%, Postava 15%",
+      "away_goalie_mix_html": "<strong>Tarasov 88%</strong>, Gibson 11%, Postava 1%",
       "home_factor_pushes": "Rest & travel; Skater quality; Special teams & discipline; Team strength; Simulator",
       "away_factor_pushes": "Shot attempts (Corsi/Fenwick); Goaltending; Lineup & availability",
       "top_deciding_factor_items": [
@@ -4724,9 +4724,9 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 18, 2026 7:00 PM EST",
       "favorite_team": "PHI",
-      "favorite_win_prob": 64.4,
-      "confidence_edge": 28.8,
-      "forecast_as_of_utc": "2026-12-17T07:56:27.608394+00:00",
+      "favorite_win_prob": 65.6,
+      "confidence_edge": 31.2,
+      "forecast_as_of_utc": "2026-12-18T12:02:51.382852+00:00",
       "lineup_cutoff_utc": "2026-12-18T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4772,16 +4772,16 @@
       "home_team": "PIT",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-      "home_win_prob": 63.0,
-      "away_win_prob": 37.0,
+      "home_win_prob": 60.2,
+      "away_win_prob": 39.8,
       "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-      "ot_prob": 21.5,
+      "ot_prob": 21.2,
       "home_expected_goals": 3.2,
       "away_expected_goals": 2.8,
       "home_pp_minutes": 4.8,
       "away_pp_minutes": 4.5,
-      "simulated_home_pp_minutes": 5.4,
-      "simulated_away_pp_minutes": 5.3,
+      "simulated_home_pp_minutes": 5.7,
+      "simulated_away_pp_minutes": 4.9,
       "penalty_model": "pregame-penalty-hazard-blend-v1",
       "home_rest_days": 0,
       "away_rest_days": 0,
@@ -4789,12 +4789,12 @@
       "away_rest_hours": 24.0,
       "home_travel_48h_km": 0.0,
       "away_travel_48h_km": 798.5,
-      "home_goalie_mix": "Murashov 86%, Silovs 14%",
-      "away_goalie_mix": "Daccord 86%, Grubauer 14%",
-      "home_goalie_mix_html": "<strong>Murashov 86%</strong>, Silovs 14%",
-      "away_goalie_mix_html": "<strong>Daccord 86%</strong>, Grubauer 14%",
+      "home_goalie_mix": "Silovs 88%, Murashov 12%",
+      "away_goalie_mix": "Daccord 83%, Grubauer 17%",
+      "home_goalie_mix_html": "<strong>Silovs 88%</strong>, Murashov 12%",
+      "away_goalie_mix_html": "<strong>Daccord 83%</strong>, Grubauer 17%",
       "home_factor_pushes": "Shot attempts (Corsi/Fenwick); Team strength; Simulator; Special teams & discipline; Recent form",
-      "away_factor_pushes": "Skater quality; Standings & motivation; Goaltending",
+      "away_factor_pushes": "Skater quality; Goaltending; Lineup & availability; Standings & motivation",
       "top_deciding_factor_items": [
         {
           "label": "Shot attempts (Corsi/Fenwick)",
@@ -4828,9 +4828,9 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 18, 2026 7:00 PM EST",
       "favorite_team": "PIT",
-      "favorite_win_prob": 63.0,
-      "confidence_edge": 26.0,
-      "forecast_as_of_utc": "2026-12-17T07:56:27.608394+00:00",
+      "favorite_win_prob": 60.2,
+      "confidence_edge": 20.4,
+      "forecast_as_of_utc": "2026-12-18T12:02:51.382852+00:00",
       "lineup_cutoff_utc": "2026-12-18T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
