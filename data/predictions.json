@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-18 16:42 UTC",
-  "last_updated_utc": "2026-12-18 16:42 UTC",
-  "last_updated_iso": "2026-12-18T16:42:17.211198+00:00",
+  "generated_at": "2026-12-18 17:34 UTC",
+  "last_updated_utc": "2026-12-18 17:34 UTC",
+  "last_updated_iso": "2026-12-18T17:34:19.820803+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -762,13 +762,13 @@
         "home_win_prob": 75.9,
         "away_win_prob": 24.1,
         "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-        "ot_prob": 19.3,
+        "ot_prob": 18.6,
         "home_expected_goals": 3.5,
         "away_expected_goals": 2.4,
         "home_pp_minutes": 5.1,
         "away_pp_minutes": 4.6,
         "simulated_home_pp_minutes": 5.3,
-        "simulated_away_pp_minutes": 5.9,
+        "simulated_away_pp_minutes": 6.0,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 3,
         "away_rest_days": 5,
@@ -817,9 +817,30 @@
         "favorite_team": "OTT",
         "favorite_win_prob": 75.9,
         "confidence_edge": 51.8,
-        "forecast_as_of_utc": "2026-12-18T14:34:50.395840+00:00",
+        "forecast_as_of_utc": "2026-12-18T17:34:19.820803+00:00",
         "lineup_cutoff_utc": "2026-12-18T16:45:00+00:00",
-        "lineup_status": "estimated"
+        "lineup_status": "final",
+        "lineup_update": {
+          "cutoff_utc": "2026-12-18T17:34:19.820803+00:00",
+          "evidence_utc": "2026-12-18T17:32:58.008892+00:00",
+          "skaters": {
+            "OTT": {
+              "in": [],
+              "out": []
+            },
+            "CHI": {
+              "in": [],
+              "out": []
+            }
+          }
+        },
+        "before_lineups": {
+          "forecast_as_of_utc": "2026-12-18T14:34:50.395840+00:00",
+          "home_win_prob": 75.9,
+          "away_win_prob": 24.1,
+          "home_change_pct_points": 0.0
+        },
+        "lineup_checked_at_utc": "2026-12-18T17:34:19.820803+00:00"
       },
       {
         "game_id": 2026020561,
@@ -972,12 +993,12 @@
         "home_win_prob": 60.2,
         "away_win_prob": 39.8,
         "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-        "ot_prob": 21.2,
+        "ot_prob": 20.5,
         "home_expected_goals": 3.2,
         "away_expected_goals": 2.8,
         "home_pp_minutes": 4.8,
         "away_pp_minutes": 4.5,
-        "simulated_home_pp_minutes": 5.7,
+        "simulated_home_pp_minutes": 5.8,
         "simulated_away_pp_minutes": 4.9,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 0,
@@ -987,11 +1008,11 @@
         "home_travel_48h_km": 0.0,
         "away_travel_48h_km": 798.5,
         "home_goalie_mix": "Silovs 88%, Murashov 12%",
-        "away_goalie_mix": "Daccord 83%, Grubauer 17%",
+        "away_goalie_mix": "Daccord 88%, Grubauer 12%",
         "home_goalie_mix_html": "<strong>Silovs 88%</strong>, Murashov 12%",
-        "away_goalie_mix_html": "<strong>Daccord 83%</strong>, Grubauer 17%",
+        "away_goalie_mix_html": "<strong>Daccord 88%</strong>, Grubauer 12%",
         "home_factor_pushes": "Shot attempts (Corsi/Fenwick); Team strength; Simulator; Special teams & discipline; Recent form",
-        "away_factor_pushes": "Skater quality; Goaltending; Lineup & availability; Standings & motivation",
+        "away_factor_pushes": "Skater quality; Lineup & availability; Goaltending; Standings & motivation",
         "top_deciding_factor_items": [
           {
             "label": "Shot attempts (Corsi/Fenwick)",
@@ -1027,7 +1048,7 @@
         "favorite_team": "PIT",
         "favorite_win_prob": 60.2,
         "confidence_edge": 20.4,
-        "forecast_as_of_utc": "2026-12-18T15:24:48.489427+00:00",
+        "forecast_as_of_utc": "2026-12-18T17:34:19.820803+00:00",
         "lineup_cutoff_utc": "2026-12-18T22:45:00+00:00",
         "lineup_status": "estimated"
       },
@@ -1039,15 +1060,15 @@
         "home_team": "BUF",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-        "home_win_prob": 43.0,
-        "away_win_prob": 57.0,
+        "home_win_prob": 43.2,
+        "away_win_prob": 56.8,
         "probability_model": "game-model-v7.7-multitarget/20262027/season-platt",
-        "ot_prob": 21.6,
+        "ot_prob": 22.5,
         "home_expected_goals": 2.8,
         "away_expected_goals": 3.2,
         "home_pp_minutes": 5.2,
         "away_pp_minutes": 4.7,
-        "simulated_home_pp_minutes": 5.9,
+        "simulated_home_pp_minutes": 5.8,
         "simulated_away_pp_minutes": 5.5,
         "penalty_model": "pregame-penalty-hazard-blend-v1",
         "home_rest_days": 2,
@@ -1057,9 +1078,9 @@
         "home_travel_48h_km": 0.0,
         "away_travel_48h_km": 513.6,
         "home_goalie_mix": "Ellis 96%, Luukkonen 3%, Lyon 1%",
-        "away_goalie_mix": "Fowler 53%, Dobes 47%",
+        "away_goalie_mix": "Dobes 96%, Fowler 4%",
         "home_goalie_mix_html": "<strong>Ellis 96%</strong>, Luukkonen 3%, Lyon 1%",
-        "away_goalie_mix_html": "<strong>Fowler 53%</strong>, Dobes 47%",
+        "away_goalie_mix_html": "<strong>Dobes 96%</strong>, Fowler 4%",
         "home_factor_pushes": "Special teams & discipline; Season & series context",
         "away_factor_pushes": "Skater quality; Shot attempts (Corsi/Fenwick); Team strength; Lineup & availability; Simulator",
         "top_deciding_factor_items": [
@@ -1095,9 +1116,9 @@
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 18, 2026 7:30 PM EST",
         "favorite_team": "MTL",
-        "favorite_win_prob": 57.0,
-        "confidence_edge": 14.0,
-        "forecast_as_of_utc": "2026-12-18T16:42:17.211198+00:00",
+        "favorite_win_prob": 56.8,
+        "confidence_edge": 13.6,
+        "forecast_as_of_utc": "2026-12-18T17:34:19.820803+00:00",
         "lineup_cutoff_utc": "2026-12-18T23:15:00+00:00",
         "lineup_status": "estimated"
       },
