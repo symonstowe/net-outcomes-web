@@ -5204,13 +5204,17 @@
       "favorite_team": "COL",
       "favorite_win_prob": 55.3,
       "confidence_edge": 10.6,
-      "forecast_as_of_utc": "2026-12-19T01:37:37.627326+00:00",
+      "forecast_as_of_utc": "2026-12-19T01:38:52.541864+00:00",
       "lineup_cutoff_utc": "2026-12-19T00:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "cutoff_utc": "2026-12-19T01:37:37.627326+00:00",
-        "evidence_utc": "2026-12-19T01:37:22.549073+00:00",
+        "cutoff_utc": "2026-12-19T01:38:52.541864+00:00",
+        "evidence_utc": "2026-12-19T01:38:25.762228+00:00",
         "skaters": {
+          "CAR": {
+            "in": [],
+            "out": []
+          },
           "COL": {
             "in": [
               8476422,
@@ -5220,10 +5224,6 @@
               8478454,
               8481186
             ]
-          },
-          "CAR": {
-            "in": [],
-            "out": []
           }
         }
       },
