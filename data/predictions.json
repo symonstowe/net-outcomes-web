@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22 23:45 UTC",
-  "last_updated_utc": "2026-12-22 23:45 UTC",
-  "last_updated_iso": "2026-12-22T23:45:54.131631+00:00",
+  "generated_at": "2026-12-22 23:48 UTC",
+  "last_updated_utc": "2026-12-22 23:48 UTC",
+  "last_updated_iso": "2026-12-22T23:48:54.250354+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -119,22 +119,22 @@
         "home_team": "NYI",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-        "home_win_prob": 51.0,
-        "away_win_prob": 49.0,
+        "home_win_prob": 50.7,
+        "away_win_prob": 49.3,
         "probability_model": "joint-v3.5/20262027",
         "ot_prob": 23.2,
         "three_way_probs": {
-          "p_reg_home": 0.393419,
-          "p_ot_so": 0.232128,
-          "p_reg_away": 0.374453,
-          "p_home_given_ot": 0.502645,
-          "p_home_ml_3way": 0.510097
+          "p_reg_home": 0.390684,
+          "p_ot_so": 0.232248,
+          "p_reg_away": 0.377068,
+          "p_home_given_ot": 0.5019,
+          "p_home_ml_3way": 0.507249
         },
-        "p_home_m15": 0.297522,
-        "p_away_m15": 0.280721,
-        "p_over_55": 0.562682,
-        "p_over_65": 0.455215,
-        "joint_exp_total": 6.217,
+        "p_home_m15": 0.295052,
+        "p_away_m15": 0.282992,
+        "p_over_55": 0.561897,
+        "p_over_65": 0.454439,
+        "joint_exp_total": 6.2124,
         "home_expected_goals": 3.1,
         "away_expected_goals": 3.1,
         "home_pp_minutes": 4.9,
@@ -187,13 +187,13 @@
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 22, 2026 7:00 PM EST",
         "favorite_team": "NYI",
-        "favorite_win_prob": 51.0,
-        "confidence_edge": 2.0,
-        "forecast_as_of_utc": "2026-12-22T23:45:54.131631+00:00",
+        "favorite_win_prob": 50.7,
+        "confidence_edge": 1.4,
+        "forecast_as_of_utc": "2026-12-22T23:48:54.250354+00:00",
         "lineup_cutoff_utc": "2026-12-22T22:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "evidence_utc": "2026-12-22T23:34:51.541629+00:00",
+          "evidence_utc": "2026-12-22T23:48:37.424574+00:00",
           "source": "nhl_pregame",
           "skaters": {
             "NYI": {
@@ -205,6 +205,14 @@
                 8477500,
                 8482070
               ]
+            },
+            "BOS": {
+              "in": [
+                8476374
+              ],
+              "out": [
+                8483930
+              ]
             }
           }
         },
@@ -212,7 +220,7 @@
           "forecast_as_of_utc": "2026-12-22T17:53:50.575786+00:00",
           "home_win_prob": 51.3,
           "away_win_prob": 48.7,
-          "home_change_pct_points": -0.3
+          "home_change_pct_points": -0.6
         }
       },
       {
