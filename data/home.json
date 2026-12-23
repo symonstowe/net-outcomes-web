@@ -5956,9 +5956,19 @@
       "favorite_team": "SJS",
       "favorite_win_prob": 57.8,
       "confidence_edge": 15.6,
-      "forecast_as_of_utc": "2026-12-23T02:25:21.212853+00:00",
+      "forecast_as_of_utc": "2026-12-23T02:28:21.019402+00:00",
       "lineup_cutoff_utc": "2026-12-23T01:25:00+00:00",
-      "lineup_status": "unverified",
+      "lineup_status": "final",
+      "lineup_update": {
+        "evidence_utc": "2026-12-23T02:28:01.276248+00:00",
+        "source": "nhl_pregame",
+        "skaters": {
+          "SEA": {
+            "in": [],
+            "out": []
+          }
+        }
+      },
       "before_lineups": {
         "forecast_as_of_utc": "2026-12-22T22:23:43.546311+00:00",
         "home_win_prob": 42.2,
