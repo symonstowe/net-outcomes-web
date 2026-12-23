@@ -5464,28 +5464,28 @@
       "home_team": "DAL",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-      "home_win_prob": 74.3,
-      "away_win_prob": 25.7,
+      "home_win_prob": 74.9,
+      "away_win_prob": 25.1,
       "probability_model": "joint-v3.5/20262027",
       "ot_prob": 19.2,
       "three_way_probs": {
-        "p_reg_home": 0.634256,
-        "p_ot_so": 0.192287,
-        "p_reg_away": 0.173457,
-        "p_home_given_ot": 0.567693,
-        "p_home_ml_3way": 0.743416
+        "p_reg_home": 0.639375,
+        "p_ot_so": 0.191622,
+        "p_reg_away": 0.169004,
+        "p_home_given_ot": 0.569767,
+        "p_home_ml_3way": 0.748554
       },
-      "p_home_m15": 0.529641,
-      "p_away_m15": 0.115808,
-      "p_over_55": 0.563419,
-      "p_over_65": 0.44483,
-      "joint_exp_total": 6.1875,
-      "home_expected_goals": 3.9,
+      "p_home_m15": 0.534356,
+      "p_away_m15": 0.112185,
+      "p_over_55": 0.551888,
+      "p_over_65": 0.432737,
+      "joint_exp_total": 6.1185,
+      "home_expected_goals": 3.8,
       "away_expected_goals": 2.3,
-      "home_pp_minutes": 4.9,
-      "away_pp_minutes": 4.7,
-      "simulated_home_pp_minutes": 4.9,
-      "simulated_away_pp_minutes": 4.7,
+      "home_pp_minutes": 4.8,
+      "away_pp_minutes": 4.6,
+      "simulated_home_pp_minutes": 4.8,
+      "simulated_away_pp_minutes": 4.6,
       "penalty_model": "",
       "home_rest_days": 1,
       "away_rest_days": 2,
@@ -5497,7 +5497,7 @@
       "away_goalie_mix": "Dustin Wolf (98% · confirmed), Devin Cooley (2%)",
       "home_goalie_mix_html": "",
       "away_goalie_mix_html": "",
-      "home_factor_pushes": "Other; Skater quality; Team strength; Lineup & availability; Special teams & discipline",
+      "home_factor_pushes": "Other; Skater quality; Team strength; Special teams & discipline; Lineup & availability",
       "away_factor_pushes": "Rest & travel",
       "top_deciding_factor_items": [
         {
@@ -5516,29 +5516,29 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         },
         {
-          "label": "Lineup & availability",
+          "label": "Special teams & discipline",
           "edge_team": "DAL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         },
         {
-          "label": "Special teams & discipline",
+          "label": "Lineup & availability",
           "edge_team": "DAL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Other</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Other (DAL); Skater quality (DAL); Team strength (DAL); Lineup & availability (DAL); Special teams & discipline (DAL)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Other</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Other (DAL); Skater quality (DAL); Team strength (DAL); Special teams & discipline (DAL); Lineup & availability (DAL)",
       "venue_timezone": "US/Central",
       "venue_utc_offset": "-06:00",
       "start_time_label": "Dec 22, 2026 7:00 PM CST",
       "favorite_team": "DAL",
-      "favorite_win_prob": 74.3,
-      "confidence_edge": 48.6,
-      "forecast_as_of_utc": "2026-12-23T00:45:24.620877+00:00",
+      "favorite_win_prob": 74.9,
+      "confidence_edge": 49.8,
+      "forecast_as_of_utc": "2026-12-23T00:54:54.868840+00:00",
       "lineup_cutoff_utc": "2026-12-22T23:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "evidence_utc": "2026-12-23T00:32:43.742341+00:00",
+        "evidence_utc": "2026-12-23T00:54:40.184710+00:00",
         "source": "nhl_pregame",
         "skaters": {
           "CGY": {
@@ -5550,6 +5550,16 @@
               8477971,
               8484768
             ]
+          },
+          "DAL": {
+            "in": [
+              8474574,
+              8483425
+            ],
+            "out": [
+              8477335,
+              8478420
+            ]
           }
         }
       },
@@ -5557,14 +5567,14 @@
         "forecast_as_of_utc": "2026-12-22T21:26:16.854665+00:00",
         "home_win_prob": 75.3,
         "away_win_prob": 24.7,
-        "home_change_pct_points": -1.0
+        "home_change_pct_points": -0.4
       },
       "top_factors": [
         "Other (DAL)",
         "Skater quality (DAL)",
         "Team strength (DAL)",
-        "Lineup & availability (DAL)",
-        "Special teams & discipline (DAL)"
+        "Special teams & discipline (DAL)",
+        "Lineup & availability (DAL)"
       ],
       "top_factor_items": [
         {
@@ -5583,12 +5593,12 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         },
         {
-          "label": "Lineup & availability",
+          "label": "Special teams & discipline",
           "edge_team": "DAL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         },
         {
-          "label": "Special teams & discipline",
+          "label": "Lineup & availability",
           "edge_team": "DAL",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
         }
