@@ -5326,22 +5326,22 @@
       "home_team": "NSH",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-      "home_win_prob": 60.3,
-      "away_win_prob": 39.7,
+      "home_win_prob": 60.2,
+      "away_win_prob": 39.8,
       "probability_model": "joint-v3.5/20262027",
-      "ot_prob": 22.2,
+      "ot_prob": 22.3,
       "three_way_probs": {
-        "p_reg_home": 0.486168,
-        "p_ot_so": 0.221733,
-        "p_reg_away": 0.292099,
-        "p_home_given_ot": 0.52673,
-        "p_home_ml_3way": 0.602961
+        "p_reg_home": 0.485152,
+        "p_ot_so": 0.222643,
+        "p_reg_away": 0.292205,
+        "p_home_given_ot": 0.526703,
+        "p_home_ml_3way": 0.602419
       },
-      "p_home_m15": 0.384313,
-      "p_away_m15": 0.211345,
-      "p_over_55": 0.595658,
-      "p_over_65": 0.486766,
-      "joint_exp_total": 6.4104,
+      "p_home_m15": 0.382974,
+      "p_away_m15": 0.211162,
+      "p_over_55": 0.587947,
+      "p_over_65": 0.478899,
+      "joint_exp_total": 6.3632,
       "home_expected_goals": 3.5,
       "away_expected_goals": 2.9,
       "home_pp_minutes": 4.9,
@@ -5394,15 +5394,23 @@
       "venue_utc_offset": "-06:00",
       "start_time_label": "Dec 22, 2026 7:00 PM CST",
       "favorite_team": "NSH",
-      "favorite_win_prob": 60.3,
-      "confidence_edge": 20.6,
-      "forecast_as_of_utc": "2026-12-23T00:53:12.511712+00:00",
+      "favorite_win_prob": 60.2,
+      "confidence_edge": 20.4,
+      "forecast_as_of_utc": "2026-12-23T00:56:54.143677+00:00",
       "lineup_cutoff_utc": "2026-12-22T23:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "evidence_utc": "2026-12-23T00:52:29.117561+00:00",
+        "evidence_utc": "2026-12-23T00:56:48.110578+00:00",
         "source": "nhl_pregame",
         "skaters": {
+          "NSH": {
+            "in": [
+              8482094
+            ],
+            "out": [
+              8480246
+            ]
+          },
           "WPG": {
             "in": [
               8481567,
@@ -5419,7 +5427,7 @@
         "forecast_as_of_utc": "2026-12-22T21:11:07.232962+00:00",
         "home_win_prob": 60.1,
         "away_win_prob": 39.9,
-        "home_change_pct_points": 0.2
+        "home_change_pct_points": 0.1
       },
       "top_factors": [
         "Team strength (NSH)",
