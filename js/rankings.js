@@ -27,6 +27,8 @@
   // dimensions span four orders of magnitude, so a single shared format
   // rendered the whole puck-recovery column as 0.00.
   const DECIMALS = {
+  'season_value': 2,
+  'season_finishing': 2,
   'soai_overall_per100': 2,
   'soai_total_offense_per100': 2,
   'soai_total_defense_per100': 2,
@@ -133,6 +135,8 @@
     'player_name',
     'team',
     'position',
+    'season_value',
+    'season_finishing',
     'soai_all_situations_rank',
     'soai_overall_per100',
     'soai_total_offense_per100',
@@ -287,9 +291,9 @@
     teamRankings: [],
     underrated: [],
     scoringAnomalies: {},
-    // Ranked on overall SOAI, the validated distilled skill rating; the
+    // Ranked on season value, 5v5 goals per 60 above an average player; the
     // player cards use the same ranks (rankings_inputs._attach_skill_ranks).
-    rankingsSort: { key: 'soai_overall_per100', direction: 'desc' },
+    rankingsSort: { key: 'season_value', direction: 'desc' },
     prospectiveSort: { key: 'kalman_trade_5v5_per100', direction: 'desc' },
     fantasySort: { key: 'fantasy_score', direction: 'desc' },
     goalieFantasySort: { key: 'fantasy_score', direction: 'desc' },
@@ -472,7 +476,7 @@
       if (player) params.set('player', player);
       if (skaterTeam) params.set('skaterTeam', skaterTeam);
       if (positions.length) params.set('pos', positions.join(','));
-      if (skaterSort && (skaterSort !== 'soai_overall_per100' || skaterDir !== 'desc')) {
+      if (skaterSort && (skaterSort !== 'season_value' || skaterDir !== 'desc')) {
         params.set('sort', skaterSort);
         params.set('dir', skaterDir);
       }
@@ -645,22 +649,19 @@
       return `<td>${allSitRank}</td>${SOAI_KEYS.map((key) => metric(row[key], key)).join('')}<td class="${row.soai_falloff_score != null ? classForSigned(row.soai_falloff_score) : ''}" title="${esc(row.soai_deployment_summary || '')}">${falloffValue}</td>`;
     };
     if (!rows.length) {
-      tbody.innerHTML = emptyRow(hasSoai ? 15 : 7, 'No skater rankings available.');
+      tbody.innerHTML = emptyRow(hasSoai ? 17 : 9, 'No skater rankings available.');
       return;
     }
-    const rank5v5Cell = (row) => {
-      if (hasSoai) {
-        const fixedRank = row.soai_rank ?? row.soai_overall_rank;
-        return fixedRank != null ? String(fixedRank) : '—';
-      }
-      return String(row.display_rank ?? row.rank ?? '—');
-    };
+    // The rank of the whole table, whatever column it is sorted on.
+    const rank5v5Cell = (row) => (row.season_rank != null ? String(row.season_rank) : '—');
     tbody.innerHTML = rows.map((row) => `
       <tr>
         <td>${rank5v5Cell(row)}</td>
         <td>${row.player_url ? `<a class="sf-player-link" href="${esc(row.player_url)}">${esc(row.player_name)}</a>` : esc(row.player_name)}${row.fwd_rookie ? ' <sup>Rk</sup>' : (row.fwd_returning ? ' <sup>R</sup>' : '')}</td>
         <td>${esc(row.team)}</td>
-        <td>${esc(row.position)}</td>${soaiCells(row)}
+        <td>${esc(row.position)}</td>
+        ${metric(row.season_value, 'season_value')}
+        ${metric(row.season_finishing, 'season_finishing')}${soaiCells(row)}
         <td>${row.season_gp}</td>
         <td>${numberAt(row.median_ev_toi_min, 1)}</td>
         <td>${numberAt(row.median_all_toi_min, 1)}</td>
@@ -987,14 +988,16 @@
 
   function sortRankings(rows) {
     const hasSoai = boardHasSoai();
-    const key = String(state.rankingsSort?.key || 'soai_overall_per100');
+    const key = String(state.rankingsSort?.key || 'season_value');
     const direction = String(state.rankingsSort?.direction || 'desc');
     const dir = direction === 'asc' ? 1 : -1;
     const fieldMap = {
-      rank_5v5: { field: 'soai_rank', type: 'number' },
+      rank_5v5: { field: 'season_rank', type: 'number' },
       player_name: { field: 'player_name', type: 'string' },
       team: { field: 'team', type: 'string' },
       position: { field: 'position', type: 'string' },
+      season_value: { field: 'season_value', type: 'number' },
+      season_finishing: { field: 'season_finishing', type: 'number' },
       soai_all_situations_rank: { field: 'soai_all_situations_rank', type: 'number' },
       soai_overall_per100: { field: 'soai_overall_per100', type: 'number' },
       soai_total_offense_per100: { field: 'soai_total_offense_per100', type: 'number' },

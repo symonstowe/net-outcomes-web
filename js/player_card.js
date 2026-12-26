@@ -308,7 +308,7 @@
     <div class="rank good" title="${esc(bd.proj_rank_basis)}"><b>Projected rank</b><span>${bd.proj_rank ? '#' + bd.proj_rank + ' / ' + bd.proj_n : (bd.no_nhl_sample ? 'No recent NHL sample' : 'Not projected')}</span></div>
     <div class="rank good" title="${esc(bd.proj_rank_basis)}"><b>Projected team</b><span>${bd.proj_team_rank ? '#' + bd.proj_team_rank + ' ' + esc(b.team) : '—'}</span></div>
     <div class="rank good" title="${esc(bd.proj_rank_basis)}"><b>Projected position</b><span>${bd.proj_pos_rank ? '#' + bd.proj_pos_rank + ' / ' + bd.proj_pos_n : '—'}</span></div>
-    <div class="rank good" title="${esc(bd.rank_basis)}"><b>Observed rank</b><span>${bd.rank ? '#' + bd.rank + ' / ' + bd.n : 'No minutes this season'}</span></div>
+    <div class="rank good" title="${esc(bd.rank_basis)}"><b>Observed rank</b><span>${bd.rank ? '#' + bd.rank + ' / ' + bd.n : (b.gp > 0 ? 'Too few minutes' : 'No minutes this season')}</span></div>
     <div class="rank good" title="${esc(bd.rank_basis)}"><b>Observed team</b><span>${bd.team_rank ? '#' + bd.team_rank + ' ' + esc(b.team) : '—'}</span></div>
     <div class="rank good" title="${esc(bd.rank_basis)}"><b>Observed position</b><span>${bd.pos_rank ? '#' + bd.pos_rank + ' / ' + bd.pos_n : '—'}</span></div>
     <div class="rank${bd.under_rank && bd.under_rank <= 50 ? ' good' : ''}"><b>Underused rank</b><span>${bd.under_rank ? '#' + bd.under_rank : '—'}</span></div>

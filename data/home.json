@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26 11:06 UTC",
-  "last_updated_utc": "2026-12-26 11:06 UTC",
-  "last_updated_iso": "2026-12-26T11:06:21.847940+00:00",
+  "generated_at": "2026-12-26 13:04 UTC",
+  "last_updated_utc": "2026-12-26 13:04 UTC",
+  "last_updated_iso": "2026-12-26T13:04:08.897439+00:00",
   "season_label": "2026-2027",
   "model_performance": {
     "lookback_days": 30,
@@ -379,7 +379,7 @@
   ],
   "playoff_bracket": {
     "playoffs": {
-      "built_at": "2026-12-26T10:56:12.615678+00:00",
+      "built_at": "2026-12-26T12:52:08.215825+00:00",
       "season": 20262027,
       "season_year": 2027,
       "mode": "in_season",
@@ -4502,7 +4502,7 @@
       "favorite_team": "FLA",
       "favorite_win_prob": 52.4,
       "confidence_edge": 4.8,
-      "forecast_as_of_utc": "2026-12-26T11:09:19.272373+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-26T21:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4553,17 +4553,17 @@
       "probability_model": "joint-v3.7/20262027",
       "ot_prob": 23.2,
       "three_way_probs": {
-        "p_reg_home": 0.42923,
-        "p_ot_so": 0.232289,
-        "p_reg_away": 0.338481,
-        "p_home_given_ot": 0.512602,
-        "p_home_ml_3way": 0.548302
+        "p_reg_home": 0.429088,
+        "p_ot_so": 0.232243,
+        "p_reg_away": 0.338669,
+        "p_home_given_ot": 0.512552,
+        "p_home_ml_3way": 0.548125
       },
-      "p_home_m15": 0.330469,
-      "p_away_m15": 0.249957,
-      "p_over_55": 0.571291,
-      "p_over_65": 0.463176,
-      "joint_exp_total": 6.265,
+      "p_home_m15": 0.330363,
+      "p_away_m15": 0.250139,
+      "p_over_55": 0.571802,
+      "p_over_65": 0.463693,
+      "joint_exp_total": 6.2681,
       "home_expected_goals": 3.3,
       "away_expected_goals": 3.0,
       "home_pp_minutes": 4.9,
@@ -4618,7 +4618,7 @@
       "favorite_team": "BOS",
       "favorite_win_prob": 54.8,
       "confidence_edge": 9.6,
-      "forecast_as_of_utc": "2026-12-26T12:00:20.152988+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-26T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4734,7 +4734,7 @@
       "favorite_team": "NJD",
       "favorite_win_prob": 56.6,
       "confidence_edge": 13.2,
-      "forecast_as_of_utc": "2026-12-26T12:00:20.152988+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-26T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4780,22 +4780,22 @@
       "home_team": "MTL",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-      "home_win_prob": 67.0,
-      "away_win_prob": 33.0,
+      "home_win_prob": 66.9,
+      "away_win_prob": 33.1,
       "probability_model": "joint-v3.7/20262027",
       "ot_prob": 21.1,
       "three_way_probs": {
-        "p_reg_home": 0.555231,
-        "p_ot_so": 0.210608,
-        "p_reg_away": 0.23416,
-        "p_home_given_ot": 0.544488,
-        "p_home_ml_3way": 0.669905
+        "p_reg_home": 0.554804,
+        "p_ot_so": 0.210579,
+        "p_reg_away": 0.234617,
+        "p_home_given_ot": 0.544323,
+        "p_home_ml_3way": 0.669427
       },
-      "p_home_m15": 0.452261,
-      "p_away_m15": 0.164497,
-      "p_over_55": 0.610327,
-      "p_over_65": 0.498322,
-      "joint_exp_total": 6.4883,
+      "p_home_m15": 0.451905,
+      "p_away_m15": 0.164902,
+      "p_over_55": 0.611644,
+      "p_over_65": 0.499722,
+      "joint_exp_total": 6.4967,
       "home_expected_goals": 3.8,
       "away_expected_goals": 2.7,
       "home_pp_minutes": 4.9,
@@ -4848,9 +4848,9 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 26, 2026 7:00 PM EST",
       "favorite_team": "MTL",
-      "favorite_win_prob": 67.0,
-      "confidence_edge": 34.0,
-      "forecast_as_of_utc": "2026-12-26T12:00:20.152988+00:00",
+      "favorite_win_prob": 66.9,
+      "confidence_edge": 33.8,
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-26T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4966,7 +4966,7 @@
       "favorite_team": "CAR",
       "favorite_win_prob": 76.4,
       "confidence_edge": 52.8,
-      "forecast_as_of_utc": "2026-12-26T12:00:20.152988+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-26T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5015,19 +5015,19 @@
       "home_win_prob": 58.2,
       "away_win_prob": 41.8,
       "probability_model": "joint-v3.7/20262027",
-      "ot_prob": 22.9,
+      "ot_prob": 23.0,
       "three_way_probs": {
-        "p_reg_home": 0.46196,
-        "p_ot_so": 0.229388,
-        "p_reg_away": 0.308652,
-        "p_home_given_ot": 0.521556,
-        "p_home_ml_3way": 0.581599
+        "p_reg_home": 0.462047,
+        "p_ot_so": 0.22951,
+        "p_reg_away": 0.308442,
+        "p_home_given_ot": 0.521615,
+        "p_home_ml_3way": 0.581763
       },
-      "p_home_m15": 0.358973,
-      "p_away_m15": 0.223241,
-      "p_over_55": 0.554807,
-      "p_over_65": 0.44591,
-      "joint_exp_total": 6.1653,
+      "p_home_m15": 0.358994,
+      "p_away_m15": 0.223019,
+      "p_over_55": 0.55355,
+      "p_over_65": 0.444654,
+      "joint_exp_total": 6.1579,
       "home_expected_goals": 3.3,
       "away_expected_goals": 2.8,
       "home_pp_minutes": 4.8,
@@ -5082,7 +5082,7 @@
       "favorite_team": "NSH",
       "favorite_win_prob": 58.2,
       "confidence_edge": 16.4,
-      "forecast_as_of_utc": "2026-12-26T12:00:20.152988+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-26T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5198,7 +5198,7 @@
       "favorite_team": "MIN",
       "favorite_win_prob": 74.5,
       "confidence_edge": 49.0,
-      "forecast_as_of_utc": "2026-12-26T12:00:20.152988+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-26T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5314,7 +5314,7 @@
       "favorite_team": "WSH",
       "favorite_win_prob": 66.7,
       "confidence_edge": 33.4,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-26T23:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5430,7 +5430,7 @@
       "favorite_team": "CGY",
       "favorite_win_prob": 58.2,
       "confidence_edge": 16.4,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-27T01:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5546,7 +5546,7 @@
       "favorite_team": "LAK",
       "favorite_win_prob": 51.1,
       "confidence_edge": 2.2,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-27T01:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5662,7 +5662,7 @@
       "favorite_team": "VGK",
       "favorite_win_prob": 60.1,
       "confidence_edge": 20.2,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-27T01:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5778,7 +5778,7 @@
       "favorite_team": "PHI",
       "favorite_win_prob": 60.5,
       "confidence_edge": 21.0,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-27T18:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5894,7 +5894,7 @@
       "favorite_team": "STL",
       "favorite_win_prob": 53.8,
       "confidence_edge": 7.6,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-27T20:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6010,7 +6010,7 @@
       "favorite_team": "EDM",
       "favorite_win_prob": 71.2,
       "confidence_edge": 42.4,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-27T21:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6126,7 +6126,7 @@
       "favorite_team": "DAL",
       "favorite_win_prob": 56.2,
       "confidence_edge": 12.4,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-27T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6242,7 +6242,7 @@
       "favorite_team": "NJD",
       "favorite_win_prob": 65.9,
       "confidence_edge": 31.8,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-27T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6358,7 +6358,7 @@
       "favorite_team": "OTT",
       "favorite_win_prob": 67.9,
       "confidence_edge": 35.8,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-27T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6474,7 +6474,7 @@
       "favorite_team": "COL",
       "favorite_win_prob": 66.8,
       "confidence_edge": 33.6,
-      "forecast_as_of_utc": "2026-12-26T10:53:44.334478+00:00",
+      "forecast_as_of_utc": "2026-12-26T12:48:08.590033+00:00",
       "lineup_cutoff_utc": "2026-12-27T23:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6870,7 +6870,7 @@
     }
   ],
   "prediction_window": {
-    "start_utc": "2026-12-26T10:00:00+00:00",
-    "end_utc": "2026-12-28T10:00:00+00:00"
+    "start_utc": "2026-12-26T12:00:00+00:00",
+    "end_utc": "2026-12-28T12:00:00+00:00"
   }
 }
