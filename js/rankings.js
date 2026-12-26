@@ -702,7 +702,9 @@
     // Numbered within the position filter BEFORE the team filter, like every
     // other panel: a team's players keep their league (or position) rank.
     const scoped = rankSortedRows(filterRowsByPositions(
-      sortProspective(state.rankings), positions, (row) => row.position,
+      // a skater of the season table without a projection is not listed here
+      sortProspective(state.rankings.filter((row) => row.fwd_rank != null || row.kalman_trade_5v5_per100 != null)),
+      positions, (row) => row.position,
     ));
     const playerQuery = normalizeText(document.getElementById('prospectivePlayerSearch')?.value);
     const teamQuery = normalizeText(document.getElementById('prospectiveTeamSearch')?.value);
@@ -987,7 +989,6 @@
   }
 
   function sortRankings(rows) {
-    const hasSoai = boardHasSoai();
     const key = String(state.rankingsSort?.key || 'season_value');
     const direction = String(state.rankingsSort?.direction || 'desc');
     const dir = direction === 'asc' ? 1 : -1;
@@ -1016,7 +1017,7 @@
     // no current 5v5 workload remain available to Predictive and Fantasy, but
     // must not receive a numbered retrospective rank from historical context.
     const eligibleRows = [...rows].filter((row) => {
-      const currentToi = hasSoai ? row?.soai_ev_toi_min : row?.season_toi_min;
+      const currentToi = row?.season_ev_toi_min ?? row?.season_toi_min;
       return Number(row?.season_gp || 0) > 0 && Number(currentToi || 0) > 0;
     });
     return eligibleRows.sort((a, b) => {
