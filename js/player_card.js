@@ -199,7 +199,7 @@
   <section class="decision-shell" aria-label="Player impact breakdown">
     <div class="decision-title">
       <div><span class="eyebrow">Player impact breakdown</span><h2>Impact by role context</h2></div>
-      <span class="decision-unit">Projected 5v5 impact /60</span>
+      <span class="decision-unit">Preseason projection · 5v5 impact /60</span>
     </div>
 
     <div class="decision-values">
@@ -283,12 +283,12 @@
 
   <section class="row">
     <div><h1>${esc(b.name)}${retTag}</h1><div class="summary">GP ${b.gp} · TOI ${Math.floor((b.toi_min || 0) / 60)}h ${Math.round((b.toi_min || 0) % 60)}m · TOI/GP ${b.gp ? `${Math.floor(b.toi_min / b.gp)}:${String(Math.round(((b.toi_min / b.gp) % 1) * 60)).padStart(2, '0')}` : '—'}</div></div>
-    ${bd.projected === false
-    // Reached the NHL after the preseason board was frozen: no projected impact.
+    ${bd.forecast_value == null
+    // No forecast without recent NHL minutes: this season's value, if any.
     ? `<aside class="war"><b>Value /60</b><div class="big">${sgn(bd.season_value)}</div>
     <div class="muted" style="font-size:13px;font-weight:700;margin-top:4px">Goals per 60, this season</div></aside>`
-    : `<aside class="war"><b>Proj. Impact /60</b><div class="big">${ord(bd.pct)}</div><div style="font-size:24px;font-weight:900">${sgn(bd.total60)}</div>
-    <div class="muted" style="font-size:13px;font-weight:700;margin-top:4px">±${(bd.sd60 ?? 0).toFixed(2)} /60</div></aside>`}
+    : `<aside class="war" title="${esc(bd.proj_rank_basis)}"><b>Forecast /60</b><div class="big">${ord(bd.forecast_pct)}</div><div style="font-size:24px;font-weight:900">${sgn(bd.forecast_value)}</div>
+    <div class="muted" style="font-size:13px;font-weight:700;margin-top:4px">Percentile, all skaters</div></aside>`}
   </section>
 
   <section class="table">
@@ -315,6 +315,9 @@
     <div class="rank good" title="${esc(bd.rank_basis)}"><b>Observed rank</b><span>${bd.rank ? '#' + bd.rank + ' / ' + bd.n : (b.gp > 0 ? 'Too few minutes' : 'No minutes this season')}</span></div>
     <div class="rank good" title="${esc(bd.rank_basis)}"><b>Observed team</b><span>${bd.team_rank ? '#' + bd.team_rank + ' ' + esc(b.team) : '—'}</span></div>
     <div class="rank good" title="${esc(bd.rank_basis)}"><b>Observed position</b><span>${bd.pos_rank ? '#' + bd.pos_rank + ' / ' + bd.pos_n : '—'}</span></div>
+    <div class="rank" title="${esc(bd.rank_basis)}"><b>Value /60</b><span>${sgn(bd.season_value)}</span></div>
+    <div class="rank" title="Chances made and prevented: the first part of the value"><b>From actions</b><span>${sgn(bd.season_actions)}</span></div>
+    <div class="rank" title="How the player's own shots beat their expected goals over a career: the second part of the value"><b>From finishing</b><span>${sgn(bd.season_finishing)}</span></div>
     <div class="rank${bd.under_rank && bd.under_rank <= 50 ? ' good' : ''}"><b>Underused rank</b><span>${bd.under_rank ? '#' + bd.under_rank : '—'}</span></div>
     <div class="rank"><b>Overused rank</b><span>${bd.over_rank && bd.over_rank <= 50 ? '#' + bd.over_rank : '—'}</span></div>
     <div class="rank${(bd.trend_rank ?? 0) >= 60 ? ' good' : ''}"><b>Last-10 trend</b><span>${ord(bd.trend_rank)} pct</span></div>
@@ -350,7 +353,7 @@
     </article>
 
     <div class="reads">
-      <div class="read"><b>Process</b><span>${ord(bd.pct)} pct</span><small>Forward impact rating vs all skaters</small></div>
+      <div class="read"><b>Forecast</b><span>${ord(bd.forecast_pct)} pct</span><small>Expected 5v5 goals per 60 vs all skaters</small></div>
       <div class="read"><b>Production</b><span>${ord(pr.p60_pct)} pct</span><small>Points per 60 vs ${posGroup.toLowerCase()}</small></div>
       <div class="read"><b>Usage</b><span>${ord(mp(us.toi_gp))} pct</span><small>Ice time per game vs ${posGroup.toLowerCase()}</small></div>
     </div>

@@ -28,6 +28,7 @@
   // rendered the whole puck-recovery column as 0.00.
   const DECIMALS = {
   'season_value': 2,
+  'season_actions': 2,
   'season_finishing': 2,
   'soai_overall_per100': 2,
   'soai_total_offense_per100': 2,
@@ -37,10 +38,10 @@
   'soai_pk_gar': 1,
   'median_ev_toi_min': 1,
   'median_all_toi_min': 1,
-  'kalman_trade_5v5_per100': 2,
-  'kalman_trade_off_per100': 2,
-  'kalman_trade_def_per100': 2,
-  'kalman_trend_per100': 2,
+  'forecast_value': 2,
+  'forecast_offence': 2,
+  'forecast_defence': 2,
+  'forecast_finishing': 2,
   'soai_discipline_per100': 4,
   'soai_pp_generation': 2
 };
@@ -136,6 +137,7 @@
     'team',
     'position',
     'season_value',
+    'season_actions',
     'season_finishing',
     'soai_all_situations_rank',
     'soai_overall_per100',
@@ -150,7 +152,7 @@
     'median_all_toi_min',
   ];
 
-  // Prospective board: validated dimensions only, no composite. Every metric
+  // Prospective board: the skater forecast and validated dimensions. Every metric
   // may be null for a player the tournament could not measure, and
   // missingNumber sinks those to the bottom in both directions so a dimension
   // nobody measured never tops the sort.
@@ -158,13 +160,12 @@
     'player_name',
     'team',
     'position',
-    'kalman_trade_5v5_per100',
-    'kalman_trade_off_per100',
-    'kalman_trade_def_per100',
-    'kalman_trend_per100',
+    'forecast_value',
+    'forecast_offence',
+    'forecast_defence',
+    'forecast_finishing',
     'soai_discipline_per100',
     'soai_pp_generation',
-    'kalman_reliability',
   ];
 
   const VALID_FANTASY_SORT_KEYS = [
@@ -172,6 +173,7 @@
     'team',
     'position',
     'fantasy_score',
+    'forecast_value',
     'fantasy_breakout_probability',
     'fantasy_role_expansion_probability',
     'fantasy_noninjury_regression_probability',
@@ -275,7 +277,7 @@
     'position',
     'season_gp',
     'toi_per_gp',
-    'total_offence_defence',
+    'season_value',
     'talent_norm',
     'toi_norm',
     'qoc',
@@ -291,10 +293,10 @@
     teamRankings: [],
     underrated: [],
     scoringAnomalies: {},
-    // Ranked on season value, 5v5 goals per 60 above an average player; the
+    // Ranked on season value, 5v5 goals per 60 above a regular at the position; the
     // player cards use the same ranks (rankings_inputs._attach_skill_ranks).
     rankingsSort: { key: 'season_value', direction: 'desc' },
-    prospectiveSort: { key: 'kalman_trade_5v5_per100', direction: 'desc' },
+    prospectiveSort: { key: 'forecast_value', direction: 'desc' },
     fantasySort: { key: 'fantasy_score', direction: 'desc' },
     goalieFantasySort: { key: 'fantasy_score', direction: 'desc' },
     goalieSort: { key: 'rank', direction: 'asc' },
@@ -364,7 +366,7 @@
   }
 
   function sortProspective(rows) {
-    const key = sanitizeProspectiveSortKey(state.prospectiveSort?.key) || 'kalman_trade_5v5_per100';
+    const key = sanitizeProspectiveSortKey(state.prospectiveSort?.key) || 'forecast_value';
     const direction = String(state.prospectiveSort?.direction || 'desc');
     const dir = direction === 'asc' ? 1 : -1;
     const stringKeys = new Set(['player_name', 'team', 'position']);
@@ -649,7 +651,7 @@
       return `<td>${allSitRank}</td>${SOAI_KEYS.map((key) => metric(row[key], key)).join('')}<td class="${row.soai_falloff_score != null ? classForSigned(row.soai_falloff_score) : ''}" title="${esc(row.soai_deployment_summary || '')}">${falloffValue}</td>`;
     };
     if (!rows.length) {
-      tbody.innerHTML = emptyRow(hasSoai ? 17 : 9, 'No skater rankings available.');
+      tbody.innerHTML = emptyRow(hasSoai ? 18 : 10, 'No skater rankings available.');
       return;
     }
     // The rank of the whole table, whatever column it is sorted on.
@@ -661,6 +663,7 @@
         <td>${esc(row.team)}</td>
         <td>${esc(row.position)}</td>
         ${metric(row.season_value, 'season_value')}
+        ${metric(row.season_actions, 'season_actions')}
         ${metric(row.season_finishing, 'season_finishing')}${soaiCells(row)}
         <td>${row.season_gp}</td>
         <td>${numberAt(row.median_ev_toi_min, 1)}</td>
@@ -669,12 +672,12 @@
     `).join('');
   }
 
-  // Kalman state-space trade-target forecast plus validated companion dimensions.
+  // The forecast of every skater plus validated companion dimensions.
   function renderProspective(rows) {
     const tbody = document.querySelector('#prospectiveTable tbody');
     if (!tbody) return;
     if (!rows.length) {
-      tbody.innerHTML = emptyRow(11, 'No prospective rankings available.');
+      tbody.innerHTML = emptyRow(10, 'No prospective rankings available.');
       return;
     }
     const metric = (value, key) => (value != null
@@ -686,13 +689,12 @@
         <td>${row.player_url ? `<a class="sf-player-link" href="${esc(row.player_url)}">${esc(row.player_name)}</a>` : esc(row.player_name)}</td>
         <td>${esc(row.team)}</td>
         <td>${esc(row.position)}</td>
-        ${metric(row.kalman_trade_5v5_per100, 'kalman_trade_5v5_per100')}
-        ${metric(row.kalman_trade_off_per100, 'kalman_trade_off_per100')}
-        ${metric(row.kalman_trade_def_per100, 'kalman_trade_def_per100')}
-        ${metric(row.kalman_trend_per100, 'kalman_trend_per100')}
+        ${metric(row.forecast_value, 'forecast_value')}
+        ${metric(row.forecast_offence, 'forecast_offence')}
+        ${metric(row.forecast_defence, 'forecast_defence')}
+        ${metric(row.forecast_finishing, 'forecast_finishing')}
         ${metric(row.soai_discipline_per100, 'soai_discipline_per100')}
         ${metric(row.soai_pp_generation, 'soai_pp_generation')}
-        <td>${row.kalman_reliability != null ? `${Math.round(100 * row.kalman_reliability)}%` : '—'}</td>
       </tr>
     `).join('');
   }
@@ -703,7 +705,7 @@
     // other panel: a team's players keep their league (or position) rank.
     const scoped = rankSortedRows(filterRowsByPositions(
       // a skater of the season table without a projection is not listed here
-      sortProspective(state.rankings.filter((row) => row.fwd_rank != null || row.kalman_trade_5v5_per100 != null)),
+      sortProspective(state.rankings.filter((row) => row.fwd_rank != null || row.forecast_value != null)),
       positions, (row) => row.position,
     ));
     const playerQuery = normalizeText(document.getElementById('prospectivePlayerSearch')?.value);
@@ -720,7 +722,7 @@
     const tbody = document.querySelector('#fantasyTable tbody');
     if (!tbody) return;
     if (!rows.length) {
-      const columns = document.querySelectorAll('#fantasyTable thead th').length || 36;
+      const columns = document.querySelectorAll('#fantasyTable thead th').length || 53;
       tbody.innerHTML = emptyRow(columns, 'No conditional season forecasts available.');
       return;
     }
@@ -731,6 +733,7 @@
         <td>${esc(row.team)}</td>
         <td>${esc(row.position)}</td>
         <td>${row.fantasy_score != null ? Number(row.fantasy_score).toFixed(1) : '—'}</td>
+        <td class="${classForSigned(row.forecast_value)}">${signed(row.forecast_value, 2)}</td>
         <td>${row.fantasy_breakout_probability != null ? `${(100 * Number(row.fantasy_breakout_probability)).toFixed(1)}%` : '—'}</td>
         <td>${row.fantasy_role_expansion_probability != null ? `${(100 * Number(row.fantasy_role_expansion_probability)).toFixed(1)}%` : '—'}</td>
         <td>${row.fantasy_noninjury_regression_probability != null ? `${(100 * Number(row.fantasy_noninjury_regression_probability)).toFixed(1)}%` : '—'}</td>
@@ -876,7 +879,7 @@
         <td>${esc(row.position)}</td>
         <td>${row.season_gp}</td>
         <td>${Number(row.toi_per_gp || 0).toFixed(2)}</td>
-        <td class="${classForSigned(row.total_offence_defence)}">${signed(row.total_offence_defence)}</td>
+        <td class="${classForSigned(row.season_value)}">${signed(row.season_value)}</td>
         <td>${Number(row.talent_norm || 0).toFixed(3)}</td>
         <td>${Number(row.toi_norm || 0).toFixed(3)}</td>
         <td class="${classForSigned(row.qoc)}">${signed(row.qoc)}</td>
@@ -998,6 +1001,7 @@
       team: { field: 'team', type: 'string' },
       position: { field: 'position', type: 'string' },
       season_value: { field: 'season_value', type: 'number' },
+      season_actions: { field: 'season_actions', type: 'number' },
       season_finishing: { field: 'season_finishing', type: 'number' },
       soai_all_situations_rank: { field: 'soai_all_situations_rank', type: 'number' },
       soai_overall_per100: { field: 'soai_overall_per100', type: 'number' },
@@ -1251,7 +1255,7 @@
       position: { field: 'position', type: 'string' },
       season_gp: { field: 'season_gp', type: 'number' },
       toi_per_gp: { field: 'toi_per_gp', type: 'number' },
-      total_offence_defence: { field: 'total_offence_defence', type: 'number' },
+      season_value: { field: 'season_value', type: 'number' },
       talent_norm: { field: 'talent_norm', type: 'number' },
       toi_norm: { field: 'toi_norm', type: 'number' },
       qoc: { field: 'qoc', type: 'number' },

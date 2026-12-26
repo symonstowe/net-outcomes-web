@@ -2108,10 +2108,16 @@
       const asOf = payload.fantasy_market?.as_of;
       marketNote.textContent = asOf ? 'ESPN data · ' + asOf : 'ESPN data unavailable.';
     }
+    const seasonNote = document.getElementById('fantasyDraftSeasonNote');
+    if (seasonNote) {
+      seasonNote.textContent = payload.season_in_progress
+        ? 'Rest of the season only: games left times expected rates. Totals so far are not included.'
+        : '';
+    }
     const skaters = Array.isArray(payload.fantasy_rankings) ? payload.fantasy_rankings : [];
     const goalies = Array.isArray(payload.goalie_fantasy_rankings) ? payload.goalie_fantasy_rankings : [];
     if (!skaters.length && !goalies.length) {
-      tbody.innerHTML = '<tr><td colspan="29">Fantasy projections are unavailable for this build.</td></tr>';
+      tbody.innerHTML = '<tr><td colspan="30">Fantasy projections are unavailable for this build.</td></tr>';
       return;
     }
     const weights = readFantasyDraftInputs('[data-draft-weight]', engine.DEFAULT_WEIGHTS);
@@ -2143,6 +2149,7 @@
         <td>${row.market_rank == null ? '—' : row.market_rank}${row.market_injury_status && !['ACTIVE', 'DAY_TO_DAY'].includes(row.market_injury_status) ? ` <span title="ESPN lists him ${esc(String(row.market_injury_status).replace('_', ' ').toLowerCase())}">(${esc(String(row.market_injury_status) === 'INJURY_RESERVE' ? 'IR' : row.market_injury_status)})</span>` : ''}</td>
         <td>${row.espn_default_rank == null ? '—' : row.espn_default_rank}</td>
         <td class="${row.market_gap == null ? '' : classForSigned(row.market_gap)}">${gap}</td>
+        <td class="${row.forecast_value == null ? '' : classForSigned(row.forecast_value)}">${row.forecast_value == null ? '—' : `${row.forecast_value >= 0 ? '+' : ''}${fantasyDraftCell(row.forecast_value, 2)}`}</td>
         <td>${fantasyDraftCell(row.fantasy_games)}</td>
         <td>${goalie ? '—' : fantasyDraftCell(row.fantasy_goals)}</td>
         <td>${goalie ? '—' : fantasyDraftCell(row.fantasy_assists)}</td>
@@ -2164,7 +2171,7 @@
         <td>${goalie && row.fantasy_save_pct != null ? fantasyDraftCell(100 * Number(row.fantasy_save_pct), 2) + '%' : '—'}</td>
         <td>${goalie ? fantasyDraftCell(row.fantasy_gaa, 2) : '—'}</td>
       </tr>`;
-    }).join('') : '<tr><td colspan="29">No players match this filter.</td></tr>';
+    }).join('') : '<tr><td colspan="30">No players match this filter.</td></tr>';
   }
 
   function setupFantasyDraft() {
