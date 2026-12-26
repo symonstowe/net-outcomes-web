@@ -5078,13 +5078,17 @@
       "favorite_team": "CAR",
       "favorite_win_prob": 76.4,
       "confidence_edge": 52.8,
-      "forecast_as_of_utc": "2026-12-26T23:50:28.535319+00:00",
+      "forecast_as_of_utc": "2026-12-26T23:52:34.430792+00:00",
       "lineup_cutoff_utc": "2026-12-26T22:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "evidence_utc": "2026-12-26T23:50:21.367811+00:00",
+        "evidence_utc": "2026-12-26T23:51:46.358655+00:00",
         "source": "nhl_pregame",
         "skaters": {
+          "CAR": {
+            "in": [],
+            "out": []
+          },
           "PIT": {
             "in": [],
             "out": []
@@ -5143,19 +5147,19 @@
       "home_win_prob": 59.4,
       "away_win_prob": 40.6,
       "probability_model": "joint-v3.7/20262027",
-      "ot_prob": 23.1,
+      "ot_prob": 23.2,
       "three_way_probs": {
-        "p_reg_home": 0.472338,
-        "p_ot_so": 0.231462,
-        "p_reg_away": 0.2962,
-        "p_home_given_ot": 0.525305,
-        "p_home_ml_3way": 0.593926
+        "p_reg_home": 0.472321,
+        "p_ot_so": 0.231514,
+        "p_reg_away": 0.296165,
+        "p_home_given_ot": 0.525315,
+        "p_home_ml_3way": 0.593939
       },
-      "p_home_m15": 0.367115,
-      "p_away_m15": 0.211689,
-      "p_over_55": 0.523548,
-      "p_over_65": 0.414741,
-      "joint_exp_total": 5.984,
+      "p_home_m15": 0.367075,
+      "p_away_m15": 0.211642,
+      "p_over_55": 0.523069,
+      "p_over_65": 0.414273,
+      "joint_exp_total": 5.9812,
       "home_expected_goals": 3.3,
       "away_expected_goals": 2.7,
       "home_pp_minutes": 4.8,
@@ -5210,13 +5214,17 @@
       "favorite_team": "NSH",
       "favorite_win_prob": 59.4,
       "confidence_edge": 18.8,
-      "forecast_as_of_utc": "2026-12-26T23:45:50.887115+00:00",
+      "forecast_as_of_utc": "2026-12-26T23:52:34.430792+00:00",
       "lineup_cutoff_utc": "2026-12-26T22:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "evidence_utc": "2026-12-26T23:38:17.242121+00:00",
+        "evidence_utc": "2026-12-26T23:51:47.777390+00:00",
         "source": "nhl_pregame",
         "skaters": {
+          "NSH": {
+            "in": [],
+            "out": []
+          },
           "DET": {
             "in": [
               8479992
