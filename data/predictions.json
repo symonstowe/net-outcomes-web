@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27 23:45 UTC",
-  "last_updated_utc": "2026-12-27 23:45 UTC",
-  "last_updated_iso": "2026-12-27T23:45:24.249246+00:00",
+  "generated_at": "2026-12-27 23:51 UTC",
+  "last_updated_utc": "2026-12-27 23:51 UTC",
+  "last_updated_iso": "2026-12-27T23:51:07.453414+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -348,17 +348,17 @@
         "probability_model": "joint-v3.8/20262027",
         "ot_prob": 24.6,
         "three_way_probs": {
-          "p_reg_home": 0.374823,
-          "p_ot_so": 0.245842,
-          "p_reg_away": 0.379335,
-          "p_home_given_ot": 0.499337,
-          "p_home_ml_3way": 0.497581
+          "p_reg_home": 0.374976,
+          "p_ot_so": 0.246053,
+          "p_reg_away": 0.378971,
+          "p_home_given_ot": 0.499412,
+          "p_home_ml_3way": 0.497858
         },
-        "p_home_m15": 0.278265,
-        "p_away_m15": 0.282224,
-        "p_over_55": 0.480397,
-        "p_over_65": 0.375137,
-        "joint_exp_total": 5.7482,
+        "p_home_m15": 0.278322,
+        "p_away_m15": 0.281827,
+        "p_over_55": 0.478662,
+        "p_over_65": 0.3735,
+        "joint_exp_total": 5.7387,
         "home_expected_goals": 2.9,
         "away_expected_goals": 2.9,
         "home_pp_minutes": 4.9,
@@ -376,8 +376,8 @@
         "away_goalie_mix": "Jake Oettinger (100% · confirmed)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
-        "home_factor_pushes": "Skater quality; Special teams & discipline; Lineup & availability; Other",
-        "away_factor_pushes": "Rest & travel; Team strength; Goaltending",
+        "home_factor_pushes": "Skater quality; Special teams & discipline; Lineup & availability",
+        "away_factor_pushes": "Rest & travel; Team strength; Goaltending; Other",
         "top_deciding_factor_items": [
           {
             "label": "Rest & travel",
@@ -395,29 +395,29 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
           },
           {
-            "label": "Goaltending",
-            "edge_team": "DAL",
-            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
-          },
-          {
             "label": "Special teams & discipline",
             "edge_team": "MTL",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+          },
+          {
+            "label": "Goaltending",
+            "edge_team": "DAL",
+            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Rest & travel (DAL); Skater quality (MTL); Team strength (DAL); Goaltending (DAL); Special teams & discipline (MTL)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DAL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Rest & travel (DAL); Skater quality (MTL); Team strength (DAL); Special teams & discipline (MTL); Goaltending (DAL)",
         "venue_timezone": "America/Montreal",
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 27, 2026 7:00 PM EST",
         "favorite_team": "DAL",
         "favorite_win_prob": 50.2,
         "confidence_edge": 0.4,
-        "forecast_as_of_utc": "2026-12-27T23:45:24.249246+00:00",
+        "forecast_as_of_utc": "2026-12-27T23:51:07.453414+00:00",
         "lineup_cutoff_utc": "2026-12-27T22:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "evidence_utc": "2026-12-27T23:37:22.092105+00:00",
+          "evidence_utc": "2026-12-27T23:50:40.064685+00:00",
           "source": "nhl_pregame",
           "skaters": {
             "MTL": {
@@ -432,11 +432,9 @@
             },
             "DAL": {
               "in": [
-                8483514,
                 8486130
               ],
               "out": [
-                8478476,
                 8480027
               ]
             }
