@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27 22:52 UTC",
-  "last_updated_utc": "2026-12-27 22:52 UTC",
-  "last_updated_iso": "2026-12-27T22:52:07.118157+00:00",
+  "generated_at": "2026-12-27 23:14 UTC",
+  "last_updated_utc": "2026-12-27 23:14 UTC",
+  "last_updated_iso": "2026-12-27T23:14:19.620752+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -432,22 +432,22 @@
         "home_team": "NJD",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-        "home_win_prob": 64.2,
-        "away_win_prob": 35.8,
+        "home_win_prob": 64.3,
+        "away_win_prob": 35.7,
         "probability_model": "joint-v3.8/20262027",
         "ot_prob": 20.3,
         "three_way_probs": {
-          "p_reg_home": 0.533066,
-          "p_ot_so": 0.203215,
-          "p_reg_away": 0.263719,
-          "p_home_given_ot": 0.53479,
-          "p_home_ml_3way": 0.641743
+          "p_reg_home": 0.534576,
+          "p_ot_so": 0.203107,
+          "p_reg_away": 0.262317,
+          "p_home_given_ot": 0.535217,
+          "p_home_ml_3way": 0.643282
         },
-        "p_home_m15": 0.433148,
-        "p_away_m15": 0.190265,
-        "p_over_55": 0.701456,
-        "p_over_65": 0.598043,
-        "joint_exp_total": 7.1149,
+        "p_home_m15": 0.434544,
+        "p_away_m15": 0.189055,
+        "p_over_55": 0.699896,
+        "p_over_65": 0.596237,
+        "joint_exp_total": 7.103,
         "home_expected_goals": 4.0,
         "away_expected_goals": 3.1,
         "home_pp_minutes": 5.0,
@@ -462,7 +462,7 @@
         "home_travel_48h_km": 456.9,
         "away_travel_48h_km": 316.0,
         "home_goalie_mix": "Jake Allen (99% · confirmed), Connor Hellebuyck (1%)",
-        "away_goalie_mix": "Michael DiPietro (84%), Jeremy Swayman (16%)",
+        "away_goalie_mix": "Michael DiPietro (97% · confirmed), Jeremy Swayman (3%)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
         "home_factor_pushes": "Skater quality; Special teams & discipline; Team strength; Lineup & availability",
@@ -500,18 +500,17 @@
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 27, 2026 7:00 PM EST",
         "favorite_team": "NJD",
-        "favorite_win_prob": 64.2,
-        "confidence_edge": 28.4,
-        "forecast_as_of_utc": "2026-12-27T22:45:10.307440+00:00",
+        "favorite_win_prob": 64.3,
+        "confidence_edge": 28.6,
+        "forecast_as_of_utc": "2026-12-27T23:14:19.620752+00:00",
         "lineup_cutoff_utc": "2026-12-27T22:45:00+00:00",
         "lineup_status": "unverified",
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-27T22:39:14.016278+00:00",
           "home_win_prob": 64.2,
           "away_win_prob": 35.8,
-          "home_change_pct_points": 0.0
-        },
-        "lineup_checked_at_utc": "2026-12-27T22:45:10.307440+00:00"
+          "home_change_pct_points": 0.1
+        }
       },
       {
         "game_id": 2026020617,
