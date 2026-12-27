@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27 18:25 UTC",
-  "last_updated_utc": "2026-12-27 18:25 UTC",
-  "last_updated_iso": "2026-12-27T18:25:54.197963+00:00",
+  "generated_at": "2026-12-27 18:34 UTC",
+  "last_updated_utc": "2026-12-27 18:34 UTC",
+  "last_updated_iso": "2026-12-27T18:34:08.638485+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -99,22 +99,22 @@
         "home_team": "STL",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-        "home_win_prob": 53.4,
-        "away_win_prob": 46.6,
+        "home_win_prob": 54.5,
+        "away_win_prob": 45.5,
         "probability_model": "joint-v3.8/20262027",
-        "ot_prob": 21.9,
+        "ot_prob": 22.0,
         "three_way_probs": {
-          "p_reg_home": 0.422937,
-          "p_ot_so": 0.219209,
-          "p_reg_away": 0.357853,
-          "p_home_given_ot": 0.508629,
-          "p_home_ml_3way": 0.534434
+          "p_reg_home": 0.432385,
+          "p_ot_so": 0.219656,
+          "p_reg_away": 0.347959,
+          "p_home_given_ot": 0.511265,
+          "p_home_ml_3way": 0.544688
         },
-        "p_home_m15": 0.324406,
-        "p_away_m15": 0.26648,
-        "p_over_55": 0.633388,
-        "p_over_65": 0.527448,
-        "joint_exp_total": 6.6537,
+        "p_home_m15": 0.332607,
+        "p_away_m15": 0.25753,
+        "p_over_55": 0.624605,
+        "p_over_65": 0.518091,
+        "joint_exp_total": 6.5963,
         "home_expected_goals": 3.4,
         "away_expected_goals": 3.2,
         "home_pp_minutes": 4.9,
@@ -128,22 +128,22 @@
         "away_rest_hours": 118.0,
         "home_travel_48h_km": 0.0,
         "away_travel_48h_km": 0.0,
-        "home_goalie_mix": "Joel Hofer (69%), Jordan Binnington (31%)",
+        "home_goalie_mix": "Joel Hofer (94%), Jordan Binnington (6%)",
         "away_goalie_mix": "Joonas Korpisalo (64%), Dylan Garand (36%)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
-        "home_factor_pushes": "Goaltending; Team strength; Other; Lineup & availability",
+        "home_factor_pushes": "Goaltending; Other; Team strength; Lineup & availability",
         "away_factor_pushes": "Skater quality; Special teams & discipline; Rest & travel",
         "top_deciding_factor_items": [
-          {
-            "label": "Skater quality",
-            "edge_team": "NYR",
-            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
-          },
           {
             "label": "Goaltending",
             "edge_team": "STL",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
+          },
+          {
+            "label": "Skater quality",
+            "edge_team": "NYR",
+            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
           },
           {
             "label": "Special teams & discipline",
@@ -151,25 +151,25 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
           },
           {
-            "label": "Team strength",
+            "label": "Other",
             "edge_team": "STL",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
           },
           {
-            "label": "Other",
+            "label": "Team strength",
             "edge_team": "STL",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/STL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/STL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Other</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/STL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Skater quality (NYR); Goaltending (STL); Special teams & discipline (NYR); Team strength (STL); Other (STL)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/STL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Other</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/STL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/STL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Goaltending (STL); Skater quality (NYR); Special teams & discipline (NYR); Other (STL); Team strength (STL)",
         "venue_timezone": "US/Central",
         "venue_utc_offset": "-06:00",
         "start_time_label": "Dec 27, 2026 4:00 PM CST",
         "favorite_team": "STL",
-        "favorite_win_prob": 53.4,
-        "confidence_edge": 6.8,
-        "forecast_as_of_utc": "2026-12-27T16:54:17.724298+00:00",
+        "favorite_win_prob": 54.5,
+        "confidence_edge": 9.0,
+        "forecast_as_of_utc": "2026-12-27T18:34:08.638485+00:00",
         "lineup_cutoff_utc": "2026-12-27T20:45:00+00:00",
         "lineup_status": "estimated"
       },
