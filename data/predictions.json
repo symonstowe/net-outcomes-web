@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27 19:34 UTC",
-  "last_updated_utc": "2026-12-27 19:34 UTC",
-  "last_updated_iso": "2026-12-27T19:34:35.727154+00:00",
+  "generated_at": "2026-12-27 19:37 UTC",
+  "last_updated_utc": "2026-12-27 19:37 UTC",
+  "last_updated_iso": "2026-12-27T19:37:37.749279+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -17,23 +17,23 @@
         "home_team": "CHI",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "home_win_prob": 40.2,
-        "away_win_prob": 59.8,
+        "home_win_prob": 41.8,
+        "away_win_prob": 58.2,
         "probability_model": "joint-v3.8/20262027",
-        "ot_prob": 22.9,
+        "ot_prob": 23.0,
         "three_way_probs": {
-          "p_reg_home": 0.293236,
-          "p_ot_so": 0.229287,
-          "p_reg_away": 0.477477,
-          "p_home_given_ot": 0.473791,
-          "p_home_ml_3way": 0.40187
+          "p_reg_home": 0.307392,
+          "p_ot_so": 0.230365,
+          "p_reg_away": 0.462242,
+          "p_home_given_ot": 0.478119,
+          "p_home_ml_3way": 0.417535
         },
-        "p_home_m15": 0.209826,
-        "p_away_m15": 0.372753,
-        "p_over_55": 0.539843,
-        "p_over_65": 0.430638,
-        "joint_exp_total": 6.077,
-        "home_expected_goals": 2.7,
+        "p_home_m15": 0.221895,
+        "p_away_m15": 0.358862,
+        "p_over_55": 0.54685,
+        "p_over_65": 0.438074,
+        "joint_exp_total": 6.1191,
+        "home_expected_goals": 2.8,
         "away_expected_goals": 3.3,
         "home_pp_minutes": 4.8,
         "away_pp_minutes": 4.7,
@@ -46,12 +46,12 @@
         "away_rest_hours": 140.0,
         "home_travel_48h_km": 0.0,
         "away_travel_48h_km": 0.0,
-        "home_goalie_mix": "Spencer Knight (59%), Drew Commesso (41%)",
+        "home_goalie_mix": "Spencer Knight (98% · confirmed), Drew Commesso (2%)",
         "away_goalie_mix": "Joseph Woll (99% · confirmed), Dan Vladar (1%)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
-        "home_factor_pushes": "Rest & travel",
-        "away_factor_pushes": "Other; Team strength; Special teams & discipline; Lineup & availability; Skater quality",
+        "home_factor_pushes": "Rest & travel; Goaltending",
+        "away_factor_pushes": "Other; Team strength; Skater quality; Lineup & availability; Special teams & discipline",
         "top_deciding_factor_items": [
           {
             "label": "Other",
@@ -64,7 +64,7 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
           },
           {
-            "label": "Special teams & discipline",
+            "label": "Skater quality",
             "edge_team": "PHI",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
           },
@@ -79,22 +79,36 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Other</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Other (PHI); Team strength (PHI); Special teams & discipline (PHI); Rest & travel (CHI); Lineup & availability (PHI)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Other</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Other (PHI); Team strength (PHI); Skater quality (PHI); Rest & travel (CHI); Lineup & availability (PHI)",
         "venue_timezone": "America/Chicago",
         "venue_utc_offset": "-06:00",
         "start_time_label": "Dec 27, 2026 2:00 PM CST",
         "favorite_team": "PHI",
-        "favorite_win_prob": 59.8,
-        "confidence_edge": 19.6,
-        "forecast_as_of_utc": "2026-12-27T19:20:11.789555+00:00",
+        "favorite_win_prob": 58.2,
+        "confidence_edge": 16.4,
+        "forecast_as_of_utc": "2026-12-27T19:37:37.749279+00:00",
         "lineup_cutoff_utc": "2026-12-27T18:45:00+00:00",
-        "lineup_status": "unverified",
+        "lineup_status": "final",
+        "lineup_update": {
+          "evidence_utc": "2026-12-27T19:33:28.087711+00:00",
+          "source": "nhl_pregame",
+          "skaters": {
+            "CHI": {
+              "in": [
+                8474141
+              ],
+              "out": [
+                8478233
+              ]
+            }
+          }
+        },
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-27T18:25:54.197963+00:00",
           "home_win_prob": 40.2,
           "away_win_prob": 59.8,
-          "home_change_pct_points": 0.0
+          "home_change_pct_points": 1.6
         }
       },
       {
@@ -339,7 +353,7 @@
         "favorite_team": "DAL",
         "favorite_win_prob": 55.3,
         "confidence_edge": 10.6,
-        "forecast_as_of_utc": "2026-12-27T19:20:11.789555+00:00",
+        "forecast_as_of_utc": "2026-12-27T19:37:37.749279+00:00",
         "lineup_cutoff_utc": "2026-12-27T22:45:00+00:00",
         "lineup_status": "estimated"
       },
