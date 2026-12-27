@@ -4754,22 +4754,22 @@
       "home_team": "CBJ",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-      "home_win_prob": 26.8,
-      "away_win_prob": 73.2,
+      "home_win_prob": 25.7,
+      "away_win_prob": 74.3,
       "probability_model": "joint-v3.8/20262027",
-      "ot_prob": 19.4,
+      "ot_prob": 19.1,
       "three_way_probs": {
-        "p_reg_home": 0.183407,
-        "p_ot_so": 0.194025,
-        "p_reg_away": 0.622568,
-        "p_home_given_ot": 0.43774,
-        "p_home_ml_3way": 0.268339
+        "p_reg_home": 0.174466,
+        "p_ot_so": 0.190725,
+        "p_reg_away": 0.634809,
+        "p_home_given_ot": 0.434241,
+        "p_home_ml_3way": 0.257286
       },
-      "p_home_m15": 0.12466,
-      "p_away_m15": 0.520566,
-      "p_over_55": 0.610946,
-      "p_over_65": 0.494423,
-      "joint_exp_total": 6.4772,
+      "p_home_m15": 0.11772,
+      "p_away_m15": 0.533086,
+      "p_over_55": 0.607232,
+      "p_over_65": 0.489532,
+      "joint_exp_total": 6.4507,
       "home_expected_goals": 2.5,
       "away_expected_goals": 4.0,
       "home_pp_minutes": 4.8,
@@ -4822,15 +4822,23 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 27, 2026 6:00 PM EST",
       "favorite_team": "EDM",
-      "favorite_win_prob": 73.2,
-      "confidence_edge": 46.4,
-      "forecast_as_of_utc": "2026-12-27T22:36:27.050749+00:00",
+      "favorite_win_prob": 74.3,
+      "confidence_edge": 48.6,
+      "forecast_as_of_utc": "2026-12-27T22:39:14.016278+00:00",
       "lineup_cutoff_utc": "2026-12-27T21:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "evidence_utc": "2026-12-27T22:32:51.433014+00:00",
+        "evidence_utc": "2026-12-27T22:38:29.189427+00:00",
         "source": "nhl_pregame",
         "skaters": {
+          "CBJ": {
+            "in": [
+              8475790
+            ],
+            "out": [
+              8481161
+            ]
+          },
           "EDM": {
             "in": [],
             "out": []
@@ -4841,7 +4849,7 @@
         "forecast_as_of_utc": "2026-12-27T21:07:15.612609+00:00",
         "home_win_prob": 26.8,
         "away_win_prob": 73.2,
-        "home_change_pct_points": 0.0
+        "home_change_pct_points": -1.1
       },
       "top_factors": [
         "Other (EDM)",
@@ -5007,17 +5015,17 @@
       "probability_model": "joint-v3.8/20262027",
       "ot_prob": 20.3,
       "three_way_probs": {
-        "p_reg_home": 0.533138,
-        "p_ot_so": 0.203427,
-        "p_reg_away": 0.263436,
-        "p_home_given_ot": 0.534892,
-        "p_home_ml_3way": 0.641949
+        "p_reg_home": 0.533066,
+        "p_ot_so": 0.203215,
+        "p_reg_away": 0.263719,
+        "p_home_given_ot": 0.53479,
+        "p_home_ml_3way": 0.641743
       },
-      "p_home_m15": 0.433096,
-      "p_away_m15": 0.189952,
-      "p_over_55": 0.699122,
-      "p_over_65": 0.595435,
-      "joint_exp_total": 7.0975,
+      "p_home_m15": 0.433148,
+      "p_away_m15": 0.190265,
+      "p_over_55": 0.701456,
+      "p_over_65": 0.598043,
+      "joint_exp_total": 7.1149,
       "home_expected_goals": 4.0,
       "away_expected_goals": 3.1,
       "home_pp_minutes": 5.0,
@@ -5031,7 +5039,7 @@
       "away_rest_hours": 24.0,
       "home_travel_48h_km": 456.9,
       "away_travel_48h_km": 316.0,
-      "home_goalie_mix": "Jake Allen (96%), Connor Hellebuyck (4%)",
+      "home_goalie_mix": "Jake Allen (99% · confirmed), Connor Hellebuyck (1%)",
       "away_goalie_mix": "Michael DiPietro (84%), Jeremy Swayman (16%)",
       "home_goalie_mix_html": "",
       "away_goalie_mix_html": "",
@@ -5072,7 +5080,7 @@
       "favorite_team": "NJD",
       "favorite_win_prob": 64.2,
       "confidence_edge": 28.4,
-      "forecast_as_of_utc": "2026-12-27T22:22:21.728511+00:00",
+      "forecast_as_of_utc": "2026-12-27T22:39:14.016278+00:00",
       "lineup_cutoff_utc": "2026-12-27T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
