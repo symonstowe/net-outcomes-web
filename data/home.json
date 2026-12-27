@@ -5712,22 +5712,22 @@
       "home_team": "LAK",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-      "home_win_prob": 52.7,
-      "away_win_prob": 47.3,
+      "home_win_prob": 52.5,
+      "away_win_prob": 47.5,
       "probability_model": "joint-v3.7/20262027",
       "ot_prob": 23.0,
       "three_way_probs": {
-        "p_reg_home": 0.410343,
-        "p_ot_so": 0.22985,
-        "p_reg_away": 0.359807,
-        "p_home_given_ot": 0.506806,
-        "p_home_ml_3way": 0.526833
+        "p_reg_home": 0.40844,
+        "p_ot_so": 0.230144,
+        "p_reg_away": 0.361416,
+        "p_home_given_ot": 0.506341,
+        "p_home_ml_3way": 0.524972
       },
-      "p_home_m15": 0.316289,
-      "p_away_m15": 0.271172,
-      "p_over_55": 0.619542,
-      "p_over_65": 0.512805,
-      "joint_exp_total": 6.563,
+      "p_home_m15": 0.314473,
+      "p_away_m15": 0.272501,
+      "p_over_55": 0.617464,
+      "p_over_65": 0.510661,
+      "joint_exp_total": 6.5498,
       "home_expected_goals": 3.4,
       "away_expected_goals": 3.2,
       "home_pp_minutes": 4.9,
@@ -5742,7 +5742,7 @@
       "home_travel_48h_km": 0.0,
       "away_travel_48h_km": 0.0,
       "home_goalie_mix": "Anton Forsberg (100% · confirmed)",
-      "away_goalie_mix": "Karel Vejmelka (74%), Sebastian Cossa (26%)",
+      "away_goalie_mix": "Karel Vejmelka (99% · confirmed), Sebastian Cossa (1%)",
       "home_goalie_mix_html": "",
       "away_goalie_mix_html": "",
       "home_factor_pushes": "Lineup & availability; Other; Goaltending; Skater quality",
@@ -5759,14 +5759,14 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
         },
         {
-          "label": "Goaltending",
-          "edge_team": "LAK",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
-        },
-        {
           "label": "Rest & travel",
           "edge_team": "UTA",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027"
+        },
+        {
+          "label": "Goaltending",
+          "edge_team": "LAK",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
         },
         {
           "label": "Special teams & discipline",
@@ -5774,15 +5774,15 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Other</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Lineup & availability (LAK); Other (LAK); Goaltending (LAK); Rest & travel (UTA); Special teams & discipline (UTA)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Lineup &amp; availability</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Other</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Lineup & availability (LAK); Other (LAK); Rest & travel (UTA); Goaltending (LAK); Special teams & discipline (UTA)",
       "venue_timezone": "America/Los_Angeles",
       "venue_utc_offset": "-08:00",
       "start_time_label": "Dec 26, 2026 7:00 PM PST",
       "favorite_team": "LAK",
-      "favorite_win_prob": 52.7,
-      "confidence_edge": 5.4,
-      "forecast_as_of_utc": "2026-12-27T02:46:23.473173+00:00",
+      "favorite_win_prob": 52.5,
+      "confidence_edge": 5.0,
+      "forecast_as_of_utc": "2026-12-27T02:53:34.878499+00:00",
       "lineup_cutoff_utc": "2026-12-27T01:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
@@ -5807,13 +5807,13 @@
         "forecast_as_of_utc": "2026-12-26T22:55:05.068282+00:00",
         "home_win_prob": 50.9,
         "away_win_prob": 49.1,
-        "home_change_pct_points": 1.8
+        "home_change_pct_points": 1.6
       },
       "top_factors": [
         "Lineup & availability (LAK)",
         "Other (LAK)",
-        "Goaltending (LAK)",
         "Rest & travel (UTA)",
+        "Goaltending (LAK)",
         "Special teams & discipline (UTA)"
       ],
       "top_factor_items": [
@@ -5828,14 +5828,14 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
         },
         {
-          "label": "Goaltending",
-          "edge_team": "LAK",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
-        },
-        {
           "label": "Rest & travel",
           "edge_team": "UTA",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027"
+        },
+        {
+          "label": "Goaltending",
+          "edge_team": "LAK",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
         },
         {
           "label": "Special teams & discipline",
