@@ -2103,11 +2103,6 @@
     const engine = window.NetOutcomesFantasyDraft;
     if (!tbody || !engine) return;
     const payload = state.fantasyDraftPayload || {};
-    const marketNote = document.getElementById('fantasyDraftMarketNote');
-    if (marketNote) {
-      const asOf = payload.fantasy_market?.as_of;
-      marketNote.textContent = asOf ? 'ESPN data · ' + asOf : 'ESPN data unavailable.';
-    }
     const seasonNote = document.getElementById('fantasyDraftSeasonNote');
     if (seasonNote) {
       seasonNote.textContent = payload.season_in_progress
@@ -2117,7 +2112,7 @@
     const skaters = Array.isArray(payload.fantasy_rankings) ? payload.fantasy_rankings : [];
     const goalies = Array.isArray(payload.goalie_fantasy_rankings) ? payload.goalie_fantasy_rankings : [];
     if (!skaters.length && !goalies.length) {
-      tbody.innerHTML = '<tr><td colspan="30">Fantasy projections are unavailable for this build.</td></tr>';
+      tbody.innerHTML = '<tr><td colspan="25">Fantasy projections are unavailable for this build.</td></tr>';
       return;
     }
     const weights = readFantasyDraftInputs('[data-draft-weight]', engine.DEFAULT_WEIGHTS);
@@ -2134,21 +2129,9 @@
       const player = row.player_url
         ? `<a class="sf-player-link" href="${esc(row.player_url)}">${esc(row.player_name)}</a>`
         : esc(row.player_name);
-      const comparisons = String(row.market_reason || '').split(';')
-        .map((part) => part.trim())
-        .filter((part) => /^[A-Z%]+ -?\d+(?:\.\d+)? vs ESPN -?\d+(?:\.\d+)?$/.test(part));
-      const note = comparisons.length
-        ? '<div class="sf-fantasy-draft-reason">' + esc(comparisons.join('; ')) + '</div>'
-        : '';
-      const gap = row.market_gap == null ? '—' : `${row.market_gap > 0 ? '+' : ''}${row.market_gap}`;
       return `<tr class="${goalie ? 'sf-fantasy-draft-goalie' : ''}">
-        <td>${row.draft_rank}</td><td>${player}${note}</td><td>${esc(row.team || '')}</td><td>${esc(row.position)}</td>
+        <td>${row.draft_rank}</td><td>${player}</td><td>${esc(row.team || '')}</td><td>${esc(row.position)}</td>
         <td class="${classForSigned(row.draft_value)}">${row.draft_value >= 0 ? '+' : ''}${fantasyDraftCell(row.draft_value)}</td>
-        <td>${row.market_pct_owned == null ? '—' : `${Number(row.market_pct_owned).toFixed(1)}%`}</td>
-        <td>${fantasyDraftCell(row.market_adp)}</td>
-        <td>${row.market_rank == null ? '—' : row.market_rank}</td>
-        <td>${row.espn_default_rank == null ? '—' : row.espn_default_rank}</td>
-        <td class="${row.market_gap == null ? '' : classForSigned(row.market_gap)}">${gap}</td>
         <td class="${row.forecast_value == null ? '' : classForSigned(row.forecast_value)}">${row.forecast_value == null ? '—' : `${row.forecast_value >= 0 ? '+' : ''}${fantasyDraftCell(row.forecast_value, 2)}`}</td>
         <td>${fantasyDraftCell(row.fantasy_games)}</td>
         <td>${goalie ? '—' : fantasyDraftCell(row.fantasy_goals)}</td>
@@ -2171,7 +2154,7 @@
         <td>${goalie && row.fantasy_save_pct != null ? fantasyDraftCell(100 * Number(row.fantasy_save_pct), 2) + '%' : '—'}</td>
         <td>${goalie ? fantasyDraftCell(row.fantasy_gaa, 2) : '—'}</td>
       </tr>`;
-    }).join('') : '<tr><td colspan="30">No players match this filter.</td></tr>';
+    }).join('') : '<tr><td colspan="25">No players match this filter.</td></tr>';
   }
 
   function setupFantasyDraft() {
