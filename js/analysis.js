@@ -2146,7 +2146,7 @@
         <td class="${classForSigned(row.draft_value)}">${row.draft_value >= 0 ? '+' : ''}${fantasyDraftCell(row.draft_value)}</td>
         <td>${row.market_pct_owned == null ? '—' : `${Number(row.market_pct_owned).toFixed(1)}%`}</td>
         <td>${fantasyDraftCell(row.market_adp)}</td>
-        <td>${row.market_rank == null ? '—' : row.market_rank}${row.market_injury_status && !['ACTIVE', 'DAY_TO_DAY'].includes(row.market_injury_status) ? ` <span title="ESPN lists him ${esc(String(row.market_injury_status).replace('_', ' ').toLowerCase())}">(${esc(String(row.market_injury_status) === 'INJURY_RESERVE' ? 'IR' : row.market_injury_status)})</span>` : ''}</td>
+        <td>${row.market_rank == null ? '—' : row.market_rank}</td>
         <td>${row.espn_default_rank == null ? '—' : row.espn_default_rank}</td>
         <td class="${row.market_gap == null ? '' : classForSigned(row.market_gap)}">${gap}</td>
         <td class="${row.forecast_value == null ? '' : classForSigned(row.forecast_value)}">${row.forecast_value == null ? '—' : `${row.forecast_value >= 0 ? '+' : ''}${fantasyDraftCell(row.forecast_value, 2)}`}</td>
