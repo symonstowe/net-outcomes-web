@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28 18:44 UTC",
-  "last_updated_utc": "2026-12-28 18:44 UTC",
-  "last_updated_iso": "2026-12-28T18:44:44.422347+00:00",
+  "generated_at": "2026-12-28 18:57 UTC",
+  "last_updated_utc": "2026-12-28 18:57 UTC",
+  "last_updated_iso": "2026-12-28T18:57:49.174538+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -22,17 +22,17 @@
         "probability_model": "joint-v3.8/20262027",
         "ot_prob": 22.7,
         "three_way_probs": {
-          "p_reg_home": 0.493429,
-          "p_ot_so": 0.22744,
-          "p_reg_away": 0.279131,
-          "p_home_given_ot": 0.530403,
-          "p_home_ml_3way": 0.614064
+          "p_reg_home": 0.493459,
+          "p_ot_so": 0.227409,
+          "p_reg_away": 0.279132,
+          "p_home_given_ot": 0.530402,
+          "p_home_ml_3way": 0.614077
         },
-        "p_home_m15": 0.389133,
-        "p_away_m15": 0.199073,
-        "p_over_55": 0.550551,
-        "p_over_65": 0.440609,
-        "joint_exp_total": 6.1371,
+        "p_home_m15": 0.389174,
+        "p_away_m15": 0.199082,
+        "p_over_55": 0.550811,
+        "p_over_65": 0.440867,
+        "joint_exp_total": 6.1387,
         "home_expected_goals": 3.4,
         "away_expected_goals": 2.7,
         "home_pp_minutes": 4.8,
@@ -87,11 +87,11 @@
         "favorite_team": "MIN",
         "favorite_win_prob": 61.4,
         "confidence_edge": 22.8,
-        "forecast_as_of_utc": "2026-12-28T18:44:44.422347+00:00",
+        "forecast_as_of_utc": "2026-12-28T18:57:49.174538+00:00",
         "lineup_cutoff_utc": "2026-12-28T17:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "evidence_utc": "2026-12-28T18:38:24.801816+00:00",
+          "evidence_utc": "2026-12-28T18:51:57.652354+00:00",
           "source": "nhl_pregame",
           "skaters": {
             "MIN": {
@@ -103,6 +103,10 @@
                 8474567,
                 8481477
               ]
+            },
+            "VGK": {
+              "in": [],
+              "out": []
             }
           }
         },
@@ -519,7 +523,7 @@
         "favorite_team": "SJS",
         "favorite_win_prob": 50.3,
         "confidence_edge": 0.6,
-        "forecast_as_of_utc": "2026-12-28T18:16:37.900311+00:00",
+        "forecast_as_of_utc": "2026-12-28T18:57:49.174538+00:00",
         "lineup_cutoff_utc": "2026-12-28T22:45:00+00:00",
         "lineup_status": "estimated"
       },
