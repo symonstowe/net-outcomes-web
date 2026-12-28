@@ -5321,17 +5321,17 @@
       "probability_model": "joint-v3.8/20262027",
       "ot_prob": 19.7,
       "three_way_probs": {
-        "p_reg_home": 0.228122,
-        "p_ot_so": 0.197322,
-        "p_reg_away": 0.574556,
-        "p_home_given_ot": 0.454127,
-        "p_home_ml_3way": 0.317731
+        "p_reg_home": 0.228569,
+        "p_ot_so": 0.197468,
+        "p_reg_away": 0.573963,
+        "p_home_given_ot": 0.454267,
+        "p_home_ml_3way": 0.318272
       },
-      "p_home_m15": 0.160835,
-      "p_away_m15": 0.473525,
-      "p_over_55": 0.682782,
-      "p_over_65": 0.575226,
-      "joint_exp_total": 6.97,
+      "p_home_m15": 0.161188,
+      "p_away_m15": 0.472921,
+      "p_over_55": 0.682591,
+      "p_over_65": 0.575049,
+      "joint_exp_total": 6.9688,
       "home_expected_goals": 2.9,
       "away_expected_goals": 4.1,
       "home_pp_minutes": 4.8,
@@ -5386,13 +5386,17 @@
       "favorite_team": "COL",
       "favorite_win_prob": 68.2,
       "confidence_edge": 36.4,
-      "forecast_as_of_utc": "2026-12-28T00:47:03.255565+00:00",
+      "forecast_as_of_utc": "2026-12-28T00:53:11.365172+00:00",
       "lineup_cutoff_utc": "2026-12-27T23:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "evidence_utc": "2026-12-28T00:34:02.386177+00:00",
+        "evidence_utc": "2026-12-28T00:52:41.694743+00:00",
         "source": "nhl_pregame",
         "skaters": {
+          "ANA": {
+            "in": [],
+            "out": []
+          },
           "COL": {
             "in": [
               8478454
