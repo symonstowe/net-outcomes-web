@@ -4784,24 +4784,24 @@
       "home_team": "NYR",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-      "home_win_prob": 68.1,
-      "away_win_prob": 31.9,
+      "home_win_prob": 69.0,
+      "away_win_prob": 31.0,
       "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 20.5,
+      "ot_prob": 20.6,
       "three_way_probs": {
-        "p_reg_home": 0.568282,
-        "p_ot_so": 0.205262,
-        "p_reg_away": 0.226457,
-        "p_home_given_ot": 0.548987,
-        "p_home_ml_3way": 0.680968
+        "p_reg_home": 0.576388,
+        "p_ot_so": 0.205592,
+        "p_reg_away": 0.21802,
+        "p_home_given_ot": 0.552307,
+        "p_home_ml_3way": 0.689938
       },
-      "p_home_m15": 0.456595,
-      "p_away_m15": 0.153746,
-      "p_over_55": 0.548806,
-      "p_over_65": 0.434854,
-      "joint_exp_total": 6.115,
+      "p_home_m15": 0.463282,
+      "p_away_m15": 0.146467,
+      "p_over_55": 0.524035,
+      "p_over_65": 0.409769,
+      "joint_exp_total": 5.971,
       "home_expected_goals": 3.6,
-      "away_expected_goals": 2.5,
+      "away_expected_goals": 2.4,
       "home_pp_minutes": 4.8,
       "away_pp_minutes": 4.7,
       "simulated_home_pp_minutes": 4.8,
@@ -4813,12 +4813,12 @@
       "away_rest_hours": 24.0,
       "home_travel_48h_km": 1404.8,
       "away_travel_48h_km": 468.5,
-      "home_goalie_mix": "Joonas Korpisalo (64%), Dylan Garand (36%)",
+      "home_goalie_mix": "Dylan Garand (97% · confirmed), Joonas Korpisalo (3%)",
       "away_goalie_mix": "Daniil Tarasov (80%), Michal Postava (20%)",
       "home_goalie_mix_html": "",
       "away_goalie_mix_html": "",
-      "home_factor_pushes": "Skater quality; Rest & travel",
-      "away_factor_pushes": "Recent form; Special teams & discipline; Team strength; Goaltending",
+      "home_factor_pushes": "Skater quality; Goaltending; Rest & travel",
+      "away_factor_pushes": "Recent form; Special teams & discipline; Team strength",
       "top_deciding_factor_items": [
         {
           "label": "Skater quality",
@@ -4836,33 +4836,33 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
         },
         {
-          "label": "Rest & travel",
+          "label": "Goaltending",
           "edge_team": "NYR",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
         },
         {
-          "label": "Team strength",
-          "edge_team": "DET",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
+          "label": "Rest & travel",
+          "edge_team": "NYR",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Skater quality (NYR); Recent form (DET); Special teams & discipline (DET); Rest & travel (NYR); Team strength (DET)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NYR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Skater quality (NYR); Recent form (DET); Special teams & discipline (DET); Goaltending (NYR); Rest & travel (NYR)",
       "venue_timezone": "America/New_York",
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 29, 2026 7:00 PM EST",
       "favorite_team": "NYR",
-      "favorite_win_prob": 68.1,
-      "confidence_edge": 36.2,
-      "forecast_as_of_utc": "2026-12-29T15:47:49.687383+00:00",
+      "favorite_win_prob": 69.0,
+      "confidence_edge": 38.0,
+      "forecast_as_of_utc": "2026-12-29T16:01:15.292308+00:00",
       "lineup_cutoff_utc": "2026-12-29T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
         "Skater quality (NYR)",
         "Recent form (DET)",
         "Special teams & discipline (DET)",
-        "Rest & travel (NYR)",
-        "Team strength (DET)"
+        "Goaltending (NYR)",
+        "Rest & travel (NYR)"
       ],
       "top_factor_items": [
         {
@@ -4881,14 +4881,14 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
         },
         {
-          "label": "Rest & travel",
+          "label": "Goaltending",
           "edge_team": "NYR",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
         },
         {
-          "label": "Team strength",
-          "edge_team": "DET",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
+          "label": "Rest & travel",
+          "edge_team": "NYR",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg"
         }
       ]
     },
