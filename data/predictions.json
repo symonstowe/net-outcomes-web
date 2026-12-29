@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29 02:15 UTC",
-  "last_updated_utc": "2026-12-29 02:15 UTC",
-  "last_updated_iso": "2026-12-29T02:15:24.689255+00:00",
+  "generated_at": "2026-12-29 02:25 UTC",
+  "last_updated_utc": "2026-12-29 02:25 UTC",
+  "last_updated_iso": "2026-12-29T02:25:55.085640+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -561,28 +561,28 @@
         "home_team": "VAN",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/VAN_light.svg",
-        "home_win_prob": 28.7,
-        "away_win_prob": 71.3,
+        "home_win_prob": 29.8,
+        "away_win_prob": 70.2,
         "probability_model": "joint-v3.8/20262027",
-        "ot_prob": 19.7,
+        "ot_prob": 19.9,
         "three_way_probs": {
-          "p_reg_home": 0.199566,
-          "p_ot_so": 0.197366,
-          "p_reg_away": 0.603068,
-          "p_home_given_ot": 0.443404,
-          "p_home_ml_3way": 0.287079
+          "p_reg_home": 0.208875,
+          "p_ot_so": 0.199208,
+          "p_reg_away": 0.591918,
+          "p_home_given_ot": 0.4469,
+          "p_home_ml_3way": 0.297901
         },
-        "p_home_m15": 0.136566,
-        "p_away_m15": 0.499181,
-        "p_over_55": 0.612017,
-        "p_over_65": 0.497171,
-        "joint_exp_total": 6.4895,
+        "p_home_m15": 0.144156,
+        "p_away_m15": 0.488466,
+        "p_over_55": 0.623858,
+        "p_over_65": 0.510419,
+        "joint_exp_total": 6.5674,
         "home_expected_goals": 2.6,
         "away_expected_goals": 3.9,
         "home_pp_minutes": 4.9,
-        "away_pp_minutes": 4.7,
+        "away_pp_minutes": 4.6,
         "simulated_home_pp_minutes": 4.9,
-        "simulated_away_pp_minutes": 4.7,
+        "simulated_away_pp_minutes": 4.6,
         "penalty_model": "",
         "home_rest_days": 1,
         "away_rest_days": 1,
@@ -591,7 +591,7 @@
         "home_travel_48h_km": 673.7,
         "away_travel_48h_km": 1740.2,
         "home_goalie_mix": "Kevin Lankinen (97% · confirmed), Leevi Merilainen (3%)",
-        "away_goalie_mix": "Anton Forsberg (93%), Darcy Kuemper (7%)",
+        "away_goalie_mix": "Anton Forsberg (100%)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
         "home_factor_pushes": "",
@@ -629,16 +629,30 @@
         "venue_utc_offset": "-07:00",
         "start_time_label": "Dec 28, 2026 7:30 PM MST",
         "favorite_team": "LAK",
-        "favorite_win_prob": 71.3,
-        "confidence_edge": 42.6,
-        "forecast_as_of_utc": "2026-12-29T02:15:24.689255+00:00",
+        "favorite_win_prob": 70.2,
+        "confidence_edge": 40.4,
+        "forecast_as_of_utc": "2026-12-29T02:25:55.085640+00:00",
         "lineup_cutoff_utc": "2026-12-29T01:15:00+00:00",
-        "lineup_status": "unverified",
+        "lineup_status": "final",
+        "lineup_update": {
+          "evidence_utc": "2026-12-29T02:25:44.456515+00:00",
+          "source": "nhl_pregame",
+          "skaters": {
+            "LAK": {
+              "in": [
+                8476879
+              ],
+              "out": [
+                8479998
+              ]
+            }
+          }
+        },
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-28T23:20:44.855559+00:00",
           "home_win_prob": 28.7,
           "away_win_prob": 71.3,
-          "home_change_pct_points": 0.0
+          "home_change_pct_points": 1.1
         }
       },
       {
