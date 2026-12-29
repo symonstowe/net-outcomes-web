@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29 23:30 UTC",
-  "last_updated_utc": "2026-12-29 23:30 UTC",
-  "last_updated_iso": "2026-12-29T23:30:16.413507+00:00",
+  "generated_at": "2026-12-29 23:33 UTC",
+  "last_updated_utc": "2026-12-29 23:33 UTC",
+  "last_updated_iso": "2026-12-29T23:33:22.657252+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -17,28 +17,28 @@
         "home_team": "MTL",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-        "home_win_prob": 61.7,
-        "away_win_prob": 38.3,
+        "home_win_prob": 62.0,
+        "away_win_prob": 38.0,
         "probability_model": "joint-v3.9/20262027",
-        "ot_prob": 22.9,
+        "ot_prob": 22.8,
         "three_way_probs": {
-          "p_reg_home": 0.495482,
-          "p_ot_so": 0.229011,
-          "p_reg_away": 0.275507,
-          "p_home_given_ot": 0.530924,
-          "p_home_ml_3way": 0.61707
+          "p_reg_home": 0.498185,
+          "p_ot_so": 0.228342,
+          "p_reg_away": 0.273473,
+          "p_home_given_ot": 0.531556,
+          "p_home_ml_3way": 0.619561
         },
-        "p_home_m15": 0.394146,
-        "p_away_m15": 0.198129,
-        "p_over_55": 0.570925,
-        "p_over_65": 0.460505,
-        "joint_exp_total": 6.2549,
+        "p_home_m15": 0.396848,
+        "p_away_m15": 0.196528,
+        "p_over_55": 0.573381,
+        "p_over_65": 0.46287,
+        "joint_exp_total": 6.2692,
         "home_expected_goals": 3.5,
         "away_expected_goals": 2.8,
         "home_pp_minutes": 4.8,
-        "away_pp_minutes": 4.6,
+        "away_pp_minutes": 4.7,
         "simulated_home_pp_minutes": 4.8,
-        "simulated_away_pp_minutes": 4.6,
+        "simulated_away_pp_minutes": 4.7,
         "penalty_model": "",
         "home_rest_days": 1,
         "away_rest_days": 1,
@@ -50,7 +50,7 @@
         "away_goalie_mix": "Jet Greaves (99% · confirmed), Cam Talbot (1%)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
-        "home_factor_pushes": "Skater quality; Team strength; Special teams & discipline; Recent form",
+        "home_factor_pushes": "Skater quality; Team strength; Recent form; Special teams & discipline",
         "away_factor_pushes": "Goaltending; Rest & travel",
         "top_deciding_factor_items": [
           {
@@ -69,32 +69,56 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
           },
           {
-            "label": "Special teams & discipline",
+            "label": "Recent form",
             "edge_team": "MTL",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
           },
           {
-            "label": "Recent form",
-            "edge_team": "MTL",
-            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+            "label": "Rest & travel",
+            "edge_team": "CBJ",
+            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Skater quality (MTL); Team strength (MTL); Goaltending (CBJ); Special teams & discipline (MTL); Recent form (MTL)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Skater quality (MTL); Team strength (MTL); Goaltending (CBJ); Recent form (MTL); Rest & travel (CBJ)",
         "venue_timezone": "America/Montreal",
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 29, 2026 7:00 PM EST",
         "favorite_team": "MTL",
-        "favorite_win_prob": 61.7,
-        "confidence_edge": 23.4,
-        "forecast_as_of_utc": "2026-12-29T23:30:16.413507+00:00",
+        "favorite_win_prob": 62.0,
+        "confidence_edge": 24.0,
+        "forecast_as_of_utc": "2026-12-29T23:33:22.657252+00:00",
         "lineup_cutoff_utc": "2026-12-29T22:45:00+00:00",
-        "lineup_status": "unverified",
+        "lineup_status": "final",
+        "lineup_update": {
+          "evidence_utc": "2026-12-29T23:32:48.249867+00:00",
+          "source": "nhl_pregame",
+          "skaters": {
+            "MTL": {
+              "in": [
+                8483686,
+                8484403
+              ],
+              "out": [
+                8482132,
+                8484220
+              ]
+            },
+            "CBJ": {
+              "in": [
+                8484166
+              ],
+              "out": [
+                8479066
+              ]
+            }
+          }
+        },
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-29T20:56:26.509791+00:00",
           "home_win_prob": 62.1,
           "away_win_prob": 37.9,
-          "home_change_pct_points": -0.4
+          "home_change_pct_points": -0.1
         }
       },
       {
@@ -105,22 +129,22 @@
         "home_team": "OTT",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-        "home_win_prob": 60.0,
-        "away_win_prob": 40.0,
+        "home_win_prob": 59.7,
+        "away_win_prob": 40.3,
         "probability_model": "joint-v3.9/20262027",
         "ot_prob": 24.3,
         "three_way_probs": {
-          "p_reg_home": 0.471798,
-          "p_ot_so": 0.242802,
-          "p_reg_away": 0.2854,
-          "p_home_given_ot": 0.528715,
-          "p_home_ml_3way": 0.600171
+          "p_reg_home": 0.469,
+          "p_ot_so": 0.242947,
+          "p_reg_away": 0.288053,
+          "p_home_given_ot": 0.527825,
+          "p_home_ml_3way": 0.597234
         },
-        "p_home_m15": 0.360494,
-        "p_away_m15": 0.198433,
-        "p_over_55": 0.415842,
-        "p_over_65": 0.313262,
-        "joint_exp_total": 5.3934,
+        "p_home_m15": 0.358013,
+        "p_away_m15": 0.200668,
+        "p_over_55": 0.417853,
+        "p_over_65": 0.315187,
+        "joint_exp_total": 5.4044,
         "home_expected_goals": 3.0,
         "away_expected_goals": 2.4,
         "home_pp_minutes": 5.0,
@@ -173,16 +197,30 @@
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 29, 2026 7:00 PM EST",
         "favorite_team": "OTT",
-        "favorite_win_prob": 60.0,
-        "confidence_edge": 20.0,
-        "forecast_as_of_utc": "2026-12-29T23:30:16.413507+00:00",
+        "favorite_win_prob": 59.7,
+        "confidence_edge": 19.4,
+        "forecast_as_of_utc": "2026-12-29T23:33:22.657252+00:00",
         "lineup_cutoff_utc": "2026-12-29T22:45:00+00:00",
-        "lineup_status": "unverified",
+        "lineup_status": "final",
+        "lineup_update": {
+          "evidence_utc": "2026-12-29T23:31:39.622949+00:00",
+          "source": "nhl_pregame",
+          "skaters": {
+            "OTT": {
+              "in": [
+                8478173
+              ],
+              "out": [
+                8481577
+              ]
+            }
+          }
+        },
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-29T20:56:26.509791+00:00",
           "home_win_prob": 60.0,
           "away_win_prob": 40.0,
-          "home_change_pct_points": 0.0
+          "home_change_pct_points": -0.3
         }
       },
       {
@@ -198,17 +236,17 @@
         "probability_model": "joint-v3.9/20262027",
         "ot_prob": 23.0,
         "three_way_probs": {
-          "p_reg_home": 0.477955,
-          "p_ot_so": 0.23029,
-          "p_reg_away": 0.291755,
-          "p_home_given_ot": 0.52658,
-          "p_home_ml_3way": 0.599221
+          "p_reg_home": 0.477763,
+          "p_ot_so": 0.230406,
+          "p_reg_away": 0.29183,
+          "p_home_given_ot": 0.526556,
+          "p_home_ml_3way": 0.599085
         },
-        "p_home_m15": 0.373128,
-        "p_away_m15": 0.208538,
-        "p_over_55": 0.534833,
-        "p_over_65": 0.425349,
-        "joint_exp_total": 6.0467,
+        "p_home_m15": 0.372905,
+        "p_away_m15": 0.208569,
+        "p_over_55": 0.533953,
+        "p_over_65": 0.424491,
+        "joint_exp_total": 6.0417,
         "home_expected_goals": 3.3,
         "away_expected_goals": 2.7,
         "home_pp_minutes": 4.8,
@@ -223,7 +261,7 @@
         "home_travel_48h_km": 942.1,
         "away_travel_48h_km": 289.3,
         "home_goalie_mix": "Dennis Hildeby (99% · confirmed), Andrei Vasilevskiy (1%)",
-        "away_goalie_mix": "Juuse Saros (96%), Justus Annunen (4%)",
+        "away_goalie_mix": "Juuse Saros (99% · confirmed), Justus Annunen (1%)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
         "home_factor_pushes": "Skater quality; Team strength; Recent form",
@@ -263,7 +301,7 @@
         "favorite_team": "TBL",
         "favorite_win_prob": 59.9,
         "confidence_edge": 19.8,
-        "forecast_as_of_utc": "2026-12-29T22:45:09.554053+00:00",
+        "forecast_as_of_utc": "2026-12-29T23:33:22.657252+00:00",
         "lineup_cutoff_utc": "2026-12-29T22:45:00+00:00",
         "lineup_status": "unverified",
         "before_lineups": {
@@ -271,8 +309,7 @@
           "home_win_prob": 59.9,
           "away_win_prob": 40.1,
           "home_change_pct_points": 0.0
-        },
-        "lineup_checked_at_utc": "2026-12-29T22:45:09.554053+00:00"
+        }
       },
       {
         "game_id": 2026020629,
@@ -282,22 +319,22 @@
         "home_team": "NYR",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-        "home_win_prob": 69.5,
-        "away_win_prob": 30.5,
+        "home_win_prob": 68.9,
+        "away_win_prob": 31.1,
         "probability_model": "joint-v3.9/20262027",
-        "ot_prob": 20.4,
+        "ot_prob": 20.5,
         "three_way_probs": {
-          "p_reg_home": 0.582027,
-          "p_ot_so": 0.203612,
-          "p_reg_away": 0.214361,
-          "p_home_given_ot": 0.55351,
-          "p_home_ml_3way": 0.694728
+          "p_reg_home": 0.576077,
+          "p_ot_so": 0.205276,
+          "p_reg_away": 0.218648,
+          "p_home_given_ot": 0.552018,
+          "p_home_ml_3way": 0.689392
         },
-        "p_home_m15": 0.469333,
-        "p_away_m15": 0.143856,
-        "p_over_55": 0.531393,
-        "p_over_65": 0.416627,
-        "joint_exp_total": 6.0118,
+        "p_home_m15": 0.46322,
+        "p_away_m15": 0.147081,
+        "p_over_55": 0.528465,
+        "p_over_65": 0.414149,
+        "joint_exp_total": 5.9962,
         "home_expected_goals": 3.6,
         "away_expected_goals": 2.4,
         "home_pp_minutes": 4.8,
@@ -350,16 +387,16 @@
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 29, 2026 7:00 PM EST",
         "favorite_team": "NYR",
-        "favorite_win_prob": 69.5,
-        "confidence_edge": 39.0,
-        "forecast_as_of_utc": "2026-12-29T23:04:16.238834+00:00",
+        "favorite_win_prob": 68.9,
+        "confidence_edge": 37.8,
+        "forecast_as_of_utc": "2026-12-29T23:33:22.657252+00:00",
         "lineup_cutoff_utc": "2026-12-29T22:45:00+00:00",
         "lineup_status": "unverified",
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-29T21:30:27.479047+00:00",
           "home_win_prob": 69.4,
           "away_win_prob": 30.6,
-          "home_change_pct_points": 0.1
+          "home_change_pct_points": -0.5
         }
       },
       {
@@ -370,24 +407,24 @@
         "home_team": "PIT",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-        "home_win_prob": 35.7,
-        "away_win_prob": 64.3,
+        "home_win_prob": 36.3,
+        "away_win_prob": 63.7,
         "probability_model": "joint-v3.9/20262027",
-        "ot_prob": 21.3,
+        "ot_prob": 21.4,
         "three_way_probs": {
-          "p_reg_home": 0.258118,
-          "p_ot_so": 0.212832,
-          "p_reg_away": 0.52905,
-          "p_home_given_ot": 0.463286,
-          "p_home_ml_3way": 0.35672
+          "p_reg_home": 0.26389,
+          "p_ot_so": 0.213693,
+          "p_reg_away": 0.522417,
+          "p_home_given_ot": 0.465093,
+          "p_home_ml_3way": 0.363277
         },
-        "p_home_m15": 0.184104,
-        "p_away_m15": 0.426846,
-        "p_over_55": 0.631425,
-        "p_over_65": 0.521659,
-        "joint_exp_total": 6.6265,
+        "p_home_m15": 0.188936,
+        "p_away_m15": 0.420553,
+        "p_over_55": 0.634532,
+        "p_over_65": 0.525256,
+        "joint_exp_total": 6.6478,
         "home_expected_goals": 2.9,
-        "away_expected_goals": 3.8,
+        "away_expected_goals": 3.7,
         "home_pp_minutes": 4.8,
         "away_pp_minutes": 4.6,
         "simulated_home_pp_minutes": 4.8,
@@ -438,18 +475,37 @@
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 29, 2026 7:00 PM EST",
         "favorite_team": "CAR",
-        "favorite_win_prob": 64.3,
-        "confidence_edge": 28.6,
-        "forecast_as_of_utc": "2026-12-29T22:45:09.554053+00:00",
+        "favorite_win_prob": 63.7,
+        "confidence_edge": 27.4,
+        "forecast_as_of_utc": "2026-12-29T23:33:22.657252+00:00",
         "lineup_cutoff_utc": "2026-12-29T22:45:00+00:00",
-        "lineup_status": "unverified",
+        "lineup_status": "final",
+        "lineup_update": {
+          "evidence_utc": "2026-12-29T23:31:44.010051+00:00",
+          "source": "nhl_pregame",
+          "skaters": {
+            "PIT": {
+              "in": [
+                8471215,
+                8477845
+              ],
+              "out": [
+                8482148,
+                8483565
+              ]
+            },
+            "CAR": {
+              "in": [],
+              "out": []
+            }
+          }
+        },
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-29T20:56:26.509791+00:00",
           "home_win_prob": 35.7,
           "away_win_prob": 64.3,
-          "home_change_pct_points": 0.0
-        },
-        "lineup_checked_at_utc": "2026-12-29T22:45:09.554053+00:00"
+          "home_change_pct_points": 0.6
+        }
       },
       {
         "game_id": 2026020631,
@@ -623,22 +679,22 @@
         "home_team": "COL",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-        "home_win_prob": 68.8,
-        "away_win_prob": 31.2,
+        "home_win_prob": 68.6,
+        "away_win_prob": 31.4,
         "probability_model": "joint-v3.9/20262027",
-        "ot_prob": 19.9,
+        "ot_prob": 20.0,
         "three_way_probs": {
-          "p_reg_home": 0.57882,
-          "p_ot_so": 0.19922,
-          "p_reg_away": 0.221959,
-          "p_home_given_ot": 0.547981,
-          "p_home_ml_3way": 0.687989
+          "p_reg_home": 0.576835,
+          "p_ot_so": 0.199535,
+          "p_reg_away": 0.22363,
+          "p_home_given_ot": 0.54741,
+          "p_home_ml_3way": 0.686062
         },
-        "p_home_m15": 0.477447,
-        "p_away_m15": 0.155679,
-        "p_over_55": 0.663711,
-        "p_over_65": 0.553643,
-        "joint_exp_total": 6.8326,
+        "p_home_m15": 0.475532,
+        "p_away_m15": 0.157058,
+        "p_over_55": 0.665251,
+        "p_over_65": 0.555439,
+        "joint_exp_total": 6.8437,
         "home_expected_goals": 4.0,
         "away_expected_goals": 2.8,
         "home_pp_minutes": 4.9,
@@ -691,9 +747,9 @@
         "venue_utc_offset": "-07:00",
         "start_time_label": "Dec 29, 2026 7:00 PM MST",
         "favorite_team": "COL",
-        "favorite_win_prob": 68.8,
-        "confidence_edge": 37.6,
-        "forecast_as_of_utc": "2026-12-29T20:56:26.509791+00:00",
+        "favorite_win_prob": 68.6,
+        "confidence_edge": 37.2,
+        "forecast_as_of_utc": "2026-12-29T23:33:22.657252+00:00",
         "lineup_cutoff_utc": "2026-12-30T00:45:00+00:00",
         "lineup_status": "estimated"
       },
