@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29 18:56 UTC",
-  "last_updated_utc": "2026-12-29 18:56 UTC",
-  "last_updated_iso": "2026-12-29T18:56:56.230636+00:00",
+  "generated_at": "2026-12-29 19:00 UTC",
+  "last_updated_utc": "2026-12-29 19:00 UTC",
+  "last_updated_iso": "2026-12-29T19:00:00.304860+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -673,23 +673,23 @@
         "home_team": "UTA",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027",
-        "home_win_prob": 49.8,
-        "away_win_prob": 50.2,
+        "home_win_prob": 49.4,
+        "away_win_prob": 50.6,
         "probability_model": "joint-v3.9/20262027",
         "ot_prob": 22.5,
         "three_way_probs": {
-          "p_reg_home": 0.385576,
-          "p_ot_so": 0.224799,
-          "p_reg_away": 0.389626,
-          "p_home_given_ot": 0.499457,
-          "p_home_ml_3way": 0.497853
+          "p_reg_home": 0.381277,
+          "p_ot_so": 0.225499,
+          "p_reg_away": 0.393224,
+          "p_home_given_ot": 0.498391,
+          "p_home_ml_3way": 0.493664
         },
-        "p_home_m15": 0.291392,
-        "p_away_m15": 0.294995,
-        "p_over_55": 0.617863,
-        "p_over_65": 0.511007,
-        "joint_exp_total": 6.552,
-        "home_expected_goals": 3.3,
+        "p_home_m15": 0.287296,
+        "p_away_m15": 0.297915,
+        "p_over_55": 0.61127,
+        "p_over_65": 0.504158,
+        "joint_exp_total": 6.5102,
+        "home_expected_goals": 3.2,
         "away_expected_goals": 3.3,
         "home_pp_minutes": 4.7,
         "away_pp_minutes": 4.7,
@@ -703,14 +703,19 @@
         "home_travel_48h_km": 0.0,
         "away_travel_48h_km": 3153.2,
         "home_goalie_mix": "Karel Vejmelka (99% · confirmed), Sebastian Cossa (1%)",
-        "away_goalie_mix": "Connor Hellebuyck (74%), Jake Allen (26%)",
+        "away_goalie_mix": "Connor Hellebuyck (99% · confirmed), Jake Allen (1%)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
         "home_factor_pushes": "Rest & travel",
-        "away_factor_pushes": "Team strength; Skater quality; Goaltending; Recent form; Special teams & discipline",
+        "away_factor_pushes": "Team strength; Goaltending; Skater quality; Recent form; Special teams & discipline",
         "top_deciding_factor_items": [
           {
             "label": "Team strength",
+            "edge_team": "NJD",
+            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
+          },
+          {
+            "label": "Goaltending",
             "edge_team": "NJD",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
           },
@@ -725,25 +730,20 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027"
           },
           {
-            "label": "Goaltending",
-            "edge_team": "NJD",
-            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
-          },
-          {
             "label": "Recent form",
             "edge_team": "NJD",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NJD_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NJD_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NJD_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NJD_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Team strength (NJD); Skater quality (NJD); Rest & travel (UTA); Goaltending (NJD); Recent form (NJD)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NJD_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NJD_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NJD_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/NJD_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Team strength (NJD); Goaltending (NJD); Skater quality (NJD); Rest & travel (UTA); Recent form (NJD)",
         "venue_timezone": "America/Denver",
         "venue_utc_offset": "-07:00",
         "start_time_label": "Dec 29, 2026 7:00 PM MST",
         "favorite_team": "NJD",
-        "favorite_win_prob": 50.2,
-        "confidence_edge": 0.4,
-        "forecast_as_of_utc": "2026-12-29T18:18:43.146148+00:00",
+        "favorite_win_prob": 50.6,
+        "confidence_edge": 1.2,
+        "forecast_as_of_utc": "2026-12-29T19:00:00.304860+00:00",
         "lineup_cutoff_utc": "2026-12-30T00:45:00+00:00",
         "lineup_status": "estimated"
       },
