@@ -6500,24 +6500,24 @@
       "home_team": "LAK",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-      "home_win_prob": 67.5,
-      "away_win_prob": 32.5,
+      "home_win_prob": 68.0,
+      "away_win_prob": 32.0,
       "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 20.8,
+      "ot_prob": 20.6,
       "three_way_probs": {
-        "p_reg_home": 0.561119,
-        "p_ot_so": 0.208213,
-        "p_reg_away": 0.230667,
-        "p_home_given_ot": 0.54542,
-        "p_home_ml_3way": 0.674683
+        "p_reg_home": 0.567392,
+        "p_ot_so": 0.205792,
+        "p_reg_away": 0.226816,
+        "p_home_given_ot": 0.546545,
+        "p_home_ml_3way": 0.679866
       },
-      "p_home_m15": 0.458745,
-      "p_away_m15": 0.162057,
-      "p_over_55": 0.624638,
-      "p_over_65": 0.512728,
-      "joint_exp_total": 6.5765,
-      "home_expected_goals": 3.8,
-      "away_expected_goals": 2.7,
+      "p_home_m15": 0.465592,
+      "p_away_m15": 0.159309,
+      "p_over_55": 0.63624,
+      "p_over_65": 0.524649,
+      "joint_exp_total": 6.6504,
+      "home_expected_goals": 3.9,
+      "away_expected_goals": 2.8,
       "home_pp_minutes": 4.9,
       "away_pp_minutes": 4.6,
       "simulated_home_pp_minutes": 4.9,
@@ -6530,10 +6530,10 @@
       "home_travel_48h_km": 1740.2,
       "away_travel_48h_km": 44.5,
       "home_goalie_mix": "Anton Forsberg (67%), Darcy Kuemper (33%)",
-      "away_goalie_mix": "Sergei Bobrovsky (76%), Anthony Stolarz (24%)",
+      "away_goalie_mix": "Sergei Bobrovsky (96%), Anthony Stolarz (4%)",
       "home_goalie_mix_html": "",
       "away_goalie_mix_html": "",
-      "home_factor_pushes": "Team strength; Recent form; Rest & travel; Goaltending",
+      "home_factor_pushes": "Team strength; Recent form; Goaltending; Rest & travel",
       "away_factor_pushes": "Skater quality; Special teams & discipline",
       "top_deciding_factor_items": [
         {
@@ -6547,12 +6547,12 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
         },
         {
-          "label": "Rest & travel",
+          "label": "Goaltending",
           "edge_team": "LAK",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
         },
         {
-          "label": "Goaltending",
+          "label": "Rest & travel",
           "edge_team": "LAK",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
         },
@@ -6562,22 +6562,22 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/TOR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Team strength (LAK); Recent form (LAK); Rest & travel (LAK); Goaltending (LAK); Skater quality (TOR)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/LAK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/TOR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Team strength (LAK); Recent form (LAK); Goaltending (LAK); Rest & travel (LAK); Skater quality (TOR)",
       "venue_timezone": "America/Los_Angeles",
       "venue_utc_offset": "-08:00",
       "start_time_label": "Dec 30, 2026 7:00 PM PST",
       "favorite_team": "LAK",
-      "favorite_win_prob": 67.5,
-      "confidence_edge": 35.0,
-      "forecast_as_of_utc": "2026-12-29T20:56:26.509791+00:00",
+      "favorite_win_prob": 68.0,
+      "confidence_edge": 36.0,
+      "forecast_as_of_utc": "2026-12-30T06:00:11.717934+00:00",
       "lineup_cutoff_utc": "2026-12-31T01:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
         "Team strength (LAK)",
         "Recent form (LAK)",
-        "Rest & travel (LAK)",
         "Goaltending (LAK)",
+        "Rest & travel (LAK)",
         "Skater quality (TOR)"
       ],
       "top_factor_items": [
@@ -6592,12 +6592,12 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
         },
         {
-          "label": "Rest & travel",
+          "label": "Goaltending",
           "edge_team": "LAK",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
         },
         {
-          "label": "Goaltending",
+          "label": "Rest & travel",
           "edge_team": "LAK",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg"
         },
