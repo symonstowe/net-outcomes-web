@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30 00:34 UTC",
-  "last_updated_utc": "2026-12-30 00:34 UTC",
-  "last_updated_iso": "2026-12-30T00:34:06.468373+00:00",
+  "generated_at": "2026-12-30 00:36 UTC",
+  "last_updated_utc": "2026-12-30 00:36 UTC",
+  "last_updated_iso": "2026-12-30T00:36:10.861509+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -571,22 +571,22 @@
         "home_team": "CHI",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "home_win_prob": 34.9,
-        "away_win_prob": 65.1,
+        "home_win_prob": 34.8,
+        "away_win_prob": 65.2,
         "probability_model": "joint-v3.9/20262027",
         "ot_prob": 22.5,
         "three_way_probs": {
-          "p_reg_home": 0.245519,
-          "p_ot_so": 0.224982,
-          "p_reg_away": 0.529499,
-          "p_home_given_ot": 0.458336,
-          "p_home_ml_3way": 0.348636
+          "p_reg_home": 0.245222,
+          "p_ot_so": 0.224941,
+          "p_reg_away": 0.529837,
+          "p_home_given_ot": 0.458232,
+          "p_home_ml_3way": 0.348297
         },
-        "p_home_m15": 0.170269,
-        "p_away_m15": 0.421364,
-        "p_over_55": 0.509495,
-        "p_over_65": 0.398243,
-        "joint_exp_total": 5.8963,
+        "p_home_m15": 0.170023,
+        "p_away_m15": 0.421677,
+        "p_over_55": 0.509222,
+        "p_over_65": 0.39796,
+        "joint_exp_total": 5.8947,
         "home_expected_goals": 2.5,
         "away_expected_goals": 3.4,
         "home_pp_minutes": 4.8,
@@ -601,7 +601,7 @@
         "home_travel_48h_km": 0.0,
         "away_travel_48h_km": 555.0,
         "home_goalie_mix": "Spencer Knight (98% · confirmed), Drew Commesso (2%)",
-        "away_goalie_mix": "Adin Hill (96%), Carter Hart (4%)",
+        "away_goalie_mix": "Adin Hill (99% · confirmed), Carter Hart (1%)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
         "home_factor_pushes": "Rest & travel; Goaltending",
@@ -639,9 +639,9 @@
         "venue_utc_offset": "-06:00",
         "start_time_label": "Dec 29, 2026 7:00 PM CST",
         "favorite_team": "VGK",
-        "favorite_win_prob": 65.1,
-        "confidence_edge": 30.2,
-        "forecast_as_of_utc": "2026-12-30T00:34:06.468373+00:00",
+        "favorite_win_prob": 65.2,
+        "confidence_edge": 30.4,
+        "forecast_as_of_utc": "2026-12-30T00:36:10.861509+00:00",
         "lineup_cutoff_utc": "2026-12-29T23:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
@@ -662,7 +662,7 @@
           "forecast_as_of_utc": "2026-12-29T20:56:26.509791+00:00",
           "home_win_prob": 34.3,
           "away_win_prob": 65.7,
-          "home_change_pct_points": 0.6
+          "home_change_pct_points": 0.5
         }
       },
       {
