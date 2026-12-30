@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29 23:53 UTC",
-  "last_updated_utc": "2026-12-29 23:53 UTC",
-  "last_updated_iso": "2026-12-29T23:53:08.371198+00:00",
+  "generated_at": "2026-12-30 00:30 UTC",
+  "last_updated_utc": "2026-12-30 00:30 UTC",
+  "last_updated_iso": "2026-12-30T00:30:12.979609+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -571,22 +571,22 @@
         "home_team": "CHI",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "home_win_prob": 34.1,
-        "away_win_prob": 65.9,
+        "home_win_prob": 34.3,
+        "away_win_prob": 65.7,
         "probability_model": "joint-v3.9/20262027",
         "ot_prob": 22.3,
         "three_way_probs": {
-          "p_reg_home": 0.239523,
-          "p_ot_so": 0.22318,
-          "p_reg_away": 0.537296,
-          "p_home_given_ot": 0.456292,
-          "p_home_ml_3way": 0.341359
+          "p_reg_home": 0.240624,
+          "p_ot_so": 0.223286,
+          "p_reg_away": 0.536089,
+          "p_home_given_ot": 0.456686,
+          "p_home_ml_3way": 0.342596
         },
-        "p_home_m15": 0.165564,
-        "p_away_m15": 0.429071,
-        "p_over_55": 0.511812,
-        "p_over_65": 0.400047,
-        "joint_exp_total": 5.9081,
+        "p_home_m15": 0.166486,
+        "p_away_m15": 0.427972,
+        "p_over_55": 0.513283,
+        "p_over_65": 0.401545,
+        "joint_exp_total": 5.9165,
         "home_expected_goals": 2.5,
         "away_expected_goals": 3.4,
         "home_pp_minutes": 4.8,
@@ -639,18 +639,17 @@
         "venue_utc_offset": "-06:00",
         "start_time_label": "Dec 29, 2026 7:00 PM CST",
         "favorite_team": "VGK",
-        "favorite_win_prob": 65.9,
-        "confidence_edge": 31.8,
-        "forecast_as_of_utc": "2026-12-29T23:49:47.383730+00:00",
+        "favorite_win_prob": 65.7,
+        "confidence_edge": 31.4,
+        "forecast_as_of_utc": "2026-12-30T00:30:12.979609+00:00",
         "lineup_cutoff_utc": "2026-12-29T23:45:00+00:00",
         "lineup_status": "unverified",
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-29T20:56:26.509791+00:00",
           "home_win_prob": 34.3,
           "away_win_prob": 65.7,
-          "home_change_pct_points": -0.2
-        },
-        "lineup_checked_at_utc": "2026-12-29T23:49:47.383730+00:00"
+          "home_change_pct_points": 0.0
+        }
       },
       {
         "game_id": 2026020632,
