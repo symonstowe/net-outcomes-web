@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31 16:58 UTC",
-  "last_updated_utc": "2026-12-31 16:58 UTC",
-  "last_updated_iso": "2026-12-31T16:58:40.568946+00:00",
+  "generated_at": "2026-12-31 20:33 UTC",
+  "last_updated_utc": "2026-12-31 20:33 UTC",
+  "last_updated_iso": "2026-12-31T20:33:28.057591+00:00",
   "season_label": "2026-2027",
   "model_performance": {
     "lookback_days": 30,
@@ -383,7 +383,7 @@
   ],
   "playoff_bracket": {
     "playoffs": {
-      "built_at": "2026-12-31T16:49:07.558387+00:00",
+      "built_at": "2026-12-31T20:24:04.099347+00:00",
       "season": 20262027,
       "season_year": 2027,
       "mode": "in_season",
@@ -391,15 +391,15 @@
         "passes": [
           {
             "pass": 0,
-            "mean_abs_gap_pts_pct": 0.020005013319688958
+            "mean_abs_gap_pts_pct": 0.01994165320289816
           },
           {
             "pass": 1,
-            "mean_abs_gap_pts_pct": 0.0033713880220121277
+            "mean_abs_gap_pts_pct": 0.0033374794220660236
           },
           {
             "pass": 2,
-            "mean_abs_gap_pts_pct": 0.003353104616085175
+            "mean_abs_gap_pts_pct": 0.0032791126956535875
           }
         ],
         "k": 40.0,
@@ -696,38 +696,38 @@
           }
         },
         "offsets": {
-          "ANA": 0.08200548642715821,
-          "BOS": 0.06393402932760761,
-          "BUF": 0.022545689657850865,
-          "CAR": 0.3499115992311759,
-          "CBJ": 0.07340052136219422,
-          "CGY": 0.1254708487747418,
-          "CHI": -0.13187239458896305,
-          "COL": 0.043672276522797926,
-          "DAL": 0.04217735302882586,
-          "DET": -0.10656244999620834,
-          "EDM": 0.25204763881300085,
-          "FLA": 0.278918106432946,
-          "LAK": 0.062265697604785064,
-          "MIN": 0.1176606819981787,
-          "MTL": 0.06997924231141983,
-          "NJD": -0.02666277891702329,
-          "NSH": 0.257867493232691,
-          "NYI": 0.3204176974949009,
-          "NYR": 0.015705664749986692,
-          "OTT": 0.24007898140492312,
-          "PHI": 0.030892338126923047,
-          "PIT": -0.24847715584046703,
-          "SEA": -0.04273493597104783,
-          "SJS": 0.2723146120338189,
-          "STL": 0.013470932296397287,
-          "TBL": -0.19115680432984927,
-          "TOR": -0.4701760705524394,
-          "UTA": 0.02192700417854576,
-          "VAN": -0.34213560643164675,
-          "VGK": 0.11161863166416275,
-          "WPG": -0.15908168484121799,
-          "WSH": -0.221393415183055
+          "ANA": 0.08447060270622808,
+          "BOS": 0.06566130205488108,
+          "BUF": 0.02553659874876013,
+          "CAR": 0.3482938214533995,
+          "CBJ": 0.06555163247330498,
+          "CGY": 0.12974357604746856,
+          "CHI": -0.1409941337193985,
+          "COL": 0.04665488521844985,
+          "DAL": 0.04210778781143443,
+          "DET": -0.11151699545075422,
+          "EDM": 0.2533333530987152,
+          "FLA": 0.2606362882511277,
+          "LAK": 0.061935262822176096,
+          "MIN": 0.13260951920748143,
+          "MTL": 0.07282575393932644,
+          "NJD": -0.024727895196092753,
+          "NSH": 0.2516493114145095,
+          "NYI": 0.31662678840399194,
+          "NYR": 0.012051119295441115,
+          "OTT": 0.24246079958674116,
+          "PHI": 0.04471559394087676,
+          "PIT": -0.25757048917379954,
+          "SEA": -0.04100450118843901,
+          "SJS": 0.26595363642406245,
+          "STL": 0.019452327645233858,
+          "TBL": -0.19529316796621243,
+          "TOR": -0.47806178483815254,
+          "UTA": 0.026215376271569113,
+          "VAN": -0.34784036833640886,
+          "VGK": 0.11285584096648771,
+          "WPG": -0.1519654057714508,
+          "WSH": -0.22224447901284217
         },
         "applied": true
       },
@@ -1675,23 +1675,23 @@
             "conference": "Eastern",
             "bracket_slot": 0,
             "top_seed": "OTT",
-            "bottom_seed": "MTL",
+            "bottom_seed": "BUF",
             "top_seed_full_name": "Ottawa Senators",
-            "bottom_seed_full_name": "Montreal Canadiens",
+            "bottom_seed_full_name": "Buffalo Sabres",
             "top_seed_logo": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-            "bottom_seed_logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+            "bottom_seed_logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
             "top_seed_wins": 0,
             "bottom_seed_wins": 0,
             "games_to_win": 4,
             "is_complete": false,
             "winner": "",
             "winner_logo": "",
-            "top_seed_series_win_pct": 67.8,
-            "bottom_seed_series_win_pct": 32.2,
-            "top_seed_cup_pct": 6.47,
-            "bottom_seed_cup_pct": 1.22,
-            "top_seed_conf_pct": 12.54,
-            "bottom_seed_conf_pct": 3.07
+            "top_seed_series_win_pct": 62.5,
+            "bottom_seed_series_win_pct": 37.5,
+            "top_seed_cup_pct": 6.2,
+            "bottom_seed_cup_pct": 1.99,
+            "top_seed_conf_pct": 12.19,
+            "bottom_seed_conf_pct": 4.38
           },
           {
             "series_letter": "B",
@@ -1710,11 +1710,11 @@
             "is_complete": false,
             "winner": "",
             "winner_logo": "",
-            "top_seed_series_win_pct": 53.6,
-            "bottom_seed_series_win_pct": 46.4,
-            "top_seed_cup_pct": 6.05,
-            "bottom_seed_cup_pct": 3.59,
-            "top_seed_conf_pct": 11.47,
+            "top_seed_series_win_pct": 52.8,
+            "bottom_seed_series_win_pct": 47.2,
+            "top_seed_cup_pct": 5.4,
+            "bottom_seed_cup_pct": 3.5,
+            "top_seed_conf_pct": 11.05,
             "bottom_seed_conf_pct": 7.82
           },
           {
@@ -1723,23 +1723,23 @@
             "conference": "Eastern",
             "bracket_slot": 2,
             "top_seed": "CAR",
-            "bottom_seed": "BUF",
+            "bottom_seed": "MTL",
             "top_seed_full_name": "Carolina Hurricanes",
-            "bottom_seed_full_name": "Buffalo Sabres",
+            "bottom_seed_full_name": "Montreal Canadiens",
             "top_seed_logo": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-            "bottom_seed_logo": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+            "bottom_seed_logo": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
             "top_seed_wins": 0,
             "bottom_seed_wins": 0,
             "games_to_win": 4,
             "is_complete": false,
             "winner": "",
             "winner_logo": "",
-            "top_seed_series_win_pct": 81.2,
-            "bottom_seed_series_win_pct": 18.8,
-            "top_seed_cup_pct": 24.16,
-            "bottom_seed_cup_pct": 1.81,
-            "top_seed_conf_pct": 37.7,
-            "bottom_seed_conf_pct": 4.23
+            "top_seed_series_win_pct": 86.8,
+            "bottom_seed_series_win_pct": 13.2,
+            "top_seed_cup_pct": 23.93,
+            "bottom_seed_cup_pct": 1.35,
+            "top_seed_conf_pct": 38.01,
+            "bottom_seed_conf_pct": 3.24
           },
           {
             "series_letter": "D",
@@ -1758,12 +1758,12 @@
             "is_complete": false,
             "winner": "",
             "winner_logo": "",
-            "top_seed_series_win_pct": 59.1,
-            "bottom_seed_series_win_pct": 40.9,
-            "top_seed_cup_pct": 5.83,
-            "bottom_seed_cup_pct": 2.59,
-            "top_seed_conf_pct": 11.68,
-            "bottom_seed_conf_pct": 5.8
+            "top_seed_series_win_pct": 59.3,
+            "bottom_seed_series_win_pct": 40.7,
+            "top_seed_cup_pct": 5.95,
+            "bottom_seed_cup_pct": 2.88,
+            "top_seed_conf_pct": 11.47,
+            "bottom_seed_conf_pct": 6.08
           },
           {
             "series_letter": "E",
@@ -1782,12 +1782,12 @@
             "is_complete": false,
             "winner": "",
             "winner_logo": "",
-            "top_seed_series_win_pct": 78.3,
-            "bottom_seed_series_win_pct": 21.7,
-            "top_seed_cup_pct": 9.81,
-            "bottom_seed_cup_pct": 1.09,
-            "top_seed_conf_pct": 20.3,
-            "bottom_seed_conf_pct": 3.0
+            "top_seed_series_win_pct": 79.2,
+            "bottom_seed_series_win_pct": 20.8,
+            "top_seed_cup_pct": 9.77,
+            "bottom_seed_cup_pct": 1.06,
+            "top_seed_conf_pct": 19.99,
+            "bottom_seed_conf_pct": 2.91
           },
           {
             "series_letter": "F",
@@ -1806,12 +1806,12 @@
             "is_complete": false,
             "winner": "",
             "winner_logo": "",
-            "top_seed_series_win_pct": 65.0,
-            "bottom_seed_series_win_pct": 35.0,
-            "top_seed_cup_pct": 11.15,
-            "bottom_seed_cup_pct": 4.56,
-            "top_seed_conf_pct": 22.52,
-            "bottom_seed_conf_pct": 10.15
+            "top_seed_series_win_pct": 65.2,
+            "bottom_seed_series_win_pct": 34.8,
+            "top_seed_cup_pct": 12.07,
+            "bottom_seed_cup_pct": 4.38,
+            "top_seed_conf_pct": 22.96,
+            "bottom_seed_conf_pct": 10.27
           },
           {
             "series_letter": "G",
@@ -1830,12 +1830,12 @@
             "is_complete": false,
             "winner": "",
             "winner_logo": "",
-            "top_seed_series_win_pct": 74.5,
-            "bottom_seed_series_win_pct": 25.5,
+            "top_seed_series_win_pct": 74.4,
+            "bottom_seed_series_win_pct": 25.6,
             "top_seed_cup_pct": 11.27,
-            "bottom_seed_cup_pct": 1.13,
-            "top_seed_conf_pct": 22.92,
-            "bottom_seed_conf_pct": 2.8
+            "bottom_seed_cup_pct": 1.0,
+            "top_seed_conf_pct": 22.97,
+            "bottom_seed_conf_pct": 2.86
           },
           {
             "series_letter": "H",
@@ -1854,12 +1854,12 @@
             "is_complete": false,
             "winner": "",
             "winner_logo": "",
-            "top_seed_series_win_pct": 72.6,
-            "bottom_seed_series_win_pct": 27.4,
-            "top_seed_cup_pct": 5.23,
-            "bottom_seed_cup_pct": 0.39,
-            "top_seed_conf_pct": 13.01,
-            "bottom_seed_conf_pct": 1.01
+            "top_seed_series_win_pct": 72.8,
+            "bottom_seed_series_win_pct": 27.2,
+            "top_seed_cup_pct": 5.37,
+            "bottom_seed_cup_pct": 0.3,
+            "top_seed_conf_pct": 12.92,
+            "bottom_seed_conf_pct": 1.0
           }
         ],
         "2": [
@@ -2051,65 +2051,75 @@
               "team": "OTT",
               "full_name": "Ottawa Senators",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-              "slot_pct": 47.95,
-              "win_round1_pct": 28.88,
-              "win_round2_pct": 15.77,
-              "win_conf_pct": 6.43,
-              "win_cup_pct": 3.19
+              "slot_pct": 48.1,
+              "win_round1_pct": 28.53,
+              "win_round2_pct": 15.72,
+              "win_conf_pct": 6.38,
+              "win_cup_pct": 3.26
             },
             {
               "team": "FLA",
               "full_name": "Florida Panthers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-              "slot_pct": 35.2,
-              "win_round1_pct": 20.08,
-              "win_round2_pct": 10.46,
-              "win_conf_pct": 4.48,
-              "win_cup_pct": 2.37
+              "slot_pct": 35.5,
+              "win_round1_pct": 20.18,
+              "win_round2_pct": 10.97,
+              "win_conf_pct": 4.38,
+              "win_cup_pct": 2.21
             },
             {
               "team": "TBL",
               "full_name": "Tampa Bay Lightning",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-              "slot_pct": 8.91,
-              "win_round1_pct": 4.88,
-              "win_round2_pct": 2.39,
-              "win_conf_pct": 1.03,
-              "win_cup_pct": 0.53
+              "slot_pct": 9.27,
+              "win_round1_pct": 5.03,
+              "win_round2_pct": 2.48,
+              "win_conf_pct": 0.93,
+              "win_cup_pct": 0.41
             },
             {
               "team": "MTL",
               "full_name": "Montreal Canadiens",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-              "slot_pct": 3.88,
-              "win_round1_pct": 1.73,
-              "win_round2_pct": 0.67,
-              "win_conf_pct": 0.25,
-              "win_cup_pct": 0.1
+              "slot_pct": 3.7,
+              "win_round1_pct": 1.66,
+              "win_round2_pct": 0.62,
+              "win_conf_pct": 0.21,
+              "win_cup_pct": 0.06
             },
             {
               "team": "BUF",
               "full_name": "Buffalo Sabres",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-              "slot_pct": 3.64,
-              "win_round1_pct": 1.71,
-              "win_round2_pct": 0.78,
-              "win_conf_pct": 0.26,
-              "win_cup_pct": 0.1
+              "slot_pct": 3.14,
+              "win_round1_pct": 1.51,
+              "win_round2_pct": 0.68,
+              "win_conf_pct": 0.22,
+              "win_cup_pct": 0.09
             },
             {
               "team": "BOS",
               "full_name": "Boston Bruins",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-              "slot_pct": 0.42,
-              "win_round1_pct": 0.26,
-              "win_round2_pct": 0.1,
-              "win_conf_pct": 0.02,
+              "slot_pct": 0.28,
+              "win_round1_pct": 0.16,
+              "win_round2_pct": 0.06,
+              "win_conf_pct": 0.01,
+              "win_cup_pct": 0.01
+            },
+            {
+              "team": "DET",
+              "full_name": "Detroit Red Wings",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+              "slot_pct": 0.01,
+              "win_round1_pct": 0.0,
+              "win_round2_pct": 0.0,
+              "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             }
           ],
           "projected_team": "OTT",
-          "projected_pct": 47.95
+          "projected_pct": 48.1
         },
         {
           "key": "ATL_WC",
@@ -2119,125 +2129,135 @@
           "conference_slot": 1,
           "role": "wildcard",
           "division_rank": null,
-          "wc2_pct": 2.83,
+          "wc2_pct": 2.54,
           "candidates": [
-            {
-              "team": "MTL",
-              "full_name": "Montreal Canadiens",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-              "slot_pct": 16.37,
-              "win_round1_pct": 5.93,
-              "win_round2_pct": 2.46,
-              "win_conf_pct": 0.76,
-              "win_cup_pct": 0.35
-            },
             {
               "team": "BUF",
               "full_name": "Buffalo Sabres",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-              "slot_pct": 15.1,
-              "win_round1_pct": 6.48,
-              "win_round2_pct": 2.97,
-              "win_conf_pct": 1.02,
-              "win_cup_pct": 0.52
+              "slot_pct": 16.24,
+              "win_round1_pct": 7.1,
+              "win_round2_pct": 3.53,
+              "win_conf_pct": 1.25,
+              "win_cup_pct": 0.54
+            },
+            {
+              "team": "MTL",
+              "full_name": "Montreal Canadiens",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+              "slot_pct": 15.63,
+              "win_round1_pct": 6.14,
+              "win_round2_pct": 2.92,
+              "win_conf_pct": 0.93,
+              "win_cup_pct": 0.4
             },
             {
               "team": "TBL",
               "full_name": "Tampa Bay Lightning",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-              "slot_pct": 14.3,
-              "win_round1_pct": 6.71,
-              "win_round2_pct": 3.54,
-              "win_conf_pct": 1.48,
-              "win_cup_pct": 0.78
+              "slot_pct": 14.4,
+              "win_round1_pct": 6.98,
+              "win_round2_pct": 3.57,
+              "win_conf_pct": 1.41,
+              "win_cup_pct": 0.53
             },
             {
               "team": "NYR",
               "full_name": "New York Rangers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-              "slot_pct": 12.61,
-              "win_round1_pct": 5.14,
-              "win_round2_pct": 2.45,
-              "win_conf_pct": 0.8,
-              "win_cup_pct": 0.41
+              "slot_pct": 12.45,
+              "win_round1_pct": 4.92,
+              "win_round2_pct": 2.31,
+              "win_conf_pct": 0.78,
+              "win_cup_pct": 0.34
             },
             {
               "team": "WSH",
               "full_name": "Washington Capitals",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-              "slot_pct": 8.64,
-              "win_round1_pct": 4.12,
-              "win_round2_pct": 2.04,
-              "win_conf_pct": 0.79,
-              "win_cup_pct": 0.36
+              "slot_pct": 8.86,
+              "win_round1_pct": 4.14,
+              "win_round2_pct": 2.14,
+              "win_conf_pct": 0.77,
+              "win_cup_pct": 0.31
             },
             {
               "team": "NYI",
               "full_name": "New York Islanders",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-              "slot_pct": 8.16,
-              "win_round1_pct": 2.79,
-              "win_round2_pct": 1.09,
-              "win_conf_pct": 0.37,
-              "win_cup_pct": 0.13
+              "slot_pct": 8.4,
+              "win_round1_pct": 2.91,
+              "win_round2_pct": 1.31,
+              "win_conf_pct": 0.39,
+              "win_cup_pct": 0.15
             },
             {
               "team": "FLA",
               "full_name": "Florida Panthers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-              "slot_pct": 6.44,
-              "win_round1_pct": 3.24,
-              "win_round2_pct": 1.83,
-              "win_conf_pct": 0.78,
-              "win_cup_pct": 0.44
+              "slot_pct": 6.32,
+              "win_round1_pct": 3.05,
+              "win_round2_pct": 1.64,
+              "win_conf_pct": 0.7,
+              "win_cup_pct": 0.39
             },
             {
               "team": "BOS",
               "full_name": "Boston Bruins",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-              "slot_pct": 6.08,
-              "win_round1_pct": 2.14,
-              "win_round2_pct": 0.97,
-              "win_conf_pct": 0.28,
-              "win_cup_pct": 0.12
+              "slot_pct": 5.9,
+              "win_round1_pct": 2.23,
+              "win_round2_pct": 0.84,
+              "win_conf_pct": 0.35,
+              "win_cup_pct": 0.1
             },
             {
               "team": "OTT",
               "full_name": "Ottawa Senators",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-              "slot_pct": 5.17,
-              "win_round1_pct": 2.81,
-              "win_round2_pct": 1.55,
-              "win_conf_pct": 0.57,
-              "win_cup_pct": 0.36
+              "slot_pct": 4.46,
+              "win_round1_pct": 2.47,
+              "win_round2_pct": 1.31,
+              "win_conf_pct": 0.53,
+              "win_cup_pct": 0.29
             },
             {
               "team": "CBJ",
               "full_name": "Columbus Blue Jackets",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-              "slot_pct": 3.35,
-              "win_round1_pct": 1.22,
-              "win_round2_pct": 0.51,
-              "win_conf_pct": 0.13,
-              "win_cup_pct": 0.03
+              "slot_pct": 3.66,
+              "win_round1_pct": 1.19,
+              "win_round2_pct": 0.4,
+              "win_conf_pct": 0.14,
+              "win_cup_pct": 0.04
             },
             {
               "team": "NJD",
               "full_name": "New Jersey Devils",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-              "slot_pct": 3.24,
-              "win_round1_pct": 1.73,
-              "win_round2_pct": 1.0,
-              "win_conf_pct": 0.42,
-              "win_cup_pct": 0.19
+              "slot_pct": 3.06,
+              "win_round1_pct": 1.63,
+              "win_round2_pct": 0.85,
+              "win_conf_pct": 0.33,
+              "win_cup_pct": 0.17
             },
             {
               "team": "PHI",
               "full_name": "Philadelphia Flyers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-              "slot_pct": 0.24,
+              "slot_pct": 0.26,
+              "win_round1_pct": 0.08,
+              "win_round2_pct": 0.0,
+              "win_conf_pct": 0.0,
+              "win_cup_pct": 0.0
+            },
+            {
+              "team": "DET",
+              "full_name": "Detroit Red Wings",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
+              "slot_pct": 0.23,
               "win_round1_pct": 0.05,
-              "win_round2_pct": 0.02,
+              "win_round2_pct": 0.01,
               "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             },
@@ -2245,25 +2265,15 @@
               "team": "PIT",
               "full_name": "Pittsburgh Penguins",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-              "slot_pct": 0.2,
-              "win_round1_pct": 0.07,
-              "win_round2_pct": 0.04,
-              "win_conf_pct": 0.01,
-              "win_cup_pct": 0.0
-            },
-            {
-              "team": "DET",
-              "full_name": "Detroit Red Wings",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-              "slot_pct": 0.1,
-              "win_round1_pct": 0.03,
+              "slot_pct": 0.13,
+              "win_round1_pct": 0.04,
               "win_round2_pct": 0.01,
               "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             }
           ],
-          "projected_team": "MTL",
-          "projected_pct": 16.37
+          "projected_team": "BUF",
+          "projected_pct": 16.24
         },
         {
           "key": "ATL2",
@@ -2278,39 +2288,39 @@
               "team": "FLA",
               "full_name": "Florida Panthers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-              "slot_pct": 32.84,
-              "win_round1_pct": 18.43,
-              "win_round2_pct": 9.38,
-              "win_conf_pct": 3.89,
-              "win_cup_pct": 1.89
+              "slot_pct": 32.92,
+              "win_round1_pct": 18.05,
+              "win_round2_pct": 8.92,
+              "win_conf_pct": 3.75,
+              "win_cup_pct": 1.77
             },
             {
               "team": "OTT",
               "full_name": "Ottawa Senators",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-              "slot_pct": 28.31,
-              "win_round1_pct": 16.25,
-              "win_round2_pct": 8.83,
-              "win_conf_pct": 3.52,
-              "win_cup_pct": 1.74
+              "slot_pct": 28.72,
+              "win_round1_pct": 16.39,
+              "win_round2_pct": 8.46,
+              "win_conf_pct": 3.23,
+              "win_cup_pct": 1.64
             },
             {
               "team": "TBL",
               "full_name": "Tampa Bay Lightning",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-              "slot_pct": 18.47,
-              "win_round1_pct": 9.75,
-              "win_round2_pct": 4.71,
-              "win_conf_pct": 1.7,
-              "win_cup_pct": 0.73
+              "slot_pct": 18.0,
+              "win_round1_pct": 9.39,
+              "win_round2_pct": 4.53,
+              "win_conf_pct": 1.94,
+              "win_cup_pct": 0.85
             },
             {
               "team": "MTL",
               "full_name": "Montreal Canadiens",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-              "slot_pct": 9.73,
-              "win_round1_pct": 4.11,
-              "win_round2_pct": 1.59,
+              "slot_pct": 9.52,
+              "win_round1_pct": 3.93,
+              "win_round2_pct": 1.61,
               "win_conf_pct": 0.45,
               "win_cup_pct": 0.22
             },
@@ -2318,35 +2328,25 @@
               "team": "BUF",
               "full_name": "Buffalo Sabres",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-              "slot_pct": 8.97,
-              "win_round1_pct": 4.01,
-              "win_round2_pct": 1.9,
-              "win_conf_pct": 0.72,
-              "win_cup_pct": 0.26
+              "slot_pct": 9.28,
+              "win_round1_pct": 4.36,
+              "win_round2_pct": 1.83,
+              "win_conf_pct": 0.64,
+              "win_cup_pct": 0.25
             },
             {
               "team": "BOS",
               "full_name": "Boston Bruins",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-              "slot_pct": 1.67,
-              "win_round1_pct": 0.66,
-              "win_round2_pct": 0.28,
+              "slot_pct": 1.56,
+              "win_round1_pct": 0.6,
+              "win_round2_pct": 0.26,
               "win_conf_pct": 0.06,
-              "win_cup_pct": 0.02
-            },
-            {
-              "team": "DET",
-              "full_name": "Detroit Red Wings",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-              "slot_pct": 0.01,
-              "win_round1_pct": 0.0,
-              "win_round2_pct": 0.0,
-              "win_conf_pct": 0.0,
-              "win_cup_pct": 0.0
+              "win_cup_pct": 0.03
             }
           ],
           "projected_team": "FLA",
-          "projected_pct": 32.84
+          "projected_pct": 32.92
         },
         {
           "key": "ATL3",
@@ -2361,61 +2361,61 @@
               "team": "TBL",
               "full_name": "Tampa Bay Lightning",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-              "slot_pct": 26.88,
-              "win_round1_pct": 13.05,
-              "win_round2_pct": 6.46,
-              "win_conf_pct": 2.73,
-              "win_cup_pct": 1.13
-            },
-            {
-              "team": "BUF",
-              "full_name": "Buffalo Sabres",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-              "slot_pct": 18.82,
-              "win_round1_pct": 8.56,
-              "win_round2_pct": 3.75,
-              "win_conf_pct": 1.34,
-              "win_cup_pct": 0.51
+              "slot_pct": 27.38,
+              "win_round1_pct": 13.5,
+              "win_round2_pct": 6.81,
+              "win_conf_pct": 2.71,
+              "win_cup_pct": 1.34
             },
             {
               "team": "MTL",
               "full_name": "Montreal Canadiens",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-              "slot_pct": 18.37,
-              "win_round1_pct": 6.87,
-              "win_round2_pct": 2.94,
-              "win_conf_pct": 0.95,
-              "win_cup_pct": 0.29
+              "slot_pct": 18.5,
+              "win_round1_pct": 7.33,
+              "win_round2_pct": 3.2,
+              "win_conf_pct": 0.99,
+              "win_cup_pct": 0.4
+            },
+            {
+              "team": "BUF",
+              "full_name": "Buffalo Sabres",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+              "slot_pct": 18.12,
+              "win_round1_pct": 7.81,
+              "win_round2_pct": 3.4,
+              "win_conf_pct": 1.25,
+              "win_cup_pct": 0.61
             },
             {
               "team": "FLA",
               "full_name": "Florida Panthers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-              "slot_pct": 17.73,
-              "win_round1_pct": 9.11,
-              "win_round2_pct": 4.46,
-              "win_conf_pct": 1.96,
-              "win_cup_pct": 1.12
+              "slot_pct": 17.04,
+              "win_round1_pct": 9.04,
+              "win_round2_pct": 4.43,
+              "win_conf_pct": 1.87,
+              "win_cup_pct": 0.87
             },
             {
               "team": "OTT",
               "full_name": "Ottawa Senators",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-              "slot_pct": 13.37,
-              "win_round1_pct": 7.37,
-              "win_round2_pct": 4.2,
-              "win_conf_pct": 1.83,
-              "win_cup_pct": 1.08
+              "slot_pct": 13.8,
+              "win_round1_pct": 7.51,
+              "win_round2_pct": 4.26,
+              "win_conf_pct": 1.86,
+              "win_cup_pct": 0.9
             },
             {
               "team": "BOS",
               "full_name": "Boston Bruins",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-              "slot_pct": 4.77,
-              "win_round1_pct": 1.81,
-              "win_round2_pct": 0.83,
-              "win_conf_pct": 0.24,
-              "win_cup_pct": 0.06
+              "slot_pct": 5.09,
+              "win_round1_pct": 2.07,
+              "win_round2_pct": 0.92,
+              "win_conf_pct": 0.34,
+              "win_cup_pct": 0.14
             },
             {
               "team": "DET",
@@ -2423,13 +2423,23 @@
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
               "slot_pct": 0.06,
               "win_round1_pct": 0.02,
-              "win_round2_pct": 0.02,
-              "win_conf_pct": 0.01,
+              "win_round2_pct": 0.0,
+              "win_conf_pct": 0.0,
+              "win_cup_pct": 0.0
+            },
+            {
+              "team": "TOR",
+              "full_name": "Toronto Maple Leafs",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/TOR_light.svg",
+              "slot_pct": 0.01,
+              "win_round1_pct": 0.0,
+              "win_round2_pct": 0.0,
+              "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             }
           ],
           "projected_team": "TBL",
-          "projected_pct": 26.88
+          "projected_pct": 27.38
         },
         {
           "key": "MET1",
@@ -2444,37 +2454,37 @@
               "team": "CAR",
               "full_name": "Carolina Hurricanes",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-              "slot_pct": 98.27,
-              "win_round1_pct": 76.57,
-              "win_round2_pct": 54.1,
-              "win_conf_pct": 37.12,
-              "win_cup_pct": 23.76
+              "slot_pct": 98.0,
+              "win_round1_pct": 76.54,
+              "win_round2_pct": 54.14,
+              "win_conf_pct": 37.16,
+              "win_cup_pct": 23.4
             },
             {
               "team": "NJD",
               "full_name": "New Jersey Devils",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-              "slot_pct": 1.48,
-              "win_round1_pct": 0.99,
-              "win_round2_pct": 0.33,
-              "win_conf_pct": 0.15,
-              "win_cup_pct": 0.08
+              "slot_pct": 1.66,
+              "win_round1_pct": 1.05,
+              "win_round2_pct": 0.28,
+              "win_conf_pct": 0.14,
+              "win_cup_pct": 0.1
             },
             {
               "team": "WSH",
               "full_name": "Washington Capitals",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-              "slot_pct": 0.23,
-              "win_round1_pct": 0.12,
-              "win_round2_pct": 0.05,
-              "win_conf_pct": 0.02,
+              "slot_pct": 0.33,
+              "win_round1_pct": 0.21,
+              "win_round2_pct": 0.06,
+              "win_conf_pct": 0.04,
               "win_cup_pct": 0.01
             },
             {
               "team": "NYR",
               "full_name": "New York Rangers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-              "slot_pct": 0.02,
+              "slot_pct": 0.01,
               "win_round1_pct": 0.01,
               "win_round2_pct": 0.0,
               "win_conf_pct": 0.0,
@@ -2482,7 +2492,7 @@
             }
           ],
           "projected_team": "CAR",
-          "projected_pct": 98.27
+          "projected_pct": 98.0
         },
         {
           "key": "MET_WC",
@@ -2492,147 +2502,147 @@
           "conference_slot": 5,
           "role": "wildcard",
           "division_rank": null,
-          "wc2_pct": 97.17,
+          "wc2_pct": 97.46,
           "candidates": [
-            {
-              "team": "BUF",
-              "full_name": "Buffalo Sabres",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
-              "slot_pct": 16.28,
-              "win_round1_pct": 4.02,
-              "win_round2_pct": 1.96,
-              "win_conf_pct": 0.89,
-              "win_cup_pct": 0.42
-            },
             {
               "team": "MTL",
               "full_name": "Montreal Canadiens",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-              "slot_pct": 15.78,
-              "win_round1_pct": 2.93,
-              "win_round2_pct": 1.3,
+              "slot_pct": 16.15,
+              "win_round1_pct": 3.3,
+              "win_round2_pct": 1.43,
               "win_conf_pct": 0.66,
-              "win_cup_pct": 0.26
+              "win_cup_pct": 0.27
+            },
+            {
+              "team": "BUF",
+              "full_name": "Buffalo Sabres",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/BUF_light.svg",
+              "slot_pct": 16.06,
+              "win_round1_pct": 3.87,
+              "win_round2_pct": 2.08,
+              "win_conf_pct": 1.02,
+              "win_cup_pct": 0.5
             },
             {
               "team": "NYR",
               "full_name": "New York Rangers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-              "slot_pct": 11.9,
-              "win_round1_pct": 2.79,
-              "win_round2_pct": 1.35,
-              "win_conf_pct": 0.62,
-              "win_cup_pct": 0.21
+              "slot_pct": 13.06,
+              "win_round1_pct": 3.21,
+              "win_round2_pct": 1.49,
+              "win_conf_pct": 0.72,
+              "win_cup_pct": 0.35
             },
             {
               "team": "TBL",
               "full_name": "Tampa Bay Lightning",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-              "slot_pct": 11.82,
-              "win_round1_pct": 3.33,
-              "win_round2_pct": 1.79,
-              "win_conf_pct": 0.88,
-              "win_cup_pct": 0.42
+              "slot_pct": 11.59,
+              "win_round1_pct": 2.86,
+              "win_round2_pct": 1.5,
+              "win_conf_pct": 0.83,
+              "win_cup_pct": 0.37
             },
             {
               "team": "NYI",
               "full_name": "New York Islanders",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-              "slot_pct": 11.04,
-              "win_round1_pct": 2.02,
-              "win_round2_pct": 1.0,
-              "win_conf_pct": 0.48,
+              "slot_pct": 11.0,
+              "win_round1_pct": 2.11,
+              "win_round2_pct": 0.85,
+              "win_conf_pct": 0.41,
               "win_cup_pct": 0.19
             },
             {
               "team": "BOS",
               "full_name": "Boston Bruins",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
-              "slot_pct": 9.46,
-              "win_round1_pct": 1.76,
-              "win_round2_pct": 0.69,
-              "win_conf_pct": 0.31,
-              "win_cup_pct": 0.11
+              "slot_pct": 9.39,
+              "win_round1_pct": 1.6,
+              "win_round2_pct": 0.77,
+              "win_conf_pct": 0.23,
+              "win_cup_pct": 0.06
             },
             {
               "team": "WSH",
               "full_name": "Washington Capitals",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-              "slot_pct": 7.67,
-              "win_round1_pct": 1.95,
-              "win_round2_pct": 1.12,
-              "win_conf_pct": 0.53,
-              "win_cup_pct": 0.21
+              "slot_pct": 7.2,
+              "win_round1_pct": 1.75,
+              "win_round2_pct": 0.82,
+              "win_conf_pct": 0.52,
+              "win_cup_pct": 0.26
             },
             {
               "team": "CBJ",
               "full_name": "Columbus Blue Jackets",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-              "slot_pct": 5.44,
-              "win_round1_pct": 0.73,
-              "win_round2_pct": 0.24,
-              "win_conf_pct": 0.1,
-              "win_cup_pct": 0.04
+              "slot_pct": 5.61,
+              "win_round1_pct": 0.8,
+              "win_round2_pct": 0.32,
+              "win_conf_pct": 0.11,
+              "win_cup_pct": 0.02
             },
             {
               "team": "FLA",
               "full_name": "Florida Panthers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-              "slot_pct": 3.9,
-              "win_round1_pct": 1.12,
+              "slot_pct": 4.08,
+              "win_round1_pct": 1.21,
               "win_round2_pct": 0.67,
-              "win_conf_pct": 0.36,
-              "win_cup_pct": 0.23
+              "win_conf_pct": 0.35,
+              "win_cup_pct": 0.16
             },
             {
               "team": "OTT",
               "full_name": "Ottawa Senators",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-              "slot_pct": 2.69,
-              "win_round1_pct": 0.63,
-              "win_round2_pct": 0.33,
+              "slot_pct": 2.38,
+              "win_round1_pct": 0.77,
+              "win_round2_pct": 0.29,
               "win_conf_pct": 0.19,
-              "win_cup_pct": 0.1
+              "win_cup_pct": 0.11
             },
             {
               "team": "NJD",
               "full_name": "New Jersey Devils",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-              "slot_pct": 2.41,
-              "win_round1_pct": 0.82,
-              "win_round2_pct": 0.57,
-              "win_conf_pct": 0.22,
-              "win_cup_pct": 0.11
+              "slot_pct": 1.88,
+              "win_round1_pct": 0.53,
+              "win_round2_pct": 0.39,
+              "win_conf_pct": 0.23,
+              "win_cup_pct": 0.12
             },
             {
               "team": "PHI",
               "full_name": "Philadelphia Flyers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-              "slot_pct": 0.65,
+              "slot_pct": 0.64,
               "win_round1_pct": 0.07,
-              "win_round2_pct": 0.02,
-              "win_conf_pct": 0.01,
-              "win_cup_pct": 0.0
+              "win_round2_pct": 0.03,
+              "win_conf_pct": 0.02,
+              "win_cup_pct": 0.01
             },
             {
               "team": "DET",
               "full_name": "Detroit Red Wings",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-              "slot_pct": 0.47,
+              "slot_pct": 0.52,
               "win_round1_pct": 0.07,
-              "win_round2_pct": 0.01,
-              "win_conf_pct": 0.0,
+              "win_round2_pct": 0.03,
+              "win_conf_pct": 0.01,
               "win_cup_pct": 0.0
             },
             {
               "team": "PIT",
               "full_name": "Pittsburgh Penguins",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-              "slot_pct": 0.45,
-              "win_round1_pct": 0.06,
-              "win_round2_pct": 0.02,
-              "win_conf_pct": 0.01,
-              "win_cup_pct": 0.01
+              "slot_pct": 0.4,
+              "win_round1_pct": 0.03,
+              "win_round2_pct": 0.0,
+              "win_conf_pct": 0.0,
+              "win_cup_pct": 0.0
             },
             {
               "team": "TOR",
@@ -2655,8 +2665,8 @@
               "win_cup_pct": 0.01
             }
           ],
-          "projected_team": "BUF",
-          "projected_pct": 16.28
+          "projected_team": "MTL",
+          "projected_pct": 16.15
         },
         {
           "key": "MET2",
@@ -2671,59 +2681,69 @@
               "team": "NJD",
               "full_name": "New Jersey Devils",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-              "slot_pct": 65.95,
-              "win_round1_pct": 39.48,
-              "win_round2_pct": 14.9,
-              "win_conf_pct": 8.23,
-              "win_cup_pct": 4.2
+              "slot_pct": 66.32,
+              "win_round1_pct": 39.66,
+              "win_round2_pct": 14.73,
+              "win_conf_pct": 7.89,
+              "win_cup_pct": 4.19
             },
             {
               "team": "WSH",
               "full_name": "Washington Capitals",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-              "slot_pct": 24.4,
-              "win_round1_pct": 11.68,
-              "win_round2_pct": 3.27,
-              "win_conf_pct": 1.71,
-              "win_cup_pct": 0.77
+              "slot_pct": 23.81,
+              "win_round1_pct": 11.27,
+              "win_round2_pct": 3.4,
+              "win_conf_pct": 1.73,
+              "win_cup_pct": 0.82
             },
             {
               "team": "NYR",
               "full_name": "New York Rangers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-              "slot_pct": 5.0,
-              "win_round1_pct": 2.14,
-              "win_round2_pct": 0.66,
+              "slot_pct": 4.9,
+              "win_round1_pct": 2.09,
+              "win_round2_pct": 0.61,
               "win_conf_pct": 0.28,
-              "win_cup_pct": 0.14
+              "win_cup_pct": 0.1
             },
             {
               "team": "NYI",
               "full_name": "New York Islanders",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-              "slot_pct": 2.4,
-              "win_round1_pct": 0.98,
-              "win_round2_pct": 0.28,
-              "win_conf_pct": 0.16,
-              "win_cup_pct": 0.06
+              "slot_pct": 2.43,
+              "win_round1_pct": 1.0,
+              "win_round2_pct": 0.39,
+              "win_conf_pct": 0.2,
+              "win_cup_pct": 0.13
             },
             {
               "team": "CAR",
               "full_name": "Carolina Hurricanes",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-              "slot_pct": 1.62,
-              "win_round1_pct": 1.17,
-              "win_round2_pct": 0.84,
-              "win_conf_pct": 0.55,
-              "win_cup_pct": 0.37
+              "slot_pct": 1.83,
+              "win_round1_pct": 1.44,
+              "win_round2_pct": 1.12,
+              "win_conf_pct": 0.75,
+              "win_cup_pct": 0.46
             },
             {
               "team": "CBJ",
               "full_name": "Columbus Blue Jackets",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-              "slot_pct": 0.57,
-              "win_round1_pct": 0.23,
-              "win_round2_pct": 0.05,
+              "slot_pct": 0.66,
+              "win_round1_pct": 0.22,
+              "win_round2_pct": 0.09,
+              "win_conf_pct": 0.04,
+              "win_cup_pct": 0.02
+            },
+            {
+              "team": "PHI",
+              "full_name": "Philadelphia Flyers",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
+              "slot_pct": 0.04,
+              "win_round1_pct": 0.0,
+              "win_round2_pct": 0.0,
               "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             },
@@ -2731,25 +2751,15 @@
               "team": "PIT",
               "full_name": "Pittsburgh Penguins",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-              "slot_pct": 0.03,
-              "win_round1_pct": 0.0,
-              "win_round2_pct": 0.0,
-              "win_conf_pct": 0.0,
-              "win_cup_pct": 0.0
-            },
-            {
-              "team": "PHI",
-              "full_name": "Philadelphia Flyers",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-              "slot_pct": 0.03,
-              "win_round1_pct": 0.0,
+              "slot_pct": 0.01,
+              "win_round1_pct": 0.01,
               "win_round2_pct": 0.0,
               "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             }
           ],
           "projected_team": "NJD",
-          "projected_pct": 65.95
+          "projected_pct": 66.32
         },
         {
           "key": "MET3",
@@ -2764,67 +2774,67 @@
               "team": "WSH",
               "full_name": "Washington Capitals",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-              "slot_pct": 40.69,
-              "win_round1_pct": 17.82,
-              "win_round2_pct": 5.46,
-              "win_conf_pct": 2.75,
-              "win_cup_pct": 1.24
+              "slot_pct": 41.41,
+              "win_round1_pct": 17.74,
+              "win_round2_pct": 5.7,
+              "win_conf_pct": 3.02,
+              "win_cup_pct": 1.48
             },
             {
               "team": "NJD",
               "full_name": "New Jersey Devils",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
-              "slot_pct": 23.89,
-              "win_round1_pct": 13.23,
-              "win_round2_pct": 4.93,
-              "win_conf_pct": 2.66,
-              "win_cup_pct": 1.25
+              "slot_pct": 23.83,
+              "win_round1_pct": 13.58,
+              "win_round2_pct": 4.95,
+              "win_conf_pct": 2.88,
+              "win_cup_pct": 1.37
             },
             {
               "team": "NYR",
               "full_name": "New York Rangers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
-              "slot_pct": 18.64,
-              "win_round1_pct": 7.66,
-              "win_round2_pct": 2.34,
-              "win_conf_pct": 1.06,
-              "win_cup_pct": 0.53
+              "slot_pct": 18.44,
+              "win_round1_pct": 7.62,
+              "win_round2_pct": 2.39,
+              "win_conf_pct": 1.1,
+              "win_cup_pct": 0.43
             },
             {
               "team": "NYI",
               "full_name": "New York Islanders",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NYI_light.svg",
-              "slot_pct": 11.64,
-              "win_round1_pct": 4.0,
-              "win_round2_pct": 1.22,
-              "win_conf_pct": 0.59,
-              "win_cup_pct": 0.26
+              "slot_pct": 11.59,
+              "win_round1_pct": 3.97,
+              "win_round2_pct": 1.1,
+              "win_conf_pct": 0.51,
+              "win_cup_pct": 0.2
             },
             {
               "team": "CBJ",
               "full_name": "Columbus Blue Jackets",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-              "slot_pct": 4.55,
-              "win_round1_pct": 1.41,
-              "win_round2_pct": 0.42,
-              "win_conf_pct": 0.14,
-              "win_cup_pct": 0.07
+              "slot_pct": 4.13,
+              "win_round1_pct": 1.18,
+              "win_round2_pct": 0.26,
+              "win_conf_pct": 0.06,
+              "win_cup_pct": 0.03
             },
             {
               "team": "PHI",
               "full_name": "Philadelphia Flyers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg",
-              "slot_pct": 0.27,
-              "win_round1_pct": 0.08,
-              "win_round2_pct": 0.02,
-              "win_conf_pct": 0.01,
+              "slot_pct": 0.23,
+              "win_round1_pct": 0.03,
+              "win_round2_pct": 0.0,
+              "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             },
             {
               "team": "PIT",
               "full_name": "Pittsburgh Penguins",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-              "slot_pct": 0.22,
+              "slot_pct": 0.21,
               "win_round1_pct": 0.06,
               "win_round2_pct": 0.01,
               "win_conf_pct": 0.0,
@@ -2834,15 +2844,15 @@
               "team": "CAR",
               "full_name": "Carolina Hurricanes",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-              "slot_pct": 0.1,
-              "win_round1_pct": 0.06,
-              "win_round2_pct": 0.04,
-              "win_conf_pct": 0.02,
-              "win_cup_pct": 0.02
+              "slot_pct": 0.16,
+              "win_round1_pct": 0.13,
+              "win_round2_pct": 0.09,
+              "win_conf_pct": 0.09,
+              "win_cup_pct": 0.06
             }
           ],
           "projected_team": "WSH",
-          "projected_pct": 40.69
+          "projected_pct": 41.41
         },
         {
           "key": "CEN1",
@@ -2857,59 +2867,49 @@
               "team": "MIN",
               "full_name": "Minnesota Wild",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-              "slot_pct": 47.16,
-              "win_round1_pct": 33.42,
-              "win_round2_pct": 18.11,
-              "win_conf_pct": 10.42,
-              "win_cup_pct": 4.91
+              "slot_pct": 47.06,
+              "win_round1_pct": 33.18,
+              "win_round2_pct": 17.7,
+              "win_conf_pct": 9.68,
+              "win_cup_pct": 4.84
             },
             {
               "team": "COL",
               "full_name": "Colorado Avalanche",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-              "slot_pct": 43.11,
-              "win_round1_pct": 30.81,
-              "win_round2_pct": 17.49,
-              "win_conf_pct": 10.03,
-              "win_cup_pct": 5.02
+              "slot_pct": 42.79,
+              "win_round1_pct": 30.72,
+              "win_round2_pct": 17.69,
+              "win_conf_pct": 10.29,
+              "win_cup_pct": 5.16
             },
             {
               "team": "DAL",
               "full_name": "Dallas Stars",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-              "slot_pct": 7.59,
-              "win_round1_pct": 4.9,
-              "win_round2_pct": 2.15,
-              "win_conf_pct": 1.11,
-              "win_cup_pct": 0.46
+              "slot_pct": 8.0,
+              "win_round1_pct": 4.98,
+              "win_round2_pct": 1.99,
+              "win_conf_pct": 1.0,
+              "win_cup_pct": 0.47
             },
             {
               "team": "NSH",
               "full_name": "Nashville Predators",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-              "slot_pct": 1.56,
-              "win_round1_pct": 0.68,
-              "win_round2_pct": 0.21,
-              "win_conf_pct": 0.07,
-              "win_cup_pct": 0.03
+              "slot_pct": 1.53,
+              "win_round1_pct": 0.6,
+              "win_round2_pct": 0.17,
+              "win_conf_pct": 0.06,
+              "win_cup_pct": 0.04
             },
             {
               "team": "UTA",
               "full_name": "Utah Hockey Club",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20252026",
-              "slot_pct": 0.34,
-              "win_round1_pct": 0.16,
-              "win_round2_pct": 0.05,
-              "win_conf_pct": 0.04,
-              "win_cup_pct": 0.01
-            },
-            {
-              "team": "STL",
-              "full_name": "St. Louis Blues",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-              "slot_pct": 0.16,
-              "win_round1_pct": 0.08,
-              "win_round2_pct": 0.02,
+              "slot_pct": 0.38,
+              "win_round1_pct": 0.12,
+              "win_round2_pct": 0.04,
               "win_conf_pct": 0.01,
               "win_cup_pct": 0.0
             },
@@ -2917,15 +2917,25 @@
               "team": "WPG",
               "full_name": "Winnipeg Jets",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-              "slot_pct": 0.08,
+              "slot_pct": 0.13,
+              "win_round1_pct": 0.07,
+              "win_round2_pct": 0.01,
+              "win_conf_pct": 0.01,
+              "win_cup_pct": 0.0
+            },
+            {
+              "team": "STL",
+              "full_name": "St. Louis Blues",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
+              "slot_pct": 0.11,
               "win_round1_pct": 0.03,
-              "win_round2_pct": 0.0,
-              "win_conf_pct": 0.0,
+              "win_round2_pct": 0.01,
+              "win_conf_pct": 0.01,
               "win_cup_pct": 0.0
             }
           ],
           "projected_team": "MIN",
-          "projected_pct": 47.16
+          "projected_pct": 47.06
         },
         {
           "key": "CEN_WC",
@@ -2935,105 +2945,95 @@
           "conference_slot": 1,
           "role": "wildcard",
           "division_rank": null,
-          "wc2_pct": 40.87,
+          "wc2_pct": 41.37,
           "candidates": [
             {
               "team": "NSH",
               "full_name": "Nashville Predators",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-              "slot_pct": 24.66,
-              "win_round1_pct": 6.62,
-              "win_round2_pct": 2.31,
-              "win_conf_pct": 0.87,
-              "win_cup_pct": 0.27
+              "slot_pct": 24.17,
+              "win_round1_pct": 6.37,
+              "win_round2_pct": 2.23,
+              "win_conf_pct": 0.85,
+              "win_cup_pct": 0.31
             },
             {
               "team": "UTA",
               "full_name": "Utah Hockey Club",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20252026",
-              "slot_pct": 20.85,
-              "win_round1_pct": 5.81,
-              "win_round2_pct": 2.13,
-              "win_conf_pct": 0.91,
-              "win_cup_pct": 0.43
+              "slot_pct": 21.2,
+              "win_round1_pct": 6.14,
+              "win_round2_pct": 2.31,
+              "win_conf_pct": 1.08,
+              "win_cup_pct": 0.38
             },
             {
               "team": "DAL",
               "full_name": "Dallas Stars",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-              "slot_pct": 15.63,
-              "win_round1_pct": 6.13,
-              "win_round2_pct": 2.86,
-              "win_conf_pct": 1.61,
-              "win_cup_pct": 0.68
+              "slot_pct": 15.95,
+              "win_round1_pct": 6.51,
+              "win_round2_pct": 3.03,
+              "win_conf_pct": 1.6,
+              "win_cup_pct": 0.58
             },
             {
               "team": "STL",
               "full_name": "St. Louis Blues",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-              "slot_pct": 14.99,
-              "win_round1_pct": 3.51,
-              "win_round2_pct": 1.2,
-              "win_conf_pct": 0.52,
-              "win_cup_pct": 0.14
+              "slot_pct": 14.83,
+              "win_round1_pct": 3.41,
+              "win_round2_pct": 1.1,
+              "win_conf_pct": 0.53,
+              "win_cup_pct": 0.15
             },
             {
               "team": "WPG",
               "full_name": "Winnipeg Jets",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-              "slot_pct": 14.91,
-              "win_round1_pct": 4.03,
-              "win_round2_pct": 1.48,
-              "win_conf_pct": 0.67,
-              "win_cup_pct": 0.18
+              "slot_pct": 14.67,
+              "win_round1_pct": 3.7,
+              "win_round2_pct": 1.26,
+              "win_conf_pct": 0.51,
+              "win_cup_pct": 0.11
             },
             {
               "team": "COL",
               "full_name": "Colorado Avalanche",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-              "slot_pct": 3.5,
-              "win_round1_pct": 1.85,
-              "win_round2_pct": 1.26,
-              "win_conf_pct": 0.76,
-              "win_cup_pct": 0.34
+              "slot_pct": 3.42,
+              "win_round1_pct": 1.86,
+              "win_round2_pct": 1.18,
+              "win_conf_pct": 0.62,
+              "win_cup_pct": 0.37
             },
             {
               "team": "MIN",
               "full_name": "Minnesota Wild",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-              "slot_pct": 3.06,
-              "win_round1_pct": 1.49,
-              "win_round2_pct": 0.93,
-              "win_conf_pct": 0.54,
-              "win_cup_pct": 0.3
-            },
-            {
-              "team": "LAK",
-              "full_name": "Los Angeles Kings",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-              "slot_pct": 0.64,
-              "win_round1_pct": 0.14,
-              "win_round2_pct": 0.05,
-              "win_conf_pct": 0.02,
-              "win_cup_pct": 0.0
+              "slot_pct": 3.0,
+              "win_round1_pct": 1.65,
+              "win_round2_pct": 0.91,
+              "win_conf_pct": 0.46,
+              "win_cup_pct": 0.25
             },
             {
               "team": "SJS",
               "full_name": "San Jose Sharks",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-              "slot_pct": 0.58,
-              "win_round1_pct": 0.1,
-              "win_round2_pct": 0.05,
-              "win_conf_pct": 0.04,
+              "slot_pct": 0.83,
+              "win_round1_pct": 0.22,
+              "win_round2_pct": 0.06,
+              "win_conf_pct": 0.03,
               "win_cup_pct": 0.01
             },
             {
-              "team": "ANA",
-              "full_name": "Anaheim Ducks",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-              "slot_pct": 0.56,
-              "win_round1_pct": 0.07,
-              "win_round2_pct": 0.0,
+              "team": "LAK",
+              "full_name": "Los Angeles Kings",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+              "slot_pct": 0.72,
+              "win_round1_pct": 0.14,
+              "win_round2_pct": 0.03,
               "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             },
@@ -3041,9 +3041,19 @@
               "team": "SEA",
               "full_name": "Seattle Kraken",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-              "slot_pct": 0.45,
-              "win_round1_pct": 0.11,
+              "slot_pct": 0.52,
+              "win_round1_pct": 0.12,
               "win_round2_pct": 0.03,
+              "win_conf_pct": 0.01,
+              "win_cup_pct": 0.01
+            },
+            {
+              "team": "ANA",
+              "full_name": "Anaheim Ducks",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
+              "slot_pct": 0.49,
+              "win_round1_pct": 0.15,
+              "win_round2_pct": 0.02,
               "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             },
@@ -3051,9 +3061,9 @@
               "team": "CGY",
               "full_name": "Calgary Flames",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-              "slot_pct": 0.08,
-              "win_round1_pct": 0.02,
-              "win_round2_pct": 0.02,
+              "slot_pct": 0.12,
+              "win_round1_pct": 0.01,
+              "win_round2_pct": 0.0,
               "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             },
@@ -3062,7 +3072,7 @@
               "full_name": "Vegas Golden Knights",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
               "slot_pct": 0.07,
-              "win_round1_pct": 0.04,
+              "win_round1_pct": 0.02,
               "win_round2_pct": 0.01,
               "win_conf_pct": 0.01,
               "win_cup_pct": 0.0
@@ -3071,7 +3081,7 @@
               "team": "CHI",
               "full_name": "Chicago Blackhawks",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-              "slot_pct": 0.02,
+              "slot_pct": 0.01,
               "win_round1_pct": 0.0,
               "win_round2_pct": 0.0,
               "win_conf_pct": 0.0,
@@ -3079,7 +3089,7 @@
             }
           ],
           "projected_team": "NSH",
-          "projected_pct": 24.66
+          "projected_pct": 24.17
         },
         {
           "key": "CEN2",
@@ -3094,39 +3104,39 @@
               "team": "COL",
               "full_name": "Colorado Avalanche",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-              "slot_pct": 36.24,
-              "win_round1_pct": 24.66,
-              "win_round2_pct": 13.79,
-              "win_conf_pct": 8.3,
-              "win_cup_pct": 4.06
+              "slot_pct": 36.05,
+              "win_round1_pct": 24.25,
+              "win_round2_pct": 13.67,
+              "win_conf_pct": 8.22,
+              "win_cup_pct": 4.38
             },
             {
               "team": "MIN",
               "full_name": "Minnesota Wild",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-              "slot_pct": 35.09,
-              "win_round1_pct": 22.76,
-              "win_round2_pct": 12.27,
-              "win_conf_pct": 6.99,
-              "win_cup_pct": 3.43
+              "slot_pct": 34.71,
+              "win_round1_pct": 22.72,
+              "win_round2_pct": 12.02,
+              "win_conf_pct": 7.06,
+              "win_cup_pct": 3.25
             },
             {
               "team": "DAL",
               "full_name": "Dallas Stars",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-              "slot_pct": 18.5,
-              "win_round1_pct": 8.92,
-              "win_round2_pct": 4.08,
-              "win_conf_pct": 2.18,
-              "win_cup_pct": 0.98
+              "slot_pct": 19.01,
+              "win_round1_pct": 8.86,
+              "win_round2_pct": 4.05,
+              "win_conf_pct": 2.27,
+              "win_cup_pct": 0.93
             },
             {
               "team": "NSH",
               "full_name": "Nashville Predators",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-              "slot_pct": 6.3,
-              "win_round1_pct": 2.24,
-              "win_round2_pct": 0.55,
+              "slot_pct": 6.28,
+              "win_round1_pct": 2.02,
+              "win_round2_pct": 0.62,
               "win_conf_pct": 0.2,
               "win_cup_pct": 0.11
             },
@@ -3134,35 +3144,35 @@
               "team": "UTA",
               "full_name": "Utah Hockey Club",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20252026",
-              "slot_pct": 2.28,
+              "slot_pct": 2.3,
               "win_round1_pct": 0.85,
-              "win_round2_pct": 0.33,
-              "win_conf_pct": 0.15,
-              "win_cup_pct": 0.05
+              "win_round2_pct": 0.28,
+              "win_conf_pct": 0.14,
+              "win_cup_pct": 0.06
             },
             {
               "team": "STL",
               "full_name": "St. Louis Blues",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-              "slot_pct": 0.87,
-              "win_round1_pct": 0.25,
-              "win_round2_pct": 0.05,
+              "slot_pct": 0.85,
+              "win_round1_pct": 0.3,
+              "win_round2_pct": 0.08,
               "win_conf_pct": 0.04,
-              "win_cup_pct": 0.01
+              "win_cup_pct": 0.02
             },
             {
               "team": "WPG",
               "full_name": "Winnipeg Jets",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-              "slot_pct": 0.72,
-              "win_round1_pct": 0.3,
-              "win_round2_pct": 0.14,
-              "win_conf_pct": 0.07,
-              "win_cup_pct": 0.01
+              "slot_pct": 0.8,
+              "win_round1_pct": 0.29,
+              "win_round2_pct": 0.09,
+              "win_conf_pct": 0.01,
+              "win_cup_pct": 0.0
             }
           ],
           "projected_team": "COL",
-          "projected_pct": 36.24
+          "projected_pct": 36.05
         },
         {
           "key": "CEN3",
@@ -3177,75 +3187,75 @@
               "team": "DAL",
               "full_name": "Dallas Stars",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-              "slot_pct": 36.57,
-              "win_round1_pct": 14.05,
-              "win_round2_pct": 6.6,
-              "win_conf_pct": 3.58,
-              "win_cup_pct": 1.69
+              "slot_pct": 35.21,
+              "win_round1_pct": 14.36,
+              "win_round2_pct": 6.7,
+              "win_conf_pct": 3.66,
+              "win_cup_pct": 1.65
             },
             {
               "team": "NSH",
               "full_name": "Nashville Predators",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-              "slot_pct": 19.09,
-              "win_round1_pct": 5.34,
-              "win_round2_pct": 1.64,
-              "win_conf_pct": 0.71,
-              "win_cup_pct": 0.27
+              "slot_pct": 19.7,
+              "win_round1_pct": 5.11,
+              "win_round2_pct": 1.57,
+              "win_conf_pct": 0.72,
+              "win_cup_pct": 0.22
             },
             {
               "team": "COL",
               "full_name": "Colorado Avalanche",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-              "slot_pct": 13.98,
-              "win_round1_pct": 8.57,
-              "win_round2_pct": 5.02,
-              "win_conf_pct": 2.86,
-              "win_cup_pct": 1.38
+              "slot_pct": 14.79,
+              "win_round1_pct": 9.2,
+              "win_round2_pct": 5.51,
+              "win_conf_pct": 3.2,
+              "win_cup_pct": 1.81
             },
             {
               "team": "MIN",
               "full_name": "Minnesota Wild",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-              "slot_pct": 12.34,
-              "win_round1_pct": 6.95,
-              "win_round2_pct": 3.58,
-              "win_conf_pct": 1.99,
-              "win_cup_pct": 1.01
+              "slot_pct": 12.6,
+              "win_round1_pct": 7.12,
+              "win_round2_pct": 4.05,
+              "win_conf_pct": 2.37,
+              "win_cup_pct": 1.2
             },
             {
               "team": "UTA",
               "full_name": "Utah Hockey Club",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20252026",
-              "slot_pct": 9.55,
-              "win_round1_pct": 3.0,
-              "win_round2_pct": 1.04,
-              "win_conf_pct": 0.44,
-              "win_cup_pct": 0.17
+              "slot_pct": 9.42,
+              "win_round1_pct": 2.68,
+              "win_round2_pct": 0.9,
+              "win_conf_pct": 0.35,
+              "win_cup_pct": 0.14
             },
             {
               "team": "WPG",
               "full_name": "Winnipeg Jets",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-              "slot_pct": 4.41,
+              "slot_pct": 4.23,
               "win_round1_pct": 1.12,
-              "win_round2_pct": 0.31,
-              "win_conf_pct": 0.12,
-              "win_cup_pct": 0.02
+              "win_round2_pct": 0.34,
+              "win_conf_pct": 0.15,
+              "win_cup_pct": 0.07
             },
             {
               "team": "STL",
               "full_name": "St. Louis Blues",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-              "slot_pct": 4.06,
-              "win_round1_pct": 0.99,
-              "win_round2_pct": 0.24,
+              "slot_pct": 4.05,
+              "win_round1_pct": 1.12,
+              "win_round2_pct": 0.34,
               "win_conf_pct": 0.1,
-              "win_cup_pct": 0.04
+              "win_cup_pct": 0.03
             }
           ],
           "projected_team": "DAL",
-          "projected_pct": 36.57
+          "projected_pct": 35.21
         },
         {
           "key": "PAC1",
@@ -3260,35 +3270,35 @@
               "team": "EDM",
               "full_name": "Edmonton Oilers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-              "slot_pct": 91.83,
-              "win_round1_pct": 64.12,
-              "win_round2_pct": 41.8,
-              "win_conf_pct": 20.88,
-              "win_cup_pct": 10.23
+              "slot_pct": 91.63,
+              "win_round1_pct": 63.75,
+              "win_round2_pct": 41.56,
+              "win_conf_pct": 20.98,
+              "win_cup_pct": 10.1
             },
             {
               "team": "VGK",
               "full_name": "Vegas Golden Knights",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-              "slot_pct": 8.16,
-              "win_round1_pct": 4.86,
-              "win_round2_pct": 2.41,
-              "win_conf_pct": 1.14,
-              "win_cup_pct": 0.41
+              "slot_pct": 8.35,
+              "win_round1_pct": 5.04,
+              "win_round2_pct": 2.27,
+              "win_conf_pct": 0.95,
+              "win_cup_pct": 0.45
             },
             {
-              "team": "ANA",
-              "full_name": "Anaheim Ducks",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-              "slot_pct": 0.01,
-              "win_round1_pct": 0.0,
-              "win_round2_pct": 0.0,
+              "team": "LAK",
+              "full_name": "Los Angeles Kings",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
+              "slot_pct": 0.02,
+              "win_round1_pct": 0.02,
+              "win_round2_pct": 0.01,
               "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             }
           ],
           "projected_team": "EDM",
-          "projected_pct": 91.83
+          "projected_pct": 91.63
         },
         {
           "key": "PAC_WC",
@@ -3298,126 +3308,116 @@
           "conference_slot": 5,
           "role": "wildcard",
           "division_rank": null,
-          "wc2_pct": 59.13,
+          "wc2_pct": 58.63,
           "candidates": [
             {
               "team": "NSH",
               "full_name": "Nashville Predators",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-              "slot_pct": 24.53,
-              "win_round1_pct": 6.86,
-              "win_round2_pct": 3.29,
-              "win_conf_pct": 1.15,
-              "win_cup_pct": 0.41
+              "slot_pct": 24.05,
+              "win_round1_pct": 6.48,
+              "win_round2_pct": 3.19,
+              "win_conf_pct": 1.08,
+              "win_cup_pct": 0.38
             },
             {
               "team": "UTA",
               "full_name": "Utah Hockey Club",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20252026",
-              "slot_pct": 21.48,
-              "win_round1_pct": 6.7,
-              "win_round2_pct": 3.33,
-              "win_conf_pct": 1.26,
-              "win_cup_pct": 0.47
+              "slot_pct": 22.21,
+              "win_round1_pct": 6.88,
+              "win_round2_pct": 3.46,
+              "win_conf_pct": 1.28,
+              "win_cup_pct": 0.42
             },
             {
               "team": "STL",
               "full_name": "St. Louis Blues",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
-              "slot_pct": 16.08,
-              "win_round1_pct": 4.0,
-              "win_round2_pct": 1.84,
-              "win_conf_pct": 0.47,
+              "slot_pct": 16.21,
+              "win_round1_pct": 4.27,
+              "win_round2_pct": 1.85,
+              "win_conf_pct": 0.54,
               "win_cup_pct": 0.18
             },
             {
               "team": "WPG",
               "full_name": "Winnipeg Jets",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
-              "slot_pct": 15.93,
-              "win_round1_pct": 4.47,
-              "win_round2_pct": 2.04,
-              "win_conf_pct": 0.66,
-              "win_cup_pct": 0.21
+              "slot_pct": 15.64,
+              "win_round1_pct": 4.27,
+              "win_round2_pct": 2.06,
+              "win_conf_pct": 0.63,
+              "win_cup_pct": 0.14
             },
             {
               "team": "DAL",
               "full_name": "Dallas Stars",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-              "slot_pct": 14.29,
-              "win_round1_pct": 6.12,
-              "win_round2_pct": 3.54,
-              "win_conf_pct": 1.67,
+              "slot_pct": 14.36,
+              "win_round1_pct": 6.18,
+              "win_round2_pct": 3.51,
+              "win_conf_pct": 1.74,
               "win_cup_pct": 0.75
             },
             {
               "team": "COL",
               "full_name": "Colorado Avalanche",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
-              "slot_pct": 2.55,
-              "win_round1_pct": 1.27,
-              "win_round2_pct": 0.88,
-              "win_conf_pct": 0.57,
+              "slot_pct": 2.41,
+              "win_round1_pct": 1.31,
+              "win_round2_pct": 0.89,
+              "win_conf_pct": 0.63,
               "win_cup_pct": 0.35
             },
             {
               "team": "MIN",
               "full_name": "Minnesota Wild",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
-              "slot_pct": 2.06,
-              "win_round1_pct": 1.0,
-              "win_round2_pct": 0.66,
-              "win_conf_pct": 0.36,
-              "win_cup_pct": 0.16
+              "slot_pct": 2.19,
+              "win_round1_pct": 1.14,
+              "win_round2_pct": 0.72,
+              "win_conf_pct": 0.42,
+              "win_cup_pct": 0.23
             },
             {
               "team": "LAK",
               "full_name": "Los Angeles Kings",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-              "slot_pct": 1.0,
-              "win_round1_pct": 0.22,
-              "win_round2_pct": 0.07,
-              "win_conf_pct": 0.03,
-              "win_cup_pct": 0.03
-            },
-            {
-              "team": "SJS",
-              "full_name": "San Jose Sharks",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-              "slot_pct": 0.81,
-              "win_round1_pct": 0.13,
-              "win_round2_pct": 0.02,
-              "win_conf_pct": 0.0,
-              "win_cup_pct": 0.0
+              "slot_pct": 0.8,
+              "win_round1_pct": 0.28,
+              "win_round2_pct": 0.16,
+              "win_conf_pct": 0.05,
+              "win_cup_pct": 0.01
             },
             {
               "team": "ANA",
               "full_name": "Anaheim Ducks",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-              "slot_pct": 0.59,
-              "win_round1_pct": 0.12,
-              "win_round2_pct": 0.04,
-              "win_conf_pct": 0.01,
-              "win_cup_pct": 0.01
+              "slot_pct": 0.68,
+              "win_round1_pct": 0.1,
+              "win_round2_pct": 0.03,
+              "win_conf_pct": 0.02,
+              "win_cup_pct": 0.02
             },
             {
-              "team": "SEA",
-              "full_name": "Seattle Kraken",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-              "slot_pct": 0.45,
-              "win_round1_pct": 0.07,
+              "team": "SJS",
+              "full_name": "San Jose Sharks",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
+              "slot_pct": 0.64,
+              "win_round1_pct": 0.11,
               "win_round2_pct": 0.02,
               "win_conf_pct": 0.01,
               "win_cup_pct": 0.0
             },
             {
-              "team": "CGY",
-              "full_name": "Calgary Flames",
-              "logo_url": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-              "slot_pct": 0.14,
-              "win_round1_pct": 0.02,
-              "win_round2_pct": 0.0,
-              "win_conf_pct": 0.0,
+              "team": "SEA",
+              "full_name": "Seattle Kraken",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
+              "slot_pct": 0.63,
+              "win_round1_pct": 0.12,
+              "win_round2_pct": 0.06,
+              "win_conf_pct": 0.01,
               "win_cup_pct": 0.0
             },
             {
@@ -3425,14 +3425,24 @@
               "full_name": "Vegas Golden Knights",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
               "slot_pct": 0.09,
-              "win_round1_pct": 0.04,
-              "win_round2_pct": 0.02,
-              "win_conf_pct": 0.01,
+              "win_round1_pct": 0.03,
+              "win_round2_pct": 0.03,
+              "win_conf_pct": 0.02,
+              "win_cup_pct": 0.02
+            },
+            {
+              "team": "CGY",
+              "full_name": "Calgary Flames",
+              "logo_url": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
+              "slot_pct": 0.09,
+              "win_round1_pct": 0.02,
+              "win_round2_pct": 0.0,
+              "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             }
           ],
           "projected_team": "UTA",
-          "projected_pct": 21.48
+          "projected_pct": 22.21
         },
         {
           "key": "PAC2",
@@ -3447,75 +3457,75 @@
               "team": "VGK",
               "full_name": "Vegas Golden Knights",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-              "slot_pct": 86.62,
-              "win_round1_pct": 60.86,
-              "win_round2_pct": 26.85,
-              "win_conf_pct": 11.17,
-              "win_cup_pct": 4.57
+              "slot_pct": 86.32,
+              "win_round1_pct": 61.18,
+              "win_round2_pct": 26.74,
+              "win_conf_pct": 11.45,
+              "win_cup_pct": 4.7
             },
             {
               "team": "EDM",
               "full_name": "Edmonton Oilers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-              "slot_pct": 8.11,
-              "win_round1_pct": 6.38,
-              "win_round2_pct": 3.78,
-              "win_conf_pct": 2.02,
-              "win_cup_pct": 1.03
+              "slot_pct": 8.33,
+              "win_round1_pct": 6.53,
+              "win_round2_pct": 3.93,
+              "win_conf_pct": 1.98,
+              "win_cup_pct": 1.16
             },
             {
               "team": "LAK",
               "full_name": "Los Angeles Kings",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-              "slot_pct": 1.99,
-              "win_round1_pct": 0.74,
-              "win_round2_pct": 0.22,
-              "win_conf_pct": 0.07,
+              "slot_pct": 2.11,
+              "win_round1_pct": 0.73,
+              "win_round2_pct": 0.27,
+              "win_conf_pct": 0.09,
               "win_cup_pct": 0.04
             },
             {
               "team": "SEA",
               "full_name": "Seattle Kraken",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-              "slot_pct": 1.4,
+              "slot_pct": 1.18,
               "win_round1_pct": 0.43,
-              "win_round2_pct": 0.07,
-              "win_conf_pct": 0.04,
-              "win_cup_pct": 0.02
+              "win_round2_pct": 0.13,
+              "win_conf_pct": 0.01,
+              "win_cup_pct": 0.0
             },
             {
               "team": "SJS",
               "full_name": "San Jose Sharks",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-              "slot_pct": 0.91,
-              "win_round1_pct": 0.37,
-              "win_round2_pct": 0.09,
-              "win_conf_pct": 0.03,
+              "slot_pct": 0.99,
+              "win_round1_pct": 0.36,
+              "win_round2_pct": 0.06,
+              "win_conf_pct": 0.01,
               "win_cup_pct": 0.01
             },
             {
               "team": "ANA",
               "full_name": "Anaheim Ducks",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-              "slot_pct": 0.9,
-              "win_round1_pct": 0.3,
-              "win_round2_pct": 0.05,
-              "win_conf_pct": 0.02,
-              "win_cup_pct": 0.0
+              "slot_pct": 0.99,
+              "win_round1_pct": 0.44,
+              "win_round2_pct": 0.08,
+              "win_conf_pct": 0.04,
+              "win_cup_pct": 0.03
             },
             {
               "team": "CGY",
               "full_name": "Calgary Flames",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-              "slot_pct": 0.07,
-              "win_round1_pct": 0.01,
+              "slot_pct": 0.08,
+              "win_round1_pct": 0.02,
               "win_round2_pct": 0.01,
               "win_conf_pct": 0.0,
               "win_cup_pct": 0.0
             }
           ],
           "projected_team": "VGK",
-          "projected_pct": 86.62
+          "projected_pct": 86.32
         },
         {
           "key": "PAC3",
@@ -3530,75 +3540,75 @@
               "team": "LAK",
               "full_name": "Los Angeles Kings",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/LAK_light.svg",
-              "slot_pct": 30.07,
-              "win_round1_pct": 9.62,
-              "win_round2_pct": 2.65,
-              "win_conf_pct": 0.89,
-              "win_cup_pct": 0.32
+              "slot_pct": 29.94,
+              "win_round1_pct": 9.31,
+              "win_round2_pct": 2.9,
+              "win_conf_pct": 0.86,
+              "win_cup_pct": 0.25
             },
             {
               "team": "SJS",
               "full_name": "San Jose Sharks",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg",
-              "slot_pct": 22.79,
-              "win_round1_pct": 6.21,
-              "win_round2_pct": 1.6,
-              "win_conf_pct": 0.47,
-              "win_cup_pct": 0.14
+              "slot_pct": 22.58,
+              "win_round1_pct": 5.97,
+              "win_round2_pct": 1.59,
+              "win_conf_pct": 0.57,
+              "win_cup_pct": 0.21
             },
             {
               "team": "SEA",
               "full_name": "Seattle Kraken",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/SEA_light.svg",
-              "slot_pct": 21.35,
-              "win_round1_pct": 6.11,
-              "win_round2_pct": 1.7,
-              "win_conf_pct": 0.46,
-              "win_cup_pct": 0.15
+              "slot_pct": 20.78,
+              "win_round1_pct": 5.76,
+              "win_round2_pct": 1.59,
+              "win_conf_pct": 0.39,
+              "win_cup_pct": 0.12
             },
             {
               "team": "ANA",
               "full_name": "Anaheim Ducks",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-              "slot_pct": 19.03,
-              "win_round1_pct": 5.4,
-              "win_round2_pct": 1.47,
-              "win_conf_pct": 0.48,
-              "win_cup_pct": 0.09
+              "slot_pct": 19.73,
+              "win_round1_pct": 5.7,
+              "win_round2_pct": 1.45,
+              "win_conf_pct": 0.45,
+              "win_cup_pct": 0.11
             },
             {
               "team": "VGK",
               "full_name": "Vegas Golden Knights",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-              "slot_pct": 4.31,
-              "win_round1_pct": 2.9,
-              "win_round2_pct": 1.37,
-              "win_conf_pct": 0.68,
-              "win_cup_pct": 0.25
+              "slot_pct": 4.27,
+              "win_round1_pct": 2.91,
+              "win_round2_pct": 1.29,
+              "win_conf_pct": 0.49,
+              "win_cup_pct": 0.2
             },
             {
               "team": "CGY",
               "full_name": "Calgary Flames",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-              "slot_pct": 2.4,
-              "win_round1_pct": 0.64,
-              "win_round2_pct": 0.16,
-              "win_conf_pct": 0.07,
-              "win_cup_pct": 0.04
+              "slot_pct": 2.66,
+              "win_round1_pct": 0.63,
+              "win_round2_pct": 0.11,
+              "win_conf_pct": 0.04,
+              "win_cup_pct": 0.01
             },
             {
               "team": "EDM",
               "full_name": "Edmonton Oilers",
               "logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
-              "slot_pct": 0.05,
+              "slot_pct": 0.04,
               "win_round1_pct": 0.03,
-              "win_round2_pct": 0.02,
-              "win_conf_pct": 0.02,
+              "win_round2_pct": 0.03,
+              "win_conf_pct": 0.01,
               "win_cup_pct": 0.01
             }
           ],
           "projected_team": "LAK",
-          "projected_pct": 30.07
+          "projected_pct": 29.94
         }
       ],
       "standings": [
@@ -3617,13 +3627,13 @@
           "in_playoffs": true,
           "division_winner": true,
           "make_playoffs_pct": 100.0,
-          "win_division_pct": 98.27,
-          "win_round1_pct": 77.81,
-          "win_round2_pct": 54.99,
-          "win_conf_pct": 37.7,
-          "win_cup_pct": 24.16,
+          "win_division_pct": 98.0,
+          "win_round1_pct": 78.12,
+          "win_round2_pct": 55.36,
+          "win_conf_pct": 38.01,
+          "win_cup_pct": 23.93,
           "wildcard_pct": 0.01,
-          "cutline_risk_pct": 0.01,
+          "cutline_risk_pct": 0.02,
           "projected_points": 128.0
         },
         {
@@ -3640,14 +3650,14 @@
           "conference": "Western",
           "in_playoffs": true,
           "division_winner": true,
-          "make_playoffs_pct": 99.99,
-          "win_division_pct": 91.83,
-          "win_round1_pct": 70.53,
-          "win_round2_pct": 45.6,
-          "win_conf_pct": 22.92,
+          "make_playoffs_pct": 100.0,
+          "win_division_pct": 91.63,
+          "win_round1_pct": 70.31,
+          "win_round2_pct": 45.52,
+          "win_conf_pct": 22.97,
           "win_cup_pct": 11.27,
           "wildcard_pct": 0.0,
-          "cutline_risk_pct": 0.42,
+          "cutline_risk_pct": 0.31,
           "projected_points": 120.0
         },
         {
@@ -3655,7 +3665,7 @@
           "full_name": "Minnesota Wild",
           "logo_url": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg",
           "points": 57,
-          "points_p10": 105.0,
+          "points_p10": 106.0,
           "points_p90": 122.0,
           "wins": 25,
           "losses": 9,
@@ -3664,14 +3674,14 @@
           "conference": "Western",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 99.71,
-          "win_division_pct": 47.160000000000004,
-          "win_round1_pct": 65.62,
-          "win_round2_pct": 35.55,
-          "win_conf_pct": 20.3,
-          "win_cup_pct": 9.81,
-          "wildcard_pct": 5.12,
-          "cutline_risk_pct": 3.17,
+          "make_playoffs_pct": 99.56,
+          "win_division_pct": 47.06,
+          "win_round1_pct": 65.81,
+          "win_round2_pct": 35.4,
+          "win_conf_pct": 19.99,
+          "win_cup_pct": 9.77,
+          "wildcard_pct": 5.19,
+          "cutline_risk_pct": 3.27,
           "projected_points": 114.0
         },
         {
@@ -3688,14 +3698,14 @@
           "conference": "Western",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 99.38,
-          "win_division_pct": 43.11,
-          "win_round1_pct": 67.16,
-          "win_round2_pct": 38.44,
-          "win_conf_pct": 22.52,
-          "win_cup_pct": 11.15,
-          "wildcard_pct": 6.05,
-          "cutline_risk_pct": 4.18,
+          "make_playoffs_pct": 99.46000000000001,
+          "win_division_pct": 42.79,
+          "win_round1_pct": 67.34,
+          "win_round2_pct": 38.94,
+          "win_conf_pct": 22.96,
+          "win_cup_pct": 12.07,
+          "wildcard_pct": 5.83,
+          "cutline_risk_pct": 3.8899999999999997,
           "projected_points": 113.0
         },
         {
@@ -3712,14 +3722,14 @@
           "conference": "Western",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 99.25,
-          "win_division_pct": 8.16,
-          "win_round1_pct": 68.7,
-          "win_round2_pct": 30.66,
-          "win_conf_pct": 13.01,
-          "win_cup_pct": 5.23,
+          "make_playoffs_pct": 99.1,
+          "win_division_pct": 8.35,
+          "win_round1_pct": 69.18,
+          "win_round2_pct": 30.34,
+          "win_conf_pct": 12.92,
+          "win_cup_pct": 5.37,
           "wildcard_pct": 0.16,
-          "cutline_risk_pct": 12.509999999999998,
+          "cutline_risk_pct": 12.22,
           "projected_points": 106.0
         },
         {
@@ -3736,14 +3746,14 @@
           "conference": "Eastern",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 97.49,
-          "win_division_pct": 47.949999999999996,
-          "win_round1_pct": 55.94,
-          "win_round2_pct": 30.68,
-          "win_conf_pct": 12.54,
-          "win_cup_pct": 6.47,
-          "wildcard_pct": 7.86,
-          "cutline_risk_pct": 9.2,
+          "make_playoffs_pct": 97.46000000000001,
+          "win_division_pct": 48.1,
+          "win_round1_pct": 55.67,
+          "win_round2_pct": 30.04,
+          "win_conf_pct": 12.19,
+          "win_cup_pct": 6.2,
+          "wildcard_pct": 6.84,
+          "cutline_risk_pct": 8.63,
           "projected_points": 109.0
         },
         {
@@ -3760,14 +3770,14 @@
           "conference": "Eastern",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 96.97,
-          "win_division_pct": 1.48,
-          "win_round1_pct": 56.25,
-          "win_round2_pct": 21.73,
-          "win_conf_pct": 11.68,
-          "win_cup_pct": 5.83,
-          "wildcard_pct": 5.65,
-          "cutline_risk_pct": 11.12,
+          "make_playoffs_pct": 96.75,
+          "win_division_pct": 1.66,
+          "win_round1_pct": 56.45,
+          "win_round2_pct": 21.2,
+          "win_conf_pct": 11.47,
+          "win_cup_pct": 5.95,
+          "wildcard_pct": 4.9399999999999995,
+          "cutline_risk_pct": 9.74,
           "projected_points": 107.0
         },
         {
@@ -3784,14 +3794,14 @@
           "conference": "Eastern",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 96.11,
-          "win_division_pct": 35.199999999999996,
-          "win_round1_pct": 51.98,
-          "win_round2_pct": 26.8,
-          "win_conf_pct": 11.47,
-          "win_cup_pct": 6.05,
-          "wildcard_pct": 10.34,
-          "cutline_risk_pct": 12.139999999999999,
+          "make_playoffs_pct": 95.86,
+          "win_division_pct": 35.5,
+          "win_round1_pct": 51.53,
+          "win_round2_pct": 26.63,
+          "win_conf_pct": 11.05,
+          "win_cup_pct": 5.4,
+          "wildcard_pct": 10.4,
+          "cutline_risk_pct": 12.45,
           "projected_points": 107.0
         },
         {
@@ -3808,14 +3818,14 @@
           "conference": "Western",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 92.58,
-          "win_division_pct": 7.59,
-          "win_round1_pct": 40.12,
-          "win_round2_pct": 19.23,
-          "win_conf_pct": 10.15,
-          "win_cup_pct": 4.56,
-          "wildcard_pct": 29.92,
-          "cutline_risk_pct": 22.08,
+          "make_playoffs_pct": 92.53,
+          "win_division_pct": 8.0,
+          "win_round1_pct": 40.89,
+          "win_round2_pct": 19.28,
+          "win_conf_pct": 10.27,
+          "win_cup_pct": 4.38,
+          "wildcard_pct": 30.31,
+          "cutline_risk_pct": 22.509999999999998,
           "projected_points": 105.0
         },
         {
@@ -3823,7 +3833,7 @@
           "full_name": "Washington Capitals",
           "logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
           "points": 44,
-          "points_p10": 91.0,
+          "points_p10": 92.0,
           "points_p90": 110.0,
           "wins": 22,
           "losses": 15,
@@ -3832,14 +3842,14 @@
           "conference": "Eastern",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 81.63,
-          "win_division_pct": 0.22999999999999998,
-          "win_round1_pct": 35.69,
-          "win_round2_pct": 11.94,
-          "win_conf_pct": 5.8,
-          "win_cup_pct": 2.59,
-          "wildcard_pct": 16.31,
-          "cutline_risk_pct": 27.22,
+          "make_playoffs_pct": 81.61,
+          "win_division_pct": 0.33,
+          "win_round1_pct": 35.11,
+          "win_round2_pct": 12.12,
+          "win_conf_pct": 6.08,
+          "win_cup_pct": 2.88,
+          "wildcard_pct": 16.06,
+          "cutline_risk_pct": 26.93,
           "projected_points": 101.0
         },
         {
@@ -3856,14 +3866,14 @@
           "conference": "Eastern",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 80.38,
-          "win_division_pct": 8.91,
-          "win_round1_pct": 37.72,
+          "make_playoffs_pct": 80.64,
+          "win_division_pct": 9.27,
+          "win_round1_pct": 37.76,
           "win_round2_pct": 18.89,
           "win_conf_pct": 7.82,
-          "win_cup_pct": 3.59,
-          "wildcard_pct": 26.119999999999997,
-          "cutline_risk_pct": 31.900000000000002,
+          "win_cup_pct": 3.5,
+          "wildcard_pct": 25.990000000000002,
+          "cutline_risk_pct": 31.840000000000003,
           "projected_points": 101.0
         },
         {
@@ -3872,7 +3882,7 @@
           "logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
           "points": 51,
           "points_p10": 91.0,
-          "points_p90": 109.0,
+          "points_p90": 108.0,
           "wins": 21,
           "losses": 10,
           "otl": 9,
@@ -3880,14 +3890,14 @@
           "conference": "Western",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 76.14,
-          "win_division_pct": 1.5599999999999998,
-          "win_round1_pct": 21.74,
-          "win_round2_pct": 8.0,
-          "win_conf_pct": 3.0,
-          "win_cup_pct": 1.09,
-          "wildcard_pct": 49.19,
-          "cutline_risk_pct": 40.57,
+          "make_playoffs_pct": 75.73,
+          "win_division_pct": 1.53,
+          "win_round1_pct": 20.58,
+          "win_round2_pct": 7.78,
+          "win_conf_pct": 2.91,
+          "win_cup_pct": 1.06,
+          "wildcard_pct": 48.22,
+          "cutline_risk_pct": 40.39,
           "projected_points": 100.0
         },
         {
@@ -3904,14 +3914,14 @@
           "conference": "Eastern",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 64.13,
-          "win_division_pct": 3.88,
-          "win_round1_pct": 21.57,
-          "win_round2_pct": 8.96,
-          "win_conf_pct": 3.07,
-          "win_cup_pct": 1.22,
-          "wildcard_pct": 32.15,
-          "cutline_risk_pct": 38.47,
+          "make_playoffs_pct": 63.5,
+          "win_division_pct": 3.6999999999999997,
+          "win_round1_pct": 22.36,
+          "win_round2_pct": 9.78,
+          "win_conf_pct": 3.24,
+          "win_cup_pct": 1.35,
+          "wildcard_pct": 31.78,
+          "cutline_risk_pct": 40.28,
           "projected_points": 98.0
         },
         {
@@ -3928,14 +3938,14 @@
           "conference": "Eastern",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 62.81,
-          "win_division_pct": 3.64,
-          "win_round1_pct": 24.78,
-          "win_round2_pct": 11.36,
-          "win_conf_pct": 4.23,
-          "win_cup_pct": 1.81,
-          "wildcard_pct": 31.380000000000003,
-          "cutline_risk_pct": 38.98,
+          "make_playoffs_pct": 62.839999999999996,
+          "win_division_pct": 3.1399999999999997,
+          "win_round1_pct": 24.65,
+          "win_round2_pct": 11.52,
+          "win_conf_pct": 4.38,
+          "win_cup_pct": 1.99,
+          "wildcard_pct": 32.300000000000004,
+          "cutline_risk_pct": 39.95,
           "projected_points": 97.0
         },
         {
@@ -3952,14 +3962,14 @@
           "conference": "Western",
           "in_playoffs": true,
           "division_winner": false,
-          "make_playoffs_pct": 54.50000000000001,
-          "win_division_pct": 0.33999999999999997,
-          "win_round1_pct": 16.52,
-          "win_round2_pct": 6.88,
-          "win_conf_pct": 2.8,
-          "win_cup_pct": 1.13,
-          "wildcard_pct": 42.33,
-          "cutline_risk_pct": 44.83,
+          "make_playoffs_pct": 55.510000000000005,
+          "win_division_pct": 0.38,
+          "win_round1_pct": 16.67,
+          "win_round2_pct": 6.99,
+          "win_conf_pct": 2.86,
+          "win_cup_pct": 1.0,
+          "wildcard_pct": 43.41,
+          "cutline_risk_pct": 45.85,
           "projected_points": 96.0
         },
         {
@@ -3976,14 +3986,14 @@
           "conference": "Eastern",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 48.17,
-          "win_division_pct": 0.02,
-          "win_round1_pct": 17.74,
+          "make_playoffs_pct": 48.86,
+          "win_division_pct": 0.01,
+          "win_round1_pct": 17.85,
           "win_round2_pct": 6.8,
-          "win_conf_pct": 2.76,
-          "win_cup_pct": 1.29,
-          "wildcard_pct": 24.51,
-          "cutline_risk_pct": 34.77,
+          "win_conf_pct": 2.88,
+          "win_cup_pct": 1.22,
+          "wildcard_pct": 25.509999999999998,
+          "cutline_risk_pct": 35.44,
           "projected_points": 94.0
         },
         {
@@ -4000,14 +4010,14 @@
           "conference": "Western",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 36.16,
-          "win_division_pct": 0.16,
-          "win_round1_pct": 8.83,
-          "win_round2_pct": 3.35,
-          "win_conf_pct": 1.14,
-          "win_cup_pct": 0.37,
-          "wildcard_pct": 31.069999999999997,
-          "cutline_risk_pct": 38.12,
+          "make_playoffs_pct": 36.05,
+          "win_division_pct": 0.11,
+          "win_round1_pct": 9.13,
+          "win_round2_pct": 3.38,
+          "win_conf_pct": 1.22,
+          "win_cup_pct": 0.38,
+          "wildcard_pct": 31.04,
+          "cutline_risk_pct": 37.46,
           "projected_points": 93.0
         },
         {
@@ -4024,14 +4034,14 @@
           "conference": "Western",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 36.05,
-          "win_division_pct": 0.08,
-          "win_round1_pct": 9.95,
-          "win_round2_pct": 3.97,
-          "win_conf_pct": 1.52,
-          "win_cup_pct": 0.42,
-          "wildcard_pct": 30.84,
-          "cutline_risk_pct": 37.019999999999996,
+          "make_playoffs_pct": 35.47,
+          "win_division_pct": 0.13,
+          "win_round1_pct": 9.45,
+          "win_round2_pct": 3.76,
+          "win_conf_pct": 1.31,
+          "win_cup_pct": 0.32,
+          "wildcard_pct": 30.31,
+          "cutline_risk_pct": 38.190000000000005,
           "projected_points": 93.0
         },
         {
@@ -4048,14 +4058,14 @@
           "conference": "Western",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 33.7,
-          "win_division_pct": 0.0,
-          "win_round1_pct": 10.72,
-          "win_round2_pct": 2.99,
-          "win_conf_pct": 1.01,
-          "win_cup_pct": 0.39,
-          "wildcard_pct": 1.6400000000000001,
-          "cutline_risk_pct": 11.81,
+          "make_playoffs_pct": 33.589999999999996,
+          "win_division_pct": 0.02,
+          "win_round1_pct": 10.48,
+          "win_round2_pct": 3.37,
+          "win_conf_pct": 1.0,
+          "win_cup_pct": 0.3,
+          "wildcard_pct": 1.52,
+          "cutline_risk_pct": 11.51,
           "projected_points": 86.0
         },
         {
@@ -4072,14 +4082,14 @@
           "conference": "Eastern",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 33.239999999999995,
+          "make_playoffs_pct": 33.42,
           "win_division_pct": 0.0,
-          "win_round1_pct": 9.79,
-          "win_round2_pct": 3.59,
-          "win_conf_pct": 1.6,
-          "win_cup_pct": 0.64,
-          "wildcard_pct": 19.2,
-          "cutline_risk_pct": 30.81,
+          "win_round1_pct": 9.99,
+          "win_round2_pct": 3.65,
+          "win_conf_pct": 1.51,
+          "win_cup_pct": 0.67,
+          "wildcard_pct": 19.400000000000002,
+          "cutline_risk_pct": 31.630000000000003,
           "projected_points": 92.0
         },
         {
@@ -4096,14 +4106,14 @@
           "conference": "Western",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 25.09,
+          "make_playoffs_pct": 25.040000000000003,
           "win_division_pct": 0.0,
-          "win_round1_pct": 6.81,
-          "win_round2_pct": 1.76,
-          "win_conf_pct": 0.54,
-          "win_cup_pct": 0.16,
-          "wildcard_pct": 1.39,
-          "cutline_risk_pct": 9.93,
+          "win_round1_pct": 6.66,
+          "win_round2_pct": 1.73,
+          "win_conf_pct": 0.62,
+          "win_cup_pct": 0.23,
+          "wildcard_pct": 1.47,
+          "cutline_risk_pct": 10.39,
           "projected_points": 86.0
         },
         {
@@ -4120,14 +4130,14 @@
           "conference": "Western",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 23.65,
+          "make_playoffs_pct": 23.11,
           "win_division_pct": 0.0,
-          "win_round1_pct": 6.72,
-          "win_round2_pct": 1.82,
-          "win_conf_pct": 0.51,
-          "win_cup_pct": 0.17,
-          "wildcard_pct": 0.8999999999999999,
-          "cutline_risk_pct": 8.52,
+          "win_round1_pct": 6.43,
+          "win_round2_pct": 1.81,
+          "win_conf_pct": 0.42,
+          "win_cup_pct": 0.13,
+          "wildcard_pct": 1.15,
+          "cutline_risk_pct": 8.5,
           "projected_points": 84.0
         },
         {
@@ -4144,14 +4154,14 @@
           "conference": "Eastern",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 22.400000000000002,
-          "win_division_pct": 0.42,
-          "win_round1_pct": 6.63,
-          "win_round2_pct": 2.87,
-          "win_conf_pct": 0.91,
-          "win_cup_pct": 0.31,
-          "wildcard_pct": 15.540000000000001,
-          "cutline_risk_pct": 25.490000000000002,
+          "make_playoffs_pct": 22.220000000000002,
+          "win_division_pct": 0.27999999999999997,
+          "win_round1_pct": 6.66,
+          "win_round2_pct": 2.85,
+          "win_conf_pct": 0.99,
+          "win_cup_pct": 0.34,
+          "wildcard_pct": 15.290000000000001,
+          "cutline_risk_pct": 24.58,
           "projected_points": 90.0
         },
         {
@@ -4168,14 +4178,14 @@
           "conference": "Western",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 21.09,
-          "win_division_pct": 0.01,
-          "win_round1_pct": 5.89,
-          "win_round2_pct": 1.56,
+          "make_playoffs_pct": 21.89,
+          "win_division_pct": 0.0,
+          "win_round1_pct": 6.39,
+          "win_round2_pct": 1.58,
           "win_conf_pct": 0.51,
-          "win_cup_pct": 0.1,
-          "wildcard_pct": 1.15,
-          "cutline_risk_pct": 7.7,
+          "win_cup_pct": 0.16,
+          "wildcard_pct": 1.17,
+          "cutline_risk_pct": 7.5200000000000005,
           "projected_points": 84.0
         },
         {
@@ -4192,14 +4202,14 @@
           "conference": "Eastern",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 13.91,
+          "make_playoffs_pct": 14.06,
           "win_division_pct": 0.0,
-          "win_round1_pct": 3.59,
-          "win_round2_pct": 1.22,
-          "win_conf_pct": 0.37,
-          "win_cup_pct": 0.14,
-          "wildcard_pct": 8.790000000000001,
-          "cutline_risk_pct": 17.95,
+          "win_round1_pct": 3.39,
+          "win_round2_pct": 1.07,
+          "win_conf_pct": 0.35,
+          "win_cup_pct": 0.11,
+          "wildcard_pct": 9.27,
+          "cutline_risk_pct": 18.01,
           "projected_points": 88.0
         },
         {
@@ -4216,13 +4226,13 @@
           "conference": "Western",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 2.69,
+          "make_playoffs_pct": 2.9499999999999997,
           "win_division_pct": 0.0,
-          "win_round1_pct": 0.69,
-          "win_round2_pct": 0.19,
-          "win_conf_pct": 0.07,
-          "win_cup_pct": 0.04,
-          "wildcard_pct": 0.22,
+          "win_round1_pct": 0.68,
+          "win_round2_pct": 0.12,
+          "win_conf_pct": 0.04,
+          "win_cup_pct": 0.01,
+          "wildcard_pct": 0.21,
           "cutline_risk_pct": 1.05,
           "projected_points": 76.0
         },
@@ -4240,39 +4250,15 @@
           "conference": "Eastern",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 1.1900000000000002,
+          "make_playoffs_pct": 1.17,
           "win_division_pct": 0.0,
-          "win_round1_pct": 0.2,
-          "win_round2_pct": 0.06,
-          "win_conf_pct": 0.02,
-          "win_cup_pct": 0.0,
-          "wildcard_pct": 0.89,
-          "cutline_risk_pct": 2.16,
-          "projected_points": 79.0
-        },
-        {
-          "team": "PIT",
-          "full_name": "Pittsburgh Penguins",
-          "logo_url": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-          "points": 33,
-          "points_p10": 68.0,
-          "points_p90": 86.0,
-          "wins": 15,
-          "losses": 21,
-          "otl": 3,
-          "division": "Metropolitan",
-          "conference": "Eastern",
-          "in_playoffs": false,
-          "division_winner": false,
-          "make_playoffs_pct": 0.8999999999999999,
-          "win_division_pct": 0.0,
-          "win_round1_pct": 0.19,
-          "win_round2_pct": 0.07,
+          "win_round1_pct": 0.18,
+          "win_round2_pct": 0.03,
           "win_conf_pct": 0.02,
           "win_cup_pct": 0.01,
-          "wildcard_pct": 0.65,
-          "cutline_risk_pct": 1.79,
-          "projected_points": 77.0
+          "wildcard_pct": 0.8999999999999999,
+          "cutline_risk_pct": 2.07,
+          "projected_points": 79.0
         },
         {
           "team": "DET",
@@ -4288,14 +4274,38 @@
           "conference": "Eastern",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 0.64,
-          "win_division_pct": 0.0,
-          "win_round1_pct": 0.12,
+          "make_playoffs_pct": 0.8200000000000001,
+          "win_division_pct": 0.01,
+          "win_round1_pct": 0.14,
           "win_round2_pct": 0.04,
           "win_conf_pct": 0.01,
           "win_cup_pct": 0.0,
-          "wildcard_pct": 0.5700000000000001,
-          "cutline_risk_pct": 1.48,
+          "wildcard_pct": 0.75,
+          "cutline_risk_pct": 1.47,
+          "projected_points": 77.0
+        },
+        {
+          "team": "PIT",
+          "full_name": "Pittsburgh Penguins",
+          "logo_url": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
+          "points": 33,
+          "points_p10": 68.0,
+          "points_p90": 86.0,
+          "wins": 15,
+          "losses": 21,
+          "otl": 3,
+          "division": "Metropolitan",
+          "conference": "Eastern",
+          "in_playoffs": false,
+          "division_winner": false,
+          "make_playoffs_pct": 0.75,
+          "win_division_pct": 0.0,
+          "win_round1_pct": 0.14,
+          "win_round2_pct": 0.02,
+          "win_conf_pct": 0.0,
+          "win_cup_pct": 0.0,
+          "wildcard_pct": 0.53,
+          "cutline_risk_pct": 1.6199999999999999,
           "projected_points": 77.0
         },
         {
@@ -4312,14 +4322,14 @@
           "conference": "Eastern",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 0.03,
+          "make_playoffs_pct": 0.04,
           "win_division_pct": 0.0,
           "win_round1_pct": 0.0,
           "win_round2_pct": 0.0,
           "win_conf_pct": 0.0,
           "win_cup_pct": 0.0,
           "wildcard_pct": 0.03,
-          "cutline_risk_pct": 0.13,
+          "cutline_risk_pct": 0.11,
           "projected_points": 72.0
         },
         {
@@ -4327,8 +4337,8 @@
           "full_name": "Chicago Blackhawks",
           "logo_url": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
           "points": 30,
-          "points_p10": 58.0,
-          "points_p90": 77.0,
+          "points_p10": 59.0,
+          "points_p90": 76.0,
           "wins": 14,
           "losses": 22,
           "otl": 2,
@@ -4336,14 +4346,14 @@
           "conference": "Western",
           "in_playoffs": false,
           "division_winner": false,
-          "make_playoffs_pct": 0.02,
+          "make_playoffs_pct": 0.01,
           "win_division_pct": 0.0,
           "win_round1_pct": 0.0,
           "win_round2_pct": 0.0,
           "win_conf_pct": 0.0,
           "win_cup_pct": 0.0,
-          "wildcard_pct": 0.02,
-          "cutline_risk_pct": 0.06,
+          "wildcard_pct": 0.01,
+          "cutline_risk_pct": 0.03,
           "projected_points": 67.0
         },
         {
@@ -4381,7 +4391,7 @@
           "make_playoffs_probability_sum": 1600.0,
           "cup_probability_sum": 100.0,
           "rank_points_spearman": 0.9520680585022546,
-          "rank_cup_spearman": 0.9812723116265252,
+          "rank_cup_spearman": 0.9841171540288287,
           "cup_favourite_rank": 1.0
         }
       }
@@ -4391,579 +4401,13 @@
     "skaters": 1019,
     "goalies": 61,
     "teams": 32,
-    "today_games": 13,
-    "predictions": 13
+    "today_games": 10,
+    "predictions": 10
   },
   "recent_basis": "Rank changes compare entries eligible in both periods.",
   "prior_snapshot_date": "2026-12-07",
   "trend_split_games": 10,
   "today_games": [
-    {
-      "game_id": 2026020642,
-      "game_date": "2026-12-31T00:00:00+00:00",
-      "start_time_utc": "2026-12-31T19:00:00+00:00",
-      "away_team": "PIT",
-      "home_team": "OTT",
-      "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
-      "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-      "home_win_prob": 64.4,
-      "away_win_prob": 35.6,
-      "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 22.0,
-      "three_way_probs": {
-        "p_reg_home": 0.525528,
-        "p_ot_so": 0.220461,
-        "p_reg_away": 0.254011,
-        "p_home_given_ot": 0.538803,
-        "p_home_ml_3way": 0.644313
-      },
-      "p_home_m15": 0.418375,
-      "p_away_m15": 0.177629,
-      "p_over_55": 0.54583,
-      "p_over_65": 0.434146,
-      "joint_exp_total": 6.1041,
-      "home_expected_goals": 3.5,
-      "away_expected_goals": 2.6,
-      "home_pp_minutes": 4.9,
-      "away_pp_minutes": 4.6,
-      "simulated_home_pp_minutes": 4.9,
-      "simulated_away_pp_minutes": 4.6,
-      "penalty_model": "",
-      "home_rest_days": 1,
-      "away_rest_days": 1,
-      "home_rest_hours": 43.0,
-      "away_rest_hours": 43.0,
-      "home_travel_48h_km": 0.0,
-      "away_travel_48h_km": 633.3,
-      "home_goalie_mix": "Linus Ullmark (99% · confirmed), Samuel Ersson (1%)",
-      "away_goalie_mix": "Arturs Silovs (99% · confirmed), Sergei Murashov (1%)",
-      "home_goalie_mix_html": "",
-      "away_goalie_mix_html": "",
-      "home_factor_pushes": "Team strength; Goaltending; Skater quality; Special teams & discipline; Recent form",
-      "away_factor_pushes": "Rest & travel",
-      "top_deciding_factor_items": [
-        {
-          "label": "Team strength",
-          "edge_team": "OTT",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-        },
-        {
-          "label": "Goaltending",
-          "edge_team": "OTT",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-        },
-        {
-          "label": "Skater quality",
-          "edge_team": "OTT",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-        },
-        {
-          "label": "Special teams & discipline",
-          "edge_team": "OTT",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-        },
-        {
-          "label": "Recent form",
-          "edge_team": "OTT",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-        }
-      ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/OTT_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/OTT_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/OTT_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/OTT_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/OTT_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Team strength (OTT); Goaltending (OTT); Skater quality (OTT); Special teams & discipline (OTT); Recent form (OTT)",
-      "venue_timezone": "US/Eastern",
-      "venue_utc_offset": "-05:00",
-      "start_time_label": "Dec 31, 2026 2:00 PM EST",
-      "favorite_team": "OTT",
-      "favorite_win_prob": 64.4,
-      "confidence_edge": 28.8,
-      "forecast_as_of_utc": "2026-12-31T18:46:02.854208+00:00",
-      "lineup_cutoff_utc": "2026-12-31T17:45:00+00:00",
-      "lineup_status": "final",
-      "lineup_update": {
-        "evidence_utc": "2026-12-31T18:41:23.733894+00:00",
-        "source": "nhl_pregame",
-        "skaters": {
-          "OTT": {
-            "in": [],
-            "out": []
-          },
-          "PIT": {
-            "in": [
-              8479398,
-              8482148
-            ],
-            "out": [
-              8483398,
-              8483833
-            ]
-          }
-        }
-      },
-      "before_lineups": {
-        "forecast_as_of_utc": "2026-12-31T17:06:17.926015+00:00",
-        "home_win_prob": 64.8,
-        "away_win_prob": 35.2,
-        "home_change_pct_points": -0.4
-      },
-      "top_factors": [
-        "Team strength (OTT)",
-        "Goaltending (OTT)",
-        "Skater quality (OTT)",
-        "Special teams & discipline (OTT)",
-        "Recent form (OTT)"
-      ],
-      "top_factor_items": [
-        {
-          "label": "Team strength",
-          "edge_team": "OTT",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-        },
-        {
-          "label": "Goaltending",
-          "edge_team": "OTT",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-        },
-        {
-          "label": "Skater quality",
-          "edge_team": "OTT",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-        },
-        {
-          "label": "Special teams & discipline",
-          "edge_team": "OTT",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-        },
-        {
-          "label": "Recent form",
-          "edge_team": "OTT",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg"
-        }
-      ]
-    },
-    {
-      "game_id": 2026020643,
-      "game_date": "2026-12-31T00:00:00+00:00",
-      "start_time_utc": "2026-12-31T19:00:00+00:00",
-      "away_team": "CAR",
-      "home_team": "DET",
-      "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
-      "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-      "home_win_prob": 30.5,
-      "away_win_prob": 69.5,
-      "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 20.5,
-      "three_way_probs": {
-        "p_reg_home": 0.21393,
-        "p_ot_so": 0.204721,
-        "p_reg_away": 0.581349,
-        "p_home_given_ot": 0.447215,
-        "p_home_ml_3way": 0.305484
-      },
-      "p_home_m15": 0.145299,
-      "p_away_m15": 0.472244,
-      "p_over_55": 0.557314,
-      "p_over_65": 0.442362,
-      "joint_exp_total": 6.1615,
-      "home_expected_goals": 2.5,
-      "away_expected_goals": 3.7,
-      "home_pp_minutes": 4.9,
-      "away_pp_minutes": 4.6,
-      "simulated_home_pp_minutes": 4.9,
-      "simulated_away_pp_minutes": 4.6,
-      "penalty_model": "",
-      "home_rest_days": 1,
-      "away_rest_days": 1,
-      "home_rest_hours": 43.0,
-      "away_rest_hours": 43.0,
-      "home_travel_48h_km": 774.2,
-      "away_travel_48h_km": 331.8,
-      "home_goalie_mix": "Michal Postava (100% · confirmed)",
-      "away_goalie_mix": "Pyotr Kochetkov (100% · confirmed)",
-      "home_goalie_mix_html": "",
-      "away_goalie_mix_html": "",
-      "home_factor_pushes": "Special teams & discipline; Rest & travel; Goaltending",
-      "away_factor_pushes": "Team strength; Recent form; Skater quality",
-      "top_deciding_factor_items": [
-        {
-          "label": "Team strength",
-          "edge_team": "CAR",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
-        },
-        {
-          "label": "Recent form",
-          "edge_team": "CAR",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
-        },
-        {
-          "label": "Skater quality",
-          "edge_team": "CAR",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
-        },
-        {
-          "label": "Special teams & discipline",
-          "edge_team": "DET",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-        },
-        {
-          "label": "Rest & travel",
-          "edge_team": "DET",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-        }
-      ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CAR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CAR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CAR_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Team strength (CAR); Recent form (CAR); Skater quality (CAR); Special teams & discipline (DET); Rest & travel (DET)",
-      "venue_timezone": "America/Detroit",
-      "venue_utc_offset": "-05:00",
-      "start_time_label": "Dec 31, 2026 2:00 PM EST",
-      "favorite_team": "CAR",
-      "favorite_win_prob": 69.5,
-      "confidence_edge": 39.0,
-      "forecast_as_of_utc": "2026-12-31T18:48:08.097544+00:00",
-      "lineup_cutoff_utc": "2026-12-31T17:45:00+00:00",
-      "lineup_status": "final",
-      "lineup_update": {
-        "evidence_utc": "2026-12-31T18:47:03.260851+00:00",
-        "source": "nhl_pregame",
-        "skaters": {
-          "DET": {
-            "in": [
-              8482171
-            ],
-            "out": [
-              8475279
-            ]
-          },
-          "CAR": {
-            "in": [],
-            "out": []
-          }
-        }
-      },
-      "before_lineups": {
-        "forecast_as_of_utc": "2026-12-31T16:46:40.881022+00:00",
-        "home_win_prob": 28.7,
-        "away_win_prob": 71.3,
-        "home_change_pct_points": 1.8
-      },
-      "top_factors": [
-        "Team strength (CAR)",
-        "Recent form (CAR)",
-        "Skater quality (CAR)",
-        "Special teams & discipline (DET)",
-        "Rest & travel (DET)"
-      ],
-      "top_factor_items": [
-        {
-          "label": "Team strength",
-          "edge_team": "CAR",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
-        },
-        {
-          "label": "Recent form",
-          "edge_team": "CAR",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
-        },
-        {
-          "label": "Skater quality",
-          "edge_team": "CAR",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg"
-        },
-        {
-          "label": "Special teams & discipline",
-          "edge_team": "DET",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-        },
-        {
-          "label": "Rest & travel",
-          "edge_team": "DET",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
-        }
-      ]
-    },
-    {
-      "game_id": 2026020644,
-      "game_date": "2026-12-31T00:00:00+00:00",
-      "start_time_utc": "2026-12-31T19:00:00+00:00",
-      "away_team": "MTL",
-      "home_team": "TBL",
-      "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
-      "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-      "home_win_prob": 50.2,
-      "away_win_prob": 49.8,
-      "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 24.1,
-      "three_way_probs": {
-        "p_reg_home": 0.381865,
-        "p_ot_so": 0.240596,
-        "p_reg_away": 0.377539,
-        "p_home_given_ot": 0.500622,
-        "p_home_ml_3way": 0.502313
-      },
-      "p_home_m15": 0.285288,
-      "p_away_m15": 0.281479,
-      "p_over_55": 0.513639,
-      "p_over_65": 0.406538,
-      "joint_exp_total": 5.9317,
-      "home_expected_goals": 3.0,
-      "away_expected_goals": 3.0,
-      "home_pp_minutes": 4.9,
-      "away_pp_minutes": 4.6,
-      "simulated_home_pp_minutes": 4.9,
-      "simulated_away_pp_minutes": 4.6,
-      "penalty_model": "",
-      "home_rest_days": 1,
-      "away_rest_days": 1,
-      "home_rest_hours": 43.0,
-      "away_rest_hours": 43.0,
-      "home_travel_48h_km": 0.0,
-      "away_travel_48h_km": 2103.1,
-      "home_goalie_mix": "Andrei Vasilevskiy (100% · confirmed)",
-      "away_goalie_mix": "Jacob Fowler (100% · confirmed)",
-      "home_goalie_mix_html": "",
-      "away_goalie_mix_html": "",
-      "home_factor_pushes": "Goaltending; Recent form",
-      "away_factor_pushes": "Skater quality; Team strength; Special teams & discipline; Rest & travel",
-      "top_deciding_factor_items": [
-        {
-          "label": "Skater quality",
-          "edge_team": "MTL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-        },
-        {
-          "label": "Goaltending",
-          "edge_team": "TBL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
-        },
-        {
-          "label": "Team strength",
-          "edge_team": "MTL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-        },
-        {
-          "label": "Special teams & discipline",
-          "edge_team": "MTL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-        },
-        {
-          "label": "Rest & travel",
-          "edge_team": "MTL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-        }
-      ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/TBL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Skater quality (MTL); Goaltending (TBL); Team strength (MTL); Special teams & discipline (MTL); Rest & travel (MTL)",
-      "venue_timezone": "US/Eastern",
-      "venue_utc_offset": "-05:00",
-      "start_time_label": "Dec 31, 2026 2:00 PM EST",
-      "favorite_team": "TBL",
-      "favorite_win_prob": 50.2,
-      "confidence_edge": 0.4,
-      "forecast_as_of_utc": "2026-12-31T18:52:18.780352+00:00",
-      "lineup_cutoff_utc": "2026-12-31T17:45:00+00:00",
-      "lineup_status": "final",
-      "lineup_update": {
-        "evidence_utc": "2026-12-31T18:51:45.115166+00:00",
-        "source": "nhl_pregame",
-        "skaters": {
-          "TBL": {
-            "in": [
-              8477404,
-              8480426
-            ],
-            "out": [
-              8476453,
-              8481720
-            ]
-          },
-          "MTL": {
-            "in": [
-              8482132,
-              8484220
-            ],
-            "out": [
-              8480074,
-              8483686
-            ]
-          }
-        }
-      },
-      "before_lineups": {
-        "forecast_as_of_utc": "2026-12-31T17:02:15.083341+00:00",
-        "home_win_prob": 48.2,
-        "away_win_prob": 51.8,
-        "home_change_pct_points": 2.0
-      },
-      "top_factors": [
-        "Skater quality (MTL)",
-        "Goaltending (TBL)",
-        "Team strength (MTL)",
-        "Special teams & discipline (MTL)",
-        "Rest & travel (MTL)"
-      ],
-      "top_factor_items": [
-        {
-          "label": "Skater quality",
-          "edge_team": "MTL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-        },
-        {
-          "label": "Goaltending",
-          "edge_team": "TBL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg"
-        },
-        {
-          "label": "Team strength",
-          "edge_team": "MTL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-        },
-        {
-          "label": "Special teams & discipline",
-          "edge_team": "MTL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-        },
-        {
-          "label": "Rest & travel",
-          "edge_team": "MTL",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
-        }
-      ]
-    },
-    {
-      "game_id": 2026020645,
-      "game_date": "2026-12-31T00:00:00+00:00",
-      "start_time_utc": "2026-12-31T19:00:00+00:00",
-      "away_team": "WSH",
-      "home_team": "CBJ",
-      "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
-      "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-      "home_win_prob": 44.3,
-      "away_win_prob": 55.7,
-      "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 21.5,
-      "three_way_probs": {
-        "p_reg_home": 0.338704,
-        "p_ot_so": 0.215245,
-        "p_reg_away": 0.44605,
-        "p_home_given_ot": 0.486111,
-        "p_home_ml_3way": 0.443337
-      },
-      "p_home_m15": 0.252169,
-      "p_away_m15": 0.348282,
-      "p_over_55": 0.67526,
-      "p_over_65": 0.571553,
-      "joint_exp_total": 6.9337,
-      "home_expected_goals": 3.3,
-      "away_expected_goals": 3.6,
-      "home_pp_minutes": 4.8,
-      "away_pp_minutes": 4.5,
-      "simulated_home_pp_minutes": 4.8,
-      "simulated_away_pp_minutes": 4.5,
-      "penalty_model": "",
-      "home_rest_days": 1,
-      "away_rest_days": 0,
-      "home_rest_hours": 43.0,
-      "away_rest_hours": 22.0,
-      "home_travel_48h_km": 984.6,
-      "away_travel_48h_km": 790.4,
-      "home_goalie_mix": "Cam Talbot (97% · confirmed), Jet Greaves (3%)",
-      "away_goalie_mix": "Charlie Lindgren (99% · confirmed), Logan Thompson (1%)",
-      "home_goalie_mix_html": "",
-      "away_goalie_mix_html": "",
-      "home_factor_pushes": "Rest & travel; Goaltending",
-      "away_factor_pushes": "Skater quality; Team strength; Recent form; Special teams & discipline",
-      "top_deciding_factor_items": [
-        {
-          "label": "Skater quality",
-          "edge_team": "WSH",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
-        },
-        {
-          "label": "Team strength",
-          "edge_team": "WSH",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
-        },
-        {
-          "label": "Recent form",
-          "edge_team": "WSH",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
-        },
-        {
-          "label": "Rest & travel",
-          "edge_team": "CBJ",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-        },
-        {
-          "label": "Goaltending",
-          "edge_team": "CBJ",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-        }
-      ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Skater quality (WSH); Team strength (WSH); Recent form (WSH); Rest & travel (CBJ); Goaltending (CBJ)",
-      "venue_timezone": "US/Eastern",
-      "venue_utc_offset": "-05:00",
-      "start_time_label": "Dec 31, 2026 2:00 PM EST",
-      "favorite_team": "WSH",
-      "favorite_win_prob": 55.7,
-      "confidence_edge": 11.4,
-      "forecast_as_of_utc": "2026-12-31T18:50:08.504075+00:00",
-      "lineup_cutoff_utc": "2026-12-31T17:45:00+00:00",
-      "lineup_status": "final",
-      "lineup_update": {
-        "evidence_utc": "2026-12-31T18:49:21.252001+00:00",
-        "source": "nhl_pregame",
-        "skaters": {
-          "CBJ": {
-            "in": [],
-            "out": []
-          },
-          "WSH": {
-            "in": [],
-            "out": []
-          }
-        }
-      },
-      "before_lineups": {
-        "forecast_as_of_utc": "2026-12-31T17:02:15.083341+00:00",
-        "home_win_prob": 44.3,
-        "away_win_prob": 55.7,
-        "home_change_pct_points": 0.0
-      },
-      "top_factors": [
-        "Skater quality (WSH)",
-        "Team strength (WSH)",
-        "Recent form (WSH)",
-        "Rest & travel (CBJ)",
-        "Goaltending (CBJ)"
-      ],
-      "top_factor_items": [
-        {
-          "label": "Skater quality",
-          "edge_team": "WSH",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
-        },
-        {
-          "label": "Team strength",
-          "edge_team": "WSH",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
-        },
-        {
-          "label": "Recent form",
-          "edge_team": "WSH",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
-        },
-        {
-          "label": "Rest & travel",
-          "edge_team": "CBJ",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-        },
-        {
-          "label": "Goaltending",
-          "edge_team": "CBJ",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-        }
-      ]
-    },
     {
       "game_id": 2026020646,
       "game_date": "2026-12-31T00:00:00+00:00",
@@ -4972,28 +4416,28 @@
       "home_team": "VGK",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-      "home_win_prob": 65.2,
-      "away_win_prob": 34.8,
+      "home_win_prob": 63.5,
+      "away_win_prob": 36.5,
       "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 21.0,
+      "ot_prob": 21.3,
       "three_way_probs": {
-        "p_reg_home": 0.539294,
-        "p_ot_so": 0.209607,
-        "p_reg_away": 0.2511,
-        "p_home_given_ot": 0.538529,
-        "p_home_ml_3way": 0.652173
+        "p_reg_home": 0.521347,
+        "p_ot_so": 0.212627,
+        "p_reg_away": 0.266026,
+        "p_home_given_ot": 0.533945,
+        "p_home_ml_3way": 0.634878
       },
-      "p_home_m15": 0.438857,
-      "p_away_m15": 0.179595,
-      "p_over_55": 0.657534,
-      "p_over_65": 0.548994,
-      "joint_exp_total": 6.7978,
-      "home_expected_goals": 3.9,
-      "away_expected_goals": 2.9,
+      "p_home_m15": 0.421419,
+      "p_away_m15": 0.191921,
+      "p_over_55": 0.659327,
+      "p_over_65": 0.551756,
+      "joint_exp_total": 6.813,
+      "home_expected_goals": 3.8,
+      "away_expected_goals": 3.0,
       "home_pp_minutes": 4.9,
-      "away_pp_minutes": 4.4,
+      "away_pp_minutes": 4.5,
       "simulated_home_pp_minutes": 4.9,
-      "simulated_away_pp_minutes": 4.4,
+      "simulated_away_pp_minutes": 4.5,
       "penalty_model": "",
       "home_rest_days": 1,
       "away_rest_days": 1,
@@ -5005,7 +4449,7 @@
       "away_goalie_mix": "Jordan Binnington (98% · confirmed), Joel Hofer (2%)",
       "home_goalie_mix_html": "",
       "away_goalie_mix_html": "",
-      "home_factor_pushes": "Special teams & discipline; Skater quality; Team strength; Recent form; Goaltending",
+      "home_factor_pushes": "Special teams & discipline; Team strength; Recent form; Goaltending; Skater quality",
       "away_factor_pushes": "",
       "top_deciding_factor_items": [
         {
@@ -5014,11 +4458,6 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
         },
         {
-          "label": "Skater quality",
-          "edge_team": "VGK",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
-        },
-        {
           "label": "Team strength",
           "edge_team": "VGK",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
@@ -5032,53 +4471,36 @@
           "label": "Goaltending",
           "edge_team": "VGK",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
+        },
+        {
+          "label": "Skater quality",
+          "edge_team": "VGK",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/VGK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/VGK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/VGK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/VGK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/VGK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Special teams & discipline (VGK); Skater quality (VGK); Team strength (VGK); Recent form (VGK); Goaltending (VGK)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/VGK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/VGK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/VGK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/VGK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/VGK_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Special teams & discipline (VGK); Team strength (VGK); Recent form (VGK); Goaltending (VGK); Skater quality (VGK)",
       "venue_timezone": "US/Pacific",
       "venue_utc_offset": "-08:00",
       "start_time_label": "Dec 31, 2026 12:00 PM PST",
       "favorite_team": "VGK",
-      "favorite_win_prob": 65.2,
-      "confidence_edge": 30.4,
-      "forecast_as_of_utc": "2026-12-31T19:50:15.037693+00:00",
+      "favorite_win_prob": 63.5,
+      "confidence_edge": 27.0,
+      "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
       "lineup_cutoff_utc": "2026-12-31T18:45:00+00:00",
-      "lineup_status": "final",
-      "lineup_update": {
-        "evidence_utc": "2026-12-31T19:49:52.973369+00:00",
-        "source": "nhl_pregame",
-        "skaters": {
-          "VGK": {
-            "in": [
-              8479550
-            ],
-            "out": [
-              8480007
-            ]
-          },
-          "STL": {
-            "in": [
-              8477527
-            ],
-            "out": [
-              8481013
-            ]
-          }
-        }
-      },
+      "lineup_status": "unverified",
       "before_lineups": {
         "forecast_as_of_utc": "2026-12-31T16:46:40.881022+00:00",
         "home_win_prob": 61.6,
         "away_win_prob": 38.4,
-        "home_change_pct_points": 3.6
+        "home_change_pct_points": 1.9
       },
       "top_factors": [
         "Special teams & discipline (VGK)",
-        "Skater quality (VGK)",
         "Team strength (VGK)",
         "Recent form (VGK)",
-        "Goaltending (VGK)"
+        "Goaltending (VGK)",
+        "Skater quality (VGK)"
       ],
       "top_factor_items": [
         {
@@ -5087,11 +4509,6 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
         },
         {
-          "label": "Skater quality",
-          "edge_team": "VGK",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
-        },
-        {
           "label": "Team strength",
           "edge_team": "VGK",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
@@ -5103,6 +4520,11 @@
         },
         {
           "label": "Goaltending",
+          "edge_team": "VGK",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
+        },
+        {
+          "label": "Skater quality",
           "edge_team": "VGK",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg"
         }
@@ -5116,22 +4538,22 @@
       "home_team": "UTA",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027",
-      "home_win_prob": 38.5,
-      "away_win_prob": 61.5,
+      "home_win_prob": 38.4,
+      "away_win_prob": 61.6,
       "probability_model": "joint-v3.9/20262027",
       "ot_prob": 21.9,
       "three_way_probs": {
-        "p_reg_home": 0.281786,
-        "p_ot_so": 0.218552,
-        "p_reg_away": 0.499662,
-        "p_home_given_ot": 0.470572,
-        "p_home_ml_3way": 0.38463
+        "p_reg_home": 0.281016,
+        "p_ot_so": 0.218517,
+        "p_reg_away": 0.500467,
+        "p_home_given_ot": 0.470338,
+        "p_home_ml_3way": 0.383793
       },
-      "p_home_m15": 0.203714,
-      "p_away_m15": 0.398606,
-      "p_over_55": 0.627564,
-      "p_over_65": 0.518831,
-      "joint_exp_total": 6.6058,
+      "p_home_m15": 0.203044,
+      "p_away_m15": 0.399335,
+      "p_over_55": 0.626724,
+      "p_over_65": 0.517916,
+      "joint_exp_total": 6.6003,
       "home_expected_goals": 2.9,
       "away_expected_goals": 3.7,
       "home_pp_minutes": 4.9,
@@ -5184,9 +4606,9 @@
       "venue_utc_offset": "-07:00",
       "start_time_label": "Dec 31, 2026 4:00 PM MST",
       "favorite_team": "COL",
-      "favorite_win_prob": 61.5,
-      "confidence_edge": 23.0,
-      "forecast_as_of_utc": "2026-12-31T17:02:15.083341+00:00",
+      "favorite_win_prob": 61.6,
+      "confidence_edge": 23.2,
+      "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
       "lineup_cutoff_utc": "2026-12-31T21:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5232,22 +4654,22 @@
       "home_team": "CGY",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/WPG_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CGY_light.svg",
-      "home_win_prob": 39.9,
-      "away_win_prob": 60.1,
+      "home_win_prob": 40.0,
+      "away_win_prob": 60.0,
       "probability_model": "joint-v3.9/20262027",
       "ot_prob": 22.0,
       "three_way_probs": {
-        "p_reg_home": 0.294777,
-        "p_ot_so": 0.220011,
-        "p_reg_away": 0.485212,
-        "p_home_given_ot": 0.473914,
-        "p_home_ml_3way": 0.399043
+        "p_reg_home": 0.295265,
+        "p_ot_so": 0.220144,
+        "p_reg_away": 0.484591,
+        "p_home_given_ot": 0.474059,
+        "p_home_ml_3way": 0.399626
       },
-      "p_home_m15": 0.21211,
-      "p_away_m15": 0.381386,
-      "p_over_55": 0.596454,
-      "p_over_65": 0.487134,
-      "joint_exp_total": 6.4122,
+      "p_home_m15": 0.212498,
+      "p_away_m15": 0.380774,
+      "p_over_55": 0.595919,
+      "p_over_65": 0.486605,
+      "joint_exp_total": 6.409,
       "home_expected_goals": 2.9,
       "away_expected_goals": 3.5,
       "home_pp_minutes": 4.7,
@@ -5300,9 +4722,9 @@
       "venue_utc_offset": "-06:00",
       "start_time_label": "Dec 31, 2026 7:00 PM CST",
       "favorite_team": "WPG",
-      "favorite_win_prob": 60.1,
-      "confidence_edge": 20.2,
-      "forecast_as_of_utc": "2026-12-31T19:00:16.544235+00:00",
+      "favorite_win_prob": 60.0,
+      "confidence_edge": 20.0,
+      "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
       "lineup_cutoff_utc": "2026-12-31T23:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5353,17 +4775,17 @@
       "probability_model": "joint-v3.9/20262027",
       "ot_prob": 23.6,
       "three_way_probs": {
-        "p_reg_home": 0.414167,
-        "p_ot_so": 0.235643,
-        "p_reg_away": 0.350189,
-        "p_home_given_ot": 0.509263,
-        "p_home_ml_3way": 0.534172
+        "p_reg_home": 0.413773,
+        "p_ot_so": 0.235819,
+        "p_reg_away": 0.350407,
+        "p_home_given_ot": 0.509182,
+        "p_home_ml_3way": 0.533848
       },
-      "p_home_m15": 0.310501,
-      "p_away_m15": 0.25449,
-      "p_over_55": 0.495511,
-      "p_over_65": 0.38883,
-      "joint_exp_total": 5.8296,
+      "p_home_m15": 0.310081,
+      "p_away_m15": 0.254616,
+      "p_over_55": 0.494108,
+      "p_over_65": 0.387495,
+      "joint_exp_total": 5.8218,
       "home_expected_goals": 3.0,
       "away_expected_goals": 2.8,
       "home_pp_minutes": 4.8,
@@ -5418,7 +4840,7 @@
       "favorite_team": "DAL",
       "favorite_win_prob": 53.4,
       "confidence_edge": 6.8,
-      "forecast_as_of_utc": "2026-12-31T20:00:14.711872+00:00",
+      "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
       "lineup_cutoff_utc": "2027-01-01T00:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5534,7 +4956,7 @@
       "favorite_team": "FLA",
       "favorite_win_prob": 58.4,
       "confidence_edge": 16.8,
-      "forecast_as_of_utc": "2026-12-31T16:46:40.881022+00:00",
+      "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
       "lineup_cutoff_utc": "2027-01-01T17:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5650,7 +5072,7 @@
       "favorite_team": "BOS",
       "favorite_win_prob": 60.5,
       "confidence_edge": 21.0,
-      "forecast_as_of_utc": "2026-12-31T16:46:40.881022+00:00",
+      "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
       "lineup_cutoff_utc": "2027-01-01T18:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5766,7 +5188,7 @@
       "favorite_team": "NJD",
       "favorite_win_prob": 57.5,
       "confidence_edge": 15.0,
-      "forecast_as_of_utc": "2026-12-31T16:46:40.881022+00:00",
+      "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
       "lineup_cutoff_utc": "2027-01-01T19:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5882,7 +5304,7 @@
       "favorite_team": "PHI",
       "favorite_win_prob": 50.1,
       "confidence_edge": 0.2,
-      "forecast_as_of_utc": "2026-12-31T16:46:40.881022+00:00",
+      "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
       "lineup_cutoff_utc": "2027-01-01T19:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5931,19 +5353,19 @@
       "home_win_prob": 24.0,
       "away_win_prob": 76.0,
       "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 18.6,
+      "ot_prob": 18.5,
       "three_way_probs": {
-        "p_reg_home": 0.160571,
-        "p_ot_so": 0.185556,
-        "p_reg_away": 0.653873,
-        "p_home_given_ot": 0.428641,
-        "p_home_ml_3way": 0.240108
+        "p_reg_home": 0.160899,
+        "p_ot_so": 0.185405,
+        "p_reg_away": 0.653696,
+        "p_home_given_ot": 0.428848,
+        "p_home_ml_3way": 0.240409
       },
-      "p_home_m15": 0.10711,
-      "p_away_m15": 0.552931,
-      "p_over_55": 0.601366,
-      "p_over_65": 0.481373,
-      "joint_exp_total": 6.4071,
+      "p_home_m15": 0.107417,
+      "p_away_m15": 0.55289,
+      "p_over_55": 0.604144,
+      "p_over_65": 0.484294,
+      "joint_exp_total": 6.4244,
       "home_expected_goals": 2.4,
       "away_expected_goals": 4.0,
       "home_pp_minutes": 4.7,
@@ -5957,7 +5379,7 @@
       "away_rest_hours": 100.0,
       "home_travel_48h_km": 633.3,
       "away_travel_48h_km": 0.0,
-      "home_goalie_mix": "Sergei Murashov (74%), Arturs Silovs (26%)",
+      "home_goalie_mix": "Sergei Murashov (94%), Arturs Silovs (6%)",
       "away_goalie_mix": "Jesper Wallstedt (80%), Filip Gustavsson (20%)",
       "home_goalie_mix_html": "",
       "away_goalie_mix_html": "",
@@ -5998,7 +5420,7 @@
       "favorite_team": "MIN",
       "favorite_win_prob": 76.0,
       "confidence_edge": 52.0,
-      "forecast_as_of_utc": "2026-12-31T16:46:40.881022+00:00",
+      "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
       "lineup_cutoff_utc": "2027-01-01T21:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6033,6 +5455,122 @@
           "label": "Special teams & discipline",
           "edge_team": "MIN",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MIN_light.svg"
+        }
+      ]
+    },
+    {
+      "game_id": 2026020656,
+      "game_date": "2027-01-02T00:00:00+00:00",
+      "start_time_utc": "2027-01-02T18:00:00+00:00",
+      "away_team": "MTL",
+      "home_team": "FLA",
+      "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
+      "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
+      "home_win_prob": 48.4,
+      "away_win_prob": 51.6,
+      "probability_model": "joint-v3.9/20262027",
+      "ot_prob": 23.3,
+      "three_way_probs": {
+        "p_reg_home": 0.368063,
+        "p_ot_so": 0.233476,
+        "p_reg_away": 0.398462,
+        "p_home_given_ot": 0.49581,
+        "p_home_ml_3way": 0.483822
+      },
+      "p_home_m15": 0.276261,
+      "p_away_m15": 0.303253,
+      "p_over_55": 0.580603,
+      "p_over_65": 0.472689,
+      "joint_exp_total": 6.3207,
+      "home_expected_goals": 3.1,
+      "away_expected_goals": 3.2,
+      "home_pp_minutes": 5.2,
+      "away_pp_minutes": 4.8,
+      "simulated_home_pp_minutes": 5.2,
+      "simulated_away_pp_minutes": 4.8,
+      "penalty_model": "",
+      "home_rest_days": 0,
+      "away_rest_days": 1,
+      "home_rest_hours": 23.0,
+      "away_rest_hours": 47.0,
+      "home_travel_48h_km": 1269.5,
+      "away_travel_48h_km": 289.3,
+      "home_goalie_mix": "Akira Schmid (66%), Jacob Markstrom (34%)",
+      "away_goalie_mix": "Jakub Dobes (52%), Jacob Fowler (47%)",
+      "home_goalie_mix_html": "",
+      "away_goalie_mix_html": "",
+      "home_factor_pushes": "Special teams & discipline; Recent form",
+      "away_factor_pushes": "Skater quality; Rest & travel; Goaltending; Team strength",
+      "top_deciding_factor_items": [
+        {
+          "label": "Special teams & discipline",
+          "edge_team": "FLA",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
+        },
+        {
+          "label": "Skater quality",
+          "edge_team": "MTL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+        },
+        {
+          "label": "Recent form",
+          "edge_team": "FLA",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
+        },
+        {
+          "label": "Rest & travel",
+          "edge_team": "MTL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+        },
+        {
+          "label": "Goaltending",
+          "edge_team": "MTL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+        }
+      ],
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/FLA_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/MTL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Special teams & discipline (FLA); Skater quality (MTL); Recent form (FLA); Rest & travel (MTL); Goaltending (MTL)",
+      "venue_timezone": "US/Eastern",
+      "venue_utc_offset": "-05:00",
+      "start_time_label": "Jan 2, 2027 1:00 PM EST",
+      "favorite_team": "MTL",
+      "favorite_win_prob": 51.6,
+      "confidence_edge": 3.2,
+      "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
+      "lineup_cutoff_utc": "2027-01-02T16:45:00+00:00",
+      "lineup_status": "estimated",
+      "top_factors": [
+        "Special teams & discipline (FLA)",
+        "Skater quality (MTL)",
+        "Recent form (FLA)",
+        "Rest & travel (MTL)",
+        "Goaltending (MTL)"
+      ],
+      "top_factor_items": [
+        {
+          "label": "Special teams & discipline",
+          "edge_team": "FLA",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
+        },
+        {
+          "label": "Skater quality",
+          "edge_team": "MTL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+        },
+        {
+          "label": "Recent form",
+          "edge_team": "FLA",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg"
+        },
+        {
+          "label": "Rest & travel",
+          "edge_team": "MTL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
+        },
+        {
+          "label": "Goaltending",
+          "edge_team": "MTL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg"
         }
       ]
     }
@@ -6394,7 +5932,7 @@
     }
   ],
   "prediction_window": {
-    "start_utc": "2026-12-31T16:00:00+00:00",
-    "end_utc": "2027-01-02T16:00:00+00:00"
+    "start_utc": "2026-12-31T20:00:00+00:00",
+    "end_utc": "2027-01-02T20:00:00+00:00"
   }
 }
