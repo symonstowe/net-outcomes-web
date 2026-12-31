@@ -4406,22 +4406,22 @@
       "home_team": "OTT",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/PIT_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/OTT_light.svg",
-      "home_win_prob": 64.3,
-      "away_win_prob": 35.7,
+      "home_win_prob": 64.4,
+      "away_win_prob": 35.6,
       "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 22.1,
+      "ot_prob": 22.0,
       "three_way_probs": {
-        "p_reg_home": 0.523845,
-        "p_ot_so": 0.220888,
-        "p_reg_away": 0.255267,
-        "p_home_given_ot": 0.538398,
-        "p_home_ml_3way": 0.642771
+        "p_reg_home": 0.525528,
+        "p_ot_so": 0.220461,
+        "p_reg_away": 0.254011,
+        "p_home_given_ot": 0.538803,
+        "p_home_ml_3way": 0.644313
       },
-      "p_home_m15": 0.416683,
-      "p_away_m15": 0.178603,
-      "p_over_55": 0.544614,
-      "p_over_65": 0.433025,
-      "joint_exp_total": 6.0973,
+      "p_home_m15": 0.418375,
+      "p_away_m15": 0.177629,
+      "p_over_55": 0.54583,
+      "p_over_65": 0.434146,
+      "joint_exp_total": 6.1041,
       "home_expected_goals": 3.5,
       "away_expected_goals": 2.6,
       "home_pp_minutes": 4.9,
@@ -4474,15 +4474,19 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 31, 2026 2:00 PM EST",
       "favorite_team": "OTT",
-      "favorite_win_prob": 64.3,
-      "confidence_edge": 28.6,
-      "forecast_as_of_utc": "2026-12-31T18:33:45.015507+00:00",
+      "favorite_win_prob": 64.4,
+      "confidence_edge": 28.8,
+      "forecast_as_of_utc": "2026-12-31T18:41:51.325111+00:00",
       "lineup_cutoff_utc": "2026-12-31T17:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "evidence_utc": "2026-12-31T18:33:20.135757+00:00",
+        "evidence_utc": "2026-12-31T18:41:23.733894+00:00",
         "source": "nhl_pregame",
         "skaters": {
+          "OTT": {
+            "in": [],
+            "out": []
+          },
           "PIT": {
             "in": [
               8479398,
@@ -4499,7 +4503,7 @@
         "forecast_as_of_utc": "2026-12-31T17:06:17.926015+00:00",
         "home_win_prob": 64.8,
         "away_win_prob": 35.2,
-        "home_change_pct_points": -0.5
+        "home_change_pct_points": -0.4
       },
       "top_factors": [
         "Team strength (OTT)",
@@ -4544,22 +4548,22 @@
       "home_team": "DET",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CAR_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-      "home_win_prob": 28.5,
-      "away_win_prob": 71.5,
+      "home_win_prob": 28.1,
+      "away_win_prob": 71.9,
       "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 19.8,
+      "ot_prob": 19.7,
       "three_way_probs": {
-        "p_reg_home": 0.197636,
-        "p_ot_so": 0.198248,
-        "p_reg_away": 0.604117,
-        "p_home_given_ot": 0.441454,
-        "p_home_ml_3way": 0.285153
+        "p_reg_home": 0.194041,
+        "p_ot_so": 0.196823,
+        "p_reg_away": 0.609136,
+        "p_home_given_ot": 0.44014,
+        "p_home_ml_3way": 0.280671
       },
-      "p_home_m15": 0.132942,
-      "p_away_m15": 0.495735,
-      "p_over_55": 0.565786,
-      "p_over_65": 0.449267,
-      "joint_exp_total": 6.2064,
+      "p_home_m15": 0.130215,
+      "p_away_m15": 0.500917,
+      "p_over_55": 0.566814,
+      "p_over_65": 0.449925,
+      "joint_exp_total": 6.2114,
       "home_expected_goals": 2.4,
       "away_expected_goals": 3.8,
       "home_pp_minutes": 4.9,
@@ -4612,16 +4616,26 @@
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 31, 2026 2:00 PM EST",
       "favorite_team": "CAR",
-      "favorite_win_prob": 71.5,
-      "confidence_edge": 43.0,
-      "forecast_as_of_utc": "2026-12-31T18:37:40.817081+00:00",
+      "favorite_win_prob": 71.9,
+      "confidence_edge": 43.8,
+      "forecast_as_of_utc": "2026-12-31T18:41:51.325111+00:00",
       "lineup_cutoff_utc": "2026-12-31T17:45:00+00:00",
-      "lineup_status": "unverified",
+      "lineup_status": "final",
+      "lineup_update": {
+        "evidence_utc": "2026-12-31T18:40:08.881301+00:00",
+        "source": "nhl_pregame",
+        "skaters": {
+          "CAR": {
+            "in": [],
+            "out": []
+          }
+        }
+      },
       "before_lineups": {
         "forecast_as_of_utc": "2026-12-31T16:46:40.881022+00:00",
         "home_win_prob": 28.7,
         "away_win_prob": 71.3,
-        "home_change_pct_points": -0.2
+        "home_change_pct_points": -0.6
       },
       "top_factors": [
         "Team strength (CAR)",
