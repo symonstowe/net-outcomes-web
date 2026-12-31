@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31 22:47 UTC",
-  "last_updated_utc": "2026-12-31 22:47 UTC",
-  "last_updated_iso": "2026-12-31T22:47:57.295999+00:00",
+  "generated_at": "2026-12-31 22:54 UTC",
+  "last_updated_utc": "2026-12-31 22:54 UTC",
+  "last_updated_iso": "2026-12-31T22:54:58.545975+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -105,22 +105,22 @@
         "home_team": "UTA",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027",
-        "home_win_prob": 38.2,
-        "away_win_prob": 61.8,
+        "home_win_prob": 37.6,
+        "away_win_prob": 62.4,
         "probability_model": "joint-v3.9/20262027",
-        "ot_prob": 21.8,
+        "ot_prob": 21.7,
         "three_way_probs": {
-          "p_reg_home": 0.279143,
-          "p_ot_so": 0.218177,
-          "p_reg_away": 0.502679,
-          "p_home_given_ot": 0.469775,
-          "p_home_ml_3way": 0.381638
+          "p_reg_home": 0.273988,
+          "p_ot_so": 0.217346,
+          "p_reg_away": 0.508665,
+          "p_home_given_ot": 0.468213,
+          "p_home_ml_3way": 0.375753
         },
-        "p_home_m15": 0.201492,
-        "p_away_m15": 0.40146,
-        "p_over_55": 0.626845,
-        "p_over_65": 0.517956,
-        "joint_exp_total": 6.6007,
+        "p_home_m15": 0.19719,
+        "p_away_m15": 0.407166,
+        "p_over_55": 0.625979,
+        "p_over_65": 0.516801,
+        "joint_exp_total": 6.5943,
         "home_expected_goals": 2.9,
         "away_expected_goals": 3.7,
         "home_pp_minutes": 4.9,
@@ -173,16 +173,30 @@
         "venue_utc_offset": "-07:00",
         "start_time_label": "Dec 31, 2026 4:00 PM MST",
         "favorite_team": "COL",
-        "favorite_win_prob": 61.8,
-        "confidence_edge": 23.6,
-        "forecast_as_of_utc": "2026-12-31T22:47:57.295999+00:00",
+        "favorite_win_prob": 62.4,
+        "confidence_edge": 24.8,
+        "forecast_as_of_utc": "2026-12-31T22:54:58.545975+00:00",
         "lineup_cutoff_utc": "2026-12-31T21:45:00+00:00",
-        "lineup_status": "unverified",
+        "lineup_status": "final",
+        "lineup_update": {
+          "evidence_utc": "2026-12-31T22:54:04.806301+00:00",
+          "source": "nhl_pregame",
+          "skaters": {
+            "UTA": {
+              "in": [],
+              "out": []
+            },
+            "COL": {
+              "in": [],
+              "out": []
+            }
+          }
+        },
         "before_lineups": {
           "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
           "home_win_prob": 38.4,
           "away_win_prob": 61.6,
-          "home_change_pct_points": -0.2
+          "home_change_pct_points": -0.8
         }
       },
       {
