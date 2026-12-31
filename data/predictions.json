@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31 14:00 UTC",
-  "last_updated_utc": "2026-12-31 14:00 UTC",
-  "last_updated_iso": "2026-12-31T14:00:14.645497+00:00",
+  "generated_at": "2026-12-31 16:23 UTC",
+  "last_updated_utc": "2026-12-31 16:23 UTC",
+  "last_updated_iso": "2026-12-31T16:23:51.447872+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -263,24 +263,24 @@
         "home_team": "CBJ",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg",
-        "home_win_prob": 46.3,
-        "away_win_prob": 53.7,
+        "home_win_prob": 44.4,
+        "away_win_prob": 55.6,
         "probability_model": "joint-v3.9/20262027",
-        "ot_prob": 22.0,
+        "ot_prob": 21.5,
         "three_way_probs": {
-          "p_reg_home": 0.355131,
-          "p_ot_so": 0.219814,
-          "p_reg_away": 0.425055,
-          "p_home_given_ot": 0.490778,
-          "p_home_ml_3way": 0.463011
+          "p_reg_home": 0.338872,
+          "p_ot_so": 0.215329,
+          "p_reg_away": 0.4458,
+          "p_home_given_ot": 0.48616,
+          "p_home_ml_3way": 0.443556
         },
-        "p_home_m15": 0.265151,
-        "p_away_m15": 0.327509,
-        "p_over_55": 0.64365,
-        "p_over_65": 0.537897,
-        "joint_exp_total": 6.7189,
-        "home_expected_goals": 3.2,
-        "away_expected_goals": 3.5,
+        "p_home_m15": 0.252289,
+        "p_away_m15": 0.34802,
+        "p_over_55": 0.674633,
+        "p_over_65": 0.570875,
+        "joint_exp_total": 6.9293,
+        "home_expected_goals": 3.3,
+        "away_expected_goals": 3.6,
         "home_pp_minutes": 4.8,
         "away_pp_minutes": 4.5,
         "simulated_home_pp_minutes": 4.8,
@@ -292,11 +292,11 @@
         "away_rest_hours": 22.0,
         "home_travel_48h_km": 984.6,
         "away_travel_48h_km": 790.4,
-        "home_goalie_mix": "Jet Greaves (95%), Cam Talbot (5%)",
+        "home_goalie_mix": "Cam Talbot (97% · confirmed), Jet Greaves (3%)",
         "away_goalie_mix": "Charlie Lindgren (99% · confirmed), Logan Thompson (1%)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
-        "home_factor_pushes": "Goaltending; Rest & travel",
+        "home_factor_pushes": "Rest & travel; Goaltending",
         "away_factor_pushes": "Skater quality; Team strength; Recent form; Special teams & discipline",
         "top_deciding_factor_items": [
           {
@@ -310,11 +310,6 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
           },
           {
-            "label": "Goaltending",
-            "edge_team": "CBJ",
-            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
-          },
-          {
             "label": "Recent form",
             "edge_team": "WSH",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/WSH_light.svg"
@@ -323,17 +318,22 @@
             "label": "Rest & travel",
             "edge_team": "CBJ",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
+          },
+          {
+            "label": "Goaltending",
+            "edge_team": "CBJ",
+            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Skater quality (WSH); Team strength (WSH); Goaltending (CBJ); Recent form (WSH); Rest & travel (CBJ)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/WSH_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/CBJ_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Skater quality (WSH); Team strength (WSH); Recent form (WSH); Rest & travel (CBJ); Goaltending (CBJ)",
         "venue_timezone": "US/Eastern",
         "venue_utc_offset": "-05:00",
         "start_time_label": "Dec 31, 2026 2:00 PM EST",
         "favorite_team": "WSH",
-        "favorite_win_prob": 53.7,
-        "confidence_edge": 7.4,
-        "forecast_as_of_utc": "2026-12-31T13:00:14.758806+00:00",
+        "favorite_win_prob": 55.6,
+        "confidence_edge": 11.2,
+        "forecast_as_of_utc": "2026-12-31T16:23:51.447872+00:00",
         "lineup_cutoff_utc": "2026-12-31T17:45:00+00:00",
         "lineup_status": "estimated"
       },
