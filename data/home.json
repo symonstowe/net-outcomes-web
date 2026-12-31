@@ -4972,28 +4972,28 @@
       "home_team": "VGK",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/STL_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/VGK_light.svg",
-      "home_win_prob": 64.7,
-      "away_win_prob": 35.3,
+      "home_win_prob": 65.2,
+      "away_win_prob": 34.8,
       "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 21.1,
+      "ot_prob": 21.0,
       "three_way_probs": {
-        "p_reg_home": 0.534038,
-        "p_ot_so": 0.210763,
-        "p_reg_away": 0.255199,
-        "p_home_given_ot": 0.537276,
-        "p_home_ml_3way": 0.647276
+        "p_reg_home": 0.539294,
+        "p_ot_so": 0.209607,
+        "p_reg_away": 0.2511,
+        "p_home_given_ot": 0.538529,
+        "p_home_ml_3way": 0.652173
       },
-      "p_home_m15": 0.433606,
-      "p_away_m15": 0.182889,
-      "p_over_55": 0.655599,
-      "p_over_65": 0.54716,
-      "joint_exp_total": 6.7856,
+      "p_home_m15": 0.438857,
+      "p_away_m15": 0.179595,
+      "p_over_55": 0.657534,
+      "p_over_65": 0.548994,
+      "joint_exp_total": 6.7978,
       "home_expected_goals": 3.9,
       "away_expected_goals": 2.9,
       "home_pp_minutes": 4.9,
-      "away_pp_minutes": 4.5,
+      "away_pp_minutes": 4.4,
       "simulated_home_pp_minutes": 4.9,
-      "simulated_away_pp_minutes": 4.5,
+      "simulated_away_pp_minutes": 4.4,
       "penalty_model": "",
       "home_rest_days": 1,
       "away_rest_days": 1,
@@ -5040,15 +5040,23 @@
       "venue_utc_offset": "-08:00",
       "start_time_label": "Dec 31, 2026 12:00 PM PST",
       "favorite_team": "VGK",
-      "favorite_win_prob": 64.7,
-      "confidence_edge": 29.4,
-      "forecast_as_of_utc": "2026-12-31T19:47:25.033028+00:00",
+      "favorite_win_prob": 65.2,
+      "confidence_edge": 30.4,
+      "forecast_as_of_utc": "2026-12-31T19:50:15.037693+00:00",
       "lineup_cutoff_utc": "2026-12-31T18:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "evidence_utc": "2026-12-31T19:35:18.952142+00:00",
+        "evidence_utc": "2026-12-31T19:49:52.973369+00:00",
         "source": "nhl_pregame",
         "skaters": {
+          "VGK": {
+            "in": [
+              8479550
+            ],
+            "out": [
+              8480007
+            ]
+          },
           "STL": {
             "in": [
               8477527
@@ -5063,7 +5071,7 @@
         "forecast_as_of_utc": "2026-12-31T16:46:40.881022+00:00",
         "home_win_prob": 61.6,
         "away_win_prob": 38.4,
-        "home_change_pct_points": 3.1
+        "home_change_pct_points": 3.6
       },
       "top_factors": [
         "Special teams & discipline (VGK)",
