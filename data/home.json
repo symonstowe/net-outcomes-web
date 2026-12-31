@@ -6654,10 +6654,15 @@
       "favorite_team": "LAK",
       "favorite_win_prob": 67.2,
       "confidence_edge": 34.4,
-      "forecast_as_of_utc": "2026-12-31T01:02:45.323537+00:00",
+      "forecast_as_of_utc": "2026-12-31T01:46:05.965792+00:00",
       "lineup_cutoff_utc": "2026-12-31T01:45:00+00:00",
       "lineup_status": "unverified",
-      "lineup_checked_at_utc": "2026-12-31T01:45:09.772156+00:00",
+      "before_lineups": {
+        "forecast_as_of_utc": "2026-12-31T01:02:45.323537+00:00",
+        "home_win_prob": 67.2,
+        "away_win_prob": 32.8,
+        "home_change_pct_points": 0.0
+      },
       "top_factors": [
         "Team strength (LAK)",
         "Goaltending (LAK)",
