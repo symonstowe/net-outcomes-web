@@ -4986,23 +4986,23 @@
       "home_team": "UTA",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027",
-      "home_win_prob": 38.0,
-      "away_win_prob": 62.0,
+      "home_win_prob": 37.6,
+      "away_win_prob": 62.4,
       "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 21.6,
+      "ot_prob": 21.7,
       "three_way_probs": {
-        "p_reg_home": 0.277989,
-        "p_ot_so": 0.2164,
-        "p_reg_away": 0.505612,
-        "p_home_given_ot": 0.469478,
-        "p_home_ml_3way": 0.379584
+        "p_reg_home": 0.274048,
+        "p_ot_so": 0.217271,
+        "p_reg_away": 0.508681,
+        "p_home_given_ot": 0.468234,
+        "p_home_ml_3way": 0.375782
       },
-      "p_home_m15": 0.200994,
-      "p_away_m15": 0.404947,
-      "p_over_55": 0.640445,
-      "p_over_65": 0.532218,
-      "joint_exp_total": 6.689,
-      "home_expected_goals": 3.0,
+      "p_home_m15": 0.197264,
+      "p_away_m15": 0.407218,
+      "p_over_55": 0.626726,
+      "p_over_65": 0.517586,
+      "joint_exp_total": 6.5991,
+      "home_expected_goals": 2.9,
       "away_expected_goals": 3.7,
       "home_pp_minutes": 4.9,
       "away_pp_minutes": 4.7,
@@ -5016,7 +5016,7 @@
       "home_travel_48h_km": 0.0,
       "away_travel_48h_km": 595.7,
       "home_goalie_mix": "Karel Vejmelka (99% · confirmed), Sebastian Cossa (1%)",
-      "away_goalie_mix": "Ilya Nabokov (53%), Scott Wedgewood (47%)",
+      "away_goalie_mix": "Scott Wedgewood (98% · confirmed), Ilya Nabokov (2%)",
       "home_goalie_mix_html": "",
       "away_goalie_mix_html": "",
       "home_factor_pushes": "Goaltending",
@@ -5043,20 +5043,20 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
         },
         {
-          "label": "Goaltending",
-          "edge_team": "UTA",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027"
+          "label": "Special teams & discipline",
+          "edge_team": "COL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Skater quality (COL); Team strength (COL); Recent form (COL); Rest & travel (COL); Goaltending (UTA)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/COL_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Skater quality (COL); Team strength (COL); Recent form (COL); Rest & travel (COL); Special teams & discipline (COL)",
       "venue_timezone": "America/Denver",
       "venue_utc_offset": "-07:00",
       "start_time_label": "Dec 31, 2026 4:00 PM MST",
       "favorite_team": "COL",
-      "favorite_win_prob": 62.0,
-      "confidence_edge": 24.0,
-      "forecast_as_of_utc": "2026-12-31T11:44:56.061880+00:00",
+      "favorite_win_prob": 62.4,
+      "confidence_edge": 24.8,
+      "forecast_as_of_utc": "2026-12-31T13:53:37.737361+00:00",
       "lineup_cutoff_utc": "2026-12-31T21:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5064,7 +5064,7 @@
         "Team strength (COL)",
         "Recent form (COL)",
         "Rest & travel (COL)",
-        "Goaltending (UTA)"
+        "Special teams & discipline (COL)"
       ],
       "top_factor_items": [
         {
@@ -5088,9 +5088,9 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
         },
         {
-          "label": "Goaltending",
-          "edge_team": "UTA",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/UTA_light.svg?season=20262027"
+          "label": "Special teams & discipline",
+          "edge_team": "COL",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/COL_light.svg"
         }
       ]
     },
