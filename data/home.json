@@ -4688,27 +4688,27 @@
       "home_team": "TBL",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/TBL_light.svg",
-      "home_win_prob": 49.0,
-      "away_win_prob": 51.0,
+      "home_win_prob": 50.2,
+      "away_win_prob": 49.8,
       "probability_model": "joint-v3.9/20262027",
       "ot_prob": 24.1,
       "three_way_probs": {
-        "p_reg_home": 0.37043,
-        "p_ot_so": 0.240618,
-        "p_reg_away": 0.388952,
-        "p_home_given_ot": 0.497337,
-        "p_home_ml_3way": 0.490098
+        "p_reg_home": 0.381865,
+        "p_ot_so": 0.240596,
+        "p_reg_away": 0.377539,
+        "p_home_given_ot": 0.500622,
+        "p_home_ml_3way": 0.502313
       },
-      "p_home_m15": 0.275214,
-      "p_away_m15": 0.291518,
-      "p_over_55": 0.512919,
-      "p_over_65": 0.405826,
-      "joint_exp_total": 5.9276,
-      "home_expected_goals": 2.9,
+      "p_home_m15": 0.285288,
+      "p_away_m15": 0.281479,
+      "p_over_55": 0.513639,
+      "p_over_65": 0.406538,
+      "joint_exp_total": 5.9317,
+      "home_expected_goals": 3.0,
       "away_expected_goals": 3.0,
-      "home_pp_minutes": 5.0,
+      "home_pp_minutes": 4.9,
       "away_pp_minutes": 4.6,
-      "simulated_home_pp_minutes": 5.0,
+      "simulated_home_pp_minutes": 4.9,
       "simulated_away_pp_minutes": 4.6,
       "penalty_model": "",
       "home_rest_days": 1,
@@ -4755,14 +4755,14 @@
       "venue_timezone": "US/Eastern",
       "venue_utc_offset": "-05:00",
       "start_time_label": "Dec 31, 2026 2:00 PM EST",
-      "favorite_team": "MTL",
-      "favorite_win_prob": 51.0,
-      "confidence_edge": 2.0,
-      "forecast_as_of_utc": "2026-12-31T18:46:02.854208+00:00",
+      "favorite_team": "TBL",
+      "favorite_win_prob": 50.2,
+      "confidence_edge": 0.4,
+      "forecast_as_of_utc": "2026-12-31T18:52:18.780352+00:00",
       "lineup_cutoff_utc": "2026-12-31T17:45:00+00:00",
       "lineup_status": "final",
       "lineup_update": {
-        "evidence_utc": "2026-12-31T18:42:34.712280+00:00",
+        "evidence_utc": "2026-12-31T18:51:45.115166+00:00",
         "source": "nhl_pregame",
         "skaters": {
           "TBL": {
@@ -4774,6 +4774,16 @@
               8476453,
               8481720
             ]
+          },
+          "MTL": {
+            "in": [
+              8482132,
+              8484220
+            ],
+            "out": [
+              8480074,
+              8483686
+            ]
           }
         }
       },
@@ -4781,7 +4791,7 @@
         "forecast_as_of_utc": "2026-12-31T17:02:15.083341+00:00",
         "home_win_prob": 48.2,
         "away_win_prob": 51.8,
-        "home_change_pct_points": 0.8
+        "home_change_pct_points": 2.0
       },
       "top_factors": [
         "Skater quality (MTL)",
@@ -5206,17 +5216,17 @@
       "probability_model": "joint-v3.9/20262027",
       "ot_prob": 22.0,
       "three_way_probs": {
-        "p_reg_home": 0.292368,
-        "p_ot_so": 0.219845,
-        "p_reg_away": 0.487788,
-        "p_home_given_ot": 0.47319,
-        "p_home_ml_3way": 0.396396
+        "p_reg_home": 0.292009,
+        "p_ot_so": 0.219941,
+        "p_reg_away": 0.48805,
+        "p_home_given_ot": 0.473081,
+        "p_home_ml_3way": 0.396058
       },
-      "p_home_m15": 0.210045,
-      "p_away_m15": 0.383738,
-      "p_over_55": 0.594779,
-      "p_over_65": 0.485321,
-      "joint_exp_total": 6.4016,
+      "p_home_m15": 0.2097,
+      "p_away_m15": 0.383921,
+      "p_over_55": 0.593461,
+      "p_over_65": 0.483958,
+      "joint_exp_total": 6.3934,
       "home_expected_goals": 2.9,
       "away_expected_goals": 3.5,
       "home_pp_minutes": 4.7,
@@ -5230,7 +5240,7 @@
       "away_rest_hours": 73.0,
       "home_travel_48h_km": 0.0,
       "away_travel_48h_km": 0.0,
-      "home_goalie_mix": "Dustin Wolf (99% · confirmed), Devin Cooley (1%)",
+      "home_goalie_mix": "Dustin Wolf (100% · confirmed)",
       "away_goalie_mix": "Stuart Skinner (99% · confirmed), Domenic DiVincentiis (1%)",
       "home_goalie_mix_html": "",
       "away_goalie_mix_html": "",
@@ -5271,7 +5281,7 @@
       "favorite_team": "WPG",
       "favorite_win_prob": 60.4,
       "confidence_edge": 20.8,
-      "forecast_as_of_utc": "2026-12-31T17:41:05.820619+00:00",
+      "forecast_as_of_utc": "2026-12-31T18:52:18.780352+00:00",
       "lineup_cutoff_utc": "2026-12-31T23:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
