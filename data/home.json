@@ -4892,10 +4892,15 @@
       "favorite_team": "MIN",
       "favorite_win_prob": 76.1,
       "confidence_edge": 52.2,
-      "forecast_as_of_utc": "2027-01-01T21:36:08.789685+00:00",
+      "forecast_as_of_utc": "2027-01-01T21:46:32.301716+00:00",
       "lineup_cutoff_utc": "2027-01-01T21:45:00+00:00",
       "lineup_status": "unverified",
-      "lineup_checked_at_utc": "2027-01-01T21:45:08.220167+00:00",
+      "before_lineups": {
+        "forecast_as_of_utc": "2027-01-01T21:36:08.789685+00:00",
+        "home_win_prob": 23.9,
+        "away_win_prob": 76.1,
+        "home_change_pct_points": 0.0
+      },
       "top_factors": [
         "Skater quality (MIN)",
         "Team strength (MIN)",
