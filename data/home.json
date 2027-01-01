@@ -4833,19 +4833,19 @@
       "home_win_prob": 50.2,
       "away_win_prob": 49.8,
       "probability_model": "joint-v3.9/20262027",
-      "ot_prob": 23.6,
+      "ot_prob": 23.7,
       "three_way_probs": {
-        "p_reg_home": 0.383981,
-        "p_ot_so": 0.236031,
-        "p_reg_away": 0.379988,
-        "p_home_given_ot": 0.500559,
-        "p_home_ml_3way": 0.502128
+        "p_reg_home": 0.383375,
+        "p_ot_so": 0.236933,
+        "p_reg_away": 0.379692,
+        "p_home_given_ot": 0.500519,
+        "p_home_ml_3way": 0.501965
       },
-      "p_home_m15": 0.288883,
-      "p_away_m15": 0.285351,
-      "p_over_55": 0.553395,
-      "p_over_65": 0.445464,
-      "joint_exp_total": 6.1594,
+      "p_home_m15": 0.288005,
+      "p_away_m15": 0.284749,
+      "p_over_55": 0.545464,
+      "p_over_65": 0.437613,
+      "joint_exp_total": 6.1133,
       "home_expected_goals": 3.1,
       "away_expected_goals": 3.1,
       "home_pp_minutes": 4.9,
@@ -4860,7 +4860,7 @@
       "home_travel_48h_km": 0.0,
       "away_travel_48h_km": 0.0,
       "home_goalie_mix": "Alex Nedeljkovic (100% · confirmed)",
-      "away_goalie_mix": "Joseph Woll (95%), Dan Vladar (5%)",
+      "away_goalie_mix": "Joseph Woll (99% · confirmed), Dan Vladar (1%)",
       "home_goalie_mix_html": "",
       "away_goalie_mix_html": "",
       "home_factor_pushes": "Skater quality; Special teams & discipline",
@@ -4877,14 +4877,14 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
         },
         {
-          "label": "Special teams & discipline",
-          "edge_team": "SJS",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-        },
-        {
           "label": "Goaltending",
           "edge_team": "PHI",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
+        },
+        {
+          "label": "Special teams & discipline",
+          "edge_team": "SJS",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
         },
         {
           "label": "Recent form",
@@ -4892,22 +4892,22 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
         }
       ],
-      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-      "top_deciding_factors": "Skater quality (SJS); Team strength (PHI); Special teams & discipline (SJS); Goaltending (PHI); Recent form (PHI)",
+      "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/SJS_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Recent form</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/PHI_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+      "top_deciding_factors": "Skater quality (SJS); Team strength (PHI); Goaltending (PHI); Special teams & discipline (SJS); Recent form (PHI)",
       "venue_timezone": "US/Pacific",
       "venue_utc_offset": "-08:00",
       "start_time_label": "Jan 1, 2027 1:00 PM PST",
       "favorite_team": "SJS",
       "favorite_win_prob": 50.2,
       "confidence_edge": 0.4,
-      "forecast_as_of_utc": "2027-01-01T19:12:56.782845+00:00",
+      "forecast_as_of_utc": "2027-01-01T19:36:05.478384+00:00",
       "lineup_cutoff_utc": "2027-01-01T19:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
         "Skater quality (SJS)",
         "Team strength (PHI)",
-        "Special teams & discipline (SJS)",
         "Goaltending (PHI)",
+        "Special teams & discipline (SJS)",
         "Recent form (PHI)"
       ],
       "top_factor_items": [
@@ -4922,14 +4922,14 @@
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
         },
         {
-          "label": "Special teams & discipline",
-          "edge_team": "SJS",
-          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
-        },
-        {
           "label": "Goaltending",
           "edge_team": "PHI",
           "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/PHI_light.svg"
+        },
+        {
+          "label": "Special teams & discipline",
+          "edge_team": "SJS",
+          "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/SJS_light.svg"
         },
         {
           "label": "Recent form",
