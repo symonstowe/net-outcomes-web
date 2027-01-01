@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01 19:46 UTC",
-  "last_updated_utc": "2027-01-01 19:46 UTC",
-  "last_updated_iso": "2027-01-01T19:46:30.951059+00:00",
+  "generated_at": "2027-01-01 19:50 UTC",
+  "last_updated_utc": "2027-01-01 19:50 UTC",
+  "last_updated_iso": "2027-01-01T19:50:30.901127+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -127,22 +127,22 @@
         "home_team": "CHI",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/BOS_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/CHI_light.svg",
-        "home_win_prob": 41.2,
-        "away_win_prob": 58.8,
+        "home_win_prob": 40.6,
+        "away_win_prob": 59.4,
         "probability_model": "joint-v3.9/20262027",
-        "ot_prob": 22.1,
+        "ot_prob": 21.9,
         "three_way_probs": {
-          "p_reg_home": 0.306986,
-          "p_ot_so": 0.220696,
-          "p_reg_away": 0.472317,
-          "p_home_given_ot": 0.477747,
-          "p_home_ml_3way": 0.412423
+          "p_reg_home": 0.302059,
+          "p_ot_so": 0.218967,
+          "p_reg_away": 0.478974,
+          "p_home_given_ot": 0.476311,
+          "p_home_ml_3way": 0.406355
         },
-        "p_home_m15": 0.224013,
-        "p_away_m15": 0.371503,
-        "p_over_55": 0.623222,
-        "p_over_65": 0.515278,
-        "joint_exp_total": 6.5815,
+        "p_home_m15": 0.220203,
+        "p_away_m15": 0.378235,
+        "p_over_55": 0.632757,
+        "p_over_65": 0.5251,
+        "joint_exp_total": 6.6425,
         "home_expected_goals": 3.0,
         "away_expected_goals": 3.6,
         "home_pp_minutes": 4.9,
@@ -195,13 +195,13 @@
         "venue_utc_offset": "-06:00",
         "start_time_label": "Jan 1, 2027 2:00 PM CST",
         "favorite_team": "BOS",
-        "favorite_win_prob": 58.8,
-        "confidence_edge": 17.6,
-        "forecast_as_of_utc": "2027-01-01T19:46:30.951059+00:00",
+        "favorite_win_prob": 59.4,
+        "confidence_edge": 18.8,
+        "forecast_as_of_utc": "2027-01-01T19:50:30.901127+00:00",
         "lineup_cutoff_utc": "2027-01-01T18:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "evidence_utc": "2027-01-01T19:31:41.540509+00:00",
+          "evidence_utc": "2027-01-01T19:50:09.123937+00:00",
           "source": "nhl_pregame",
           "skaters": {
             "CHI": {
@@ -213,12 +213,8 @@
               ]
             },
             "BOS": {
-              "in": [
-                8480887
-              ],
-              "out": [
-                8483489
-              ]
+              "in": [],
+              "out": []
             }
           }
         },
@@ -226,7 +222,7 @@
           "forecast_as_of_utc": "2027-01-01T16:19:30.621728+00:00",
           "home_win_prob": 40.8,
           "away_win_prob": 59.2,
-          "home_change_pct_points": 0.4
+          "home_change_pct_points": -0.2
         }
       },
       {
