@@ -4810,22 +4810,22 @@
       "home_team": "DAL",
       "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NYR_light.svg",
       "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DAL_light.svg",
-      "home_win_prob": 53.0,
-      "away_win_prob": 47.0,
+      "home_win_prob": 53.9,
+      "away_win_prob": 46.1,
       "probability_model": "joint-v3.9/20262027",
       "ot_prob": 23.6,
       "three_way_probs": {
-        "p_reg_home": 0.409615,
-        "p_ot_so": 0.236045,
-        "p_reg_away": 0.354341,
-        "p_home_given_ot": 0.50801,
-        "p_home_ml_3way": 0.529528
+        "p_reg_home": 0.418488,
+        "p_ot_so": 0.236184,
+        "p_reg_away": 0.345328,
+        "p_home_given_ot": 0.510641,
+        "p_home_ml_3way": 0.539093
       },
-      "p_home_m15": 0.306347,
-      "p_away_m15": 0.257971,
-      "p_over_55": 0.493698,
-      "p_over_65": 0.387154,
-      "joint_exp_total": 5.8197,
+      "p_home_m15": 0.314049,
+      "p_away_m15": 0.250051,
+      "p_over_55": 0.488804,
+      "p_over_65": 0.382372,
+      "joint_exp_total": 5.7923,
       "home_expected_goals": 3.0,
       "away_expected_goals": 2.8,
       "home_pp_minutes": 4.8,
@@ -4878,16 +4878,30 @@
       "venue_utc_offset": "-06:00",
       "start_time_label": "Dec 31, 2026 8:00 PM CST",
       "favorite_team": "DAL",
-      "favorite_win_prob": 53.0,
-      "confidence_edge": 6.0,
-      "forecast_as_of_utc": "2027-01-01T01:47:47.452116+00:00",
+      "favorite_win_prob": 53.9,
+      "confidence_edge": 7.8,
+      "forecast_as_of_utc": "2027-01-01T01:55:49.660311+00:00",
       "lineup_cutoff_utc": "2027-01-01T00:45:00+00:00",
-      "lineup_status": "unverified",
+      "lineup_status": "final",
+      "lineup_update": {
+        "evidence_utc": "2027-01-01T01:53:05.869744+00:00",
+        "source": "nhl_pregame",
+        "skaters": {
+          "NYR": {
+            "in": [
+              8480813
+            ],
+            "out": [
+              8484136
+            ]
+          }
+        }
+      },
       "before_lineups": {
         "forecast_as_of_utc": "2026-12-31T20:21:38.168365+00:00",
         "home_win_prob": 53.4,
         "away_win_prob": 46.6,
-        "home_change_pct_points": -0.4
+        "home_change_pct_points": 0.5
       },
       "top_factors": [
         "Skater quality (NYR)",
