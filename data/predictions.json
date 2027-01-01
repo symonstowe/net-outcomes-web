@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01 18:48 UTC",
-  "last_updated_utc": "2027-01-01 18:48 UTC",
-  "last_updated_iso": "2027-01-01T18:48:07.782398+00:00",
+  "generated_at": "2027-01-01 18:54 UTC",
+  "last_updated_utc": "2027-01-01 18:54 UTC",
+  "last_updated_iso": "2027-01-01T18:54:31.996019+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -17,22 +17,22 @@
         "home_team": "NSH",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NSH_light.svg",
-        "home_win_prob": 42.3,
-        "away_win_prob": 57.7,
+        "home_win_prob": 41.2,
+        "away_win_prob": 58.8,
         "probability_model": "joint-v3.9/20262027",
-        "ot_prob": 22.4,
+        "ot_prob": 22.3,
         "three_way_probs": {
-          "p_reg_home": 0.315266,
-          "p_ot_so": 0.223939,
-          "p_reg_away": 0.460795,
-          "p_home_given_ot": 0.480519,
-          "p_home_ml_3way": 0.422873
+          "p_reg_home": 0.305813,
+          "p_ot_so": 0.222729,
+          "p_reg_away": 0.471458,
+          "p_home_given_ot": 0.477805,
+          "p_home_ml_3way": 0.412234
         },
-        "p_home_m15": 0.232599,
-        "p_away_m15": 0.362753,
-        "p_over_55": 0.633468,
-        "p_over_65": 0.526267,
-        "joint_exp_total": 6.6482,
+        "p_home_m15": 0.224585,
+        "p_away_m15": 0.372797,
+        "p_over_55": 0.634231,
+        "p_over_65": 0.526774,
+        "joint_exp_total": 6.6521,
         "home_expected_goals": 3.1,
         "away_expected_goals": 3.6,
         "home_pp_minutes": 5.0,
@@ -85,16 +85,30 @@
         "venue_utc_offset": "-06:00",
         "start_time_label": "Jan 1, 2027 1:00 PM CST",
         "favorite_team": "FLA",
-        "favorite_win_prob": 57.7,
-        "confidence_edge": 15.4,
-        "forecast_as_of_utc": "2027-01-01T18:46:07.182219+00:00",
+        "favorite_win_prob": 58.8,
+        "confidence_edge": 17.6,
+        "forecast_as_of_utc": "2027-01-01T18:54:31.996019+00:00",
         "lineup_cutoff_utc": "2027-01-01T17:45:00+00:00",
-        "lineup_status": "unverified",
+        "lineup_status": "final",
+        "lineup_update": {
+          "evidence_utc": "2027-01-01T18:54:18.185665+00:00",
+          "source": "nhl_pregame",
+          "skaters": {
+            "FLA": {
+              "in": [
+                8475462
+              ],
+              "out": [
+                8475179
+              ]
+            }
+          }
+        },
         "before_lineups": {
           "forecast_as_of_utc": "2027-01-01T17:25:45.578666+00:00",
           "home_win_prob": 42.6,
           "away_win_prob": 57.4,
-          "home_change_pct_points": -0.3
+          "home_change_pct_points": -1.4
         }
       },
       {
