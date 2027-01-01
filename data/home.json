@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01 07:01 UTC",
-  "last_updated_utc": "2027-01-01 07:01 UTC",
-  "last_updated_iso": "2027-01-01T07:01:00.407002+00:00",
+  "generated_at": "2027-01-01 07:46 UTC",
+  "last_updated_utc": "2027-01-01 07:46 UTC",
+  "last_updated_iso": "2027-01-01T07:46:30.865864+00:00",
   "season_label": "2026-2027",
   "model_performance": {
     "lookback_days": 30,
@@ -383,7 +383,7 @@
   ],
   "playoff_bracket": {
     "playoffs": {
-      "built_at": "2027-01-01T06:46:25.000060+00:00",
+      "built_at": "2027-01-01T07:37:23.621581+00:00",
       "season": 20262027,
       "season_year": 2027,
       "mode": "in_season",
@@ -4391,17 +4391,17 @@
       "probability_model": "joint-v3.9/20262027",
       "ot_prob": 22.8,
       "three_way_probs": {
-        "p_reg_home": 0.30675,
-        "p_ot_so": 0.228033,
-        "p_reg_away": 0.465217,
-        "p_home_given_ot": 0.478163,
-        "p_home_ml_3way": 0.415787
+        "p_reg_home": 0.306527,
+        "p_ot_so": 0.228176,
+        "p_reg_away": 0.465297,
+        "p_home_given_ot": 0.4781,
+        "p_home_ml_3way": 0.415618
       },
-      "p_home_m15": 0.22376,
-      "p_away_m15": 0.364815,
-      "p_over_55": 0.589564,
-      "p_over_65": 0.480588,
-      "joint_exp_total": 6.3712,
+      "p_home_m15": 0.223519,
+      "p_away_m15": 0.364821,
+      "p_over_55": 0.588107,
+      "p_over_65": 0.479098,
+      "joint_exp_total": 6.3623,
       "home_expected_goals": 2.9,
       "away_expected_goals": 3.4,
       "home_pp_minutes": 5.0,
@@ -4456,7 +4456,7 @@
       "favorite_team": "FLA",
       "favorite_win_prob": 58.4,
       "confidence_edge": 16.8,
-      "forecast_as_of_utc": "2027-01-01T07:04:23.758512+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-01T17:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4572,7 +4572,7 @@
       "favorite_team": "BOS",
       "favorite_win_prob": 60.5,
       "confidence_edge": 21.0,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-01T18:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4688,7 +4688,7 @@
       "favorite_team": "NJD",
       "favorite_win_prob": 57.5,
       "confidence_edge": 15.0,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-01T19:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4804,7 +4804,7 @@
       "favorite_team": "PHI",
       "favorite_win_prob": 50.1,
       "confidence_edge": 0.2,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-01T19:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -4855,17 +4855,17 @@
       "probability_model": "joint-v3.9/20262027",
       "ot_prob": 18.5,
       "three_way_probs": {
-        "p_reg_home": 0.163612,
-        "p_ot_so": 0.185113,
-        "p_reg_away": 0.651274,
-        "p_home_given_ot": 0.430092,
-        "p_home_ml_3way": 0.243228
+        "p_reg_home": 0.163542,
+        "p_ot_so": 0.185137,
+        "p_reg_away": 0.651322,
+        "p_home_given_ot": 0.43005,
+        "p_home_ml_3way": 0.24316
       },
-      "p_home_m15": 0.109508,
-      "p_away_m15": 0.550411,
-      "p_over_55": 0.612479,
-      "p_over_65": 0.493303,
-      "joint_exp_total": 6.4773,
+      "p_home_m15": 0.109443,
+      "p_away_m15": 0.550435,
+      "p_over_55": 0.61197,
+      "p_over_65": 0.492763,
+      "joint_exp_total": 6.4741,
       "home_expected_goals": 2.4,
       "away_expected_goals": 4.1,
       "home_pp_minutes": 4.7,
@@ -4920,7 +4920,7 @@
       "favorite_team": "MIN",
       "favorite_win_prob": 75.7,
       "confidence_edge": 51.4,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-01T21:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5036,7 +5036,7 @@
       "favorite_team": "MTL",
       "favorite_win_prob": 50.1,
       "confidence_edge": 0.2,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-02T16:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5152,7 +5152,7 @@
       "favorite_team": "EDM",
       "favorite_win_prob": 61.9,
       "confidence_edge": 23.8,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-02T19:15:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5268,7 +5268,7 @@
       "favorite_team": "TBL",
       "favorite_win_prob": 51.6,
       "confidence_edge": 3.2,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-02T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5384,7 +5384,7 @@
       "favorite_team": "WSH",
       "favorite_win_prob": 58.6,
       "confidence_edge": 17.2,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-02T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5500,7 +5500,7 @@
       "favorite_team": "CAR",
       "favorite_win_prob": 79.8,
       "confidence_edge": 59.6,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-02T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5616,7 +5616,7 @@
       "favorite_team": "CBJ",
       "favorite_win_prob": 57.0,
       "confidence_edge": 14.0,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-02T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5732,7 +5732,7 @@
       "favorite_team": "MIN",
       "favorite_win_prob": 65.2,
       "confidence_edge": 30.4,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-02T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5848,7 +5848,7 @@
       "favorite_team": "WPG",
       "favorite_win_prob": 66.5,
       "confidence_edge": 33.0,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-02T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -5964,7 +5964,7 @@
       "favorite_team": "TOR",
       "favorite_win_prob": 54.3,
       "confidence_edge": 8.6,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-02T22:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6080,7 +6080,7 @@
       "favorite_team": "DAL",
       "favorite_win_prob": 75.5,
       "confidence_edge": 51.0,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-02T23:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6196,7 +6196,7 @@
       "favorite_team": "LAK",
       "favorite_win_prob": 51.8,
       "confidence_edge": 3.6,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-03T00:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6312,7 +6312,7 @@
       "favorite_team": "UTA",
       "favorite_win_prob": 77.4,
       "confidence_edge": 54.8,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-03T01:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6428,7 +6428,7 @@
       "favorite_team": "COL",
       "favorite_win_prob": 57.4,
       "confidence_edge": 14.8,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-03T01:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6544,7 +6544,7 @@
       "favorite_team": "NYI",
       "favorite_win_prob": 52.4,
       "confidence_edge": 4.8,
-      "forecast_as_of_utc": "2027-01-01T06:43:53.271197+00:00",
+      "forecast_as_of_utc": "2027-01-01T07:34:58.379208+00:00",
       "lineup_cutoff_utc": "2027-01-03T01:45:00+00:00",
       "lineup_status": "estimated",
       "top_factors": [
@@ -6940,7 +6940,7 @@
     }
   ],
   "prediction_window": {
-    "start_utc": "2027-01-01T06:00:00+00:00",
-    "end_utc": "2027-01-03T06:00:00+00:00"
+    "start_utc": "2027-01-01T07:00:00+00:00",
+    "end_utc": "2027-01-03T07:00:00+00:00"
   }
 }
