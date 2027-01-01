@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01 20:52 UTC",
-  "last_updated_utc": "2027-01-01 20:52 UTC",
-  "last_updated_iso": "2027-01-01T20:52:01.157088+00:00",
+  "generated_at": "2027-01-01 20:55 UTC",
+  "last_updated_utc": "2027-01-01 20:55 UTC",
+  "last_updated_iso": "2027-01-01T20:55:02.860017+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -105,22 +105,22 @@
         "home_team": "ANA",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/NJD_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/ANA_light.svg",
-        "home_win_prob": 40.6,
-        "away_win_prob": 59.4,
+        "home_win_prob": 41.4,
+        "away_win_prob": 58.6,
         "probability_model": "joint-v3.9/20262027",
-        "ot_prob": 21.4,
+        "ot_prob": 21.6,
         "three_way_probs": {
-          "p_reg_home": 0.304249,
-          "p_ot_so": 0.213851,
-          "p_reg_away": 0.481899,
-          "p_home_given_ot": 0.476294,
-          "p_home_ml_3way": 0.406106
+          "p_reg_home": 0.310468,
+          "p_ot_so": 0.215538,
+          "p_reg_away": 0.473994,
+          "p_home_given_ot": 0.478091,
+          "p_home_ml_3way": 0.413515
         },
-        "p_home_m15": 0.220186,
-        "p_away_m15": 0.378426,
-        "p_over_55": 0.631923,
-        "p_over_65": 0.524308,
-        "joint_exp_total": 6.6379,
+        "p_home_m15": 0.225112,
+        "p_away_m15": 0.370593,
+        "p_over_55": 0.623824,
+        "p_over_65": 0.516024,
+        "joint_exp_total": 6.5863,
         "home_expected_goals": 3.0,
         "away_expected_goals": 3.6,
         "home_pp_minutes": 4.7,
@@ -173,15 +173,23 @@
         "venue_utc_offset": "-08:00",
         "start_time_label": "Jan 1, 2027 1:00 PM PST",
         "favorite_team": "NJD",
-        "favorite_win_prob": 59.4,
-        "confidence_edge": 18.8,
-        "forecast_as_of_utc": "2027-01-01T20:52:01.157088+00:00",
+        "favorite_win_prob": 58.6,
+        "confidence_edge": 17.2,
+        "forecast_as_of_utc": "2027-01-01T20:55:02.860017+00:00",
         "lineup_cutoff_utc": "2027-01-01T19:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
-          "evidence_utc": "2027-01-01T20:51:27.626765+00:00",
+          "evidence_utc": "2027-01-01T20:54:37.785654+00:00",
           "source": "nhl_pregame",
           "skaters": {
+            "ANA": {
+              "in": [
+                8482731
+              ],
+              "out": [
+                8483490
+              ]
+            },
             "NJD": {
               "in": [
                 8482684,
@@ -198,7 +206,7 @@
           "forecast_as_of_utc": "2027-01-01T19:01:11.445560+00:00",
           "home_win_prob": 42.0,
           "away_win_prob": 58.0,
-          "home_change_pct_points": -1.4
+          "home_change_pct_points": -0.6
         }
       },
       {
