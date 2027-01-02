@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02 17:38 UTC",
-  "last_updated_utc": "2027-01-02 17:38 UTC",
-  "last_updated_iso": "2027-01-02T17:38:44.306908+00:00",
+  "generated_at": "2027-01-02 17:40 UTC",
+  "last_updated_utc": "2027-01-02 17:40 UTC",
+  "last_updated_iso": "2027-01-02T17:40:46.300688+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -17,22 +17,22 @@
         "home_team": "FLA",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/MTL_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/FLA_light.svg",
-        "home_win_prob": 48.2,
-        "away_win_prob": 51.8,
+        "home_win_prob": 48.1,
+        "away_win_prob": 51.9,
         "probability_model": "joint-v3.9/20262027",
         "ot_prob": 23.6,
         "three_way_probs": {
-          "p_reg_home": 0.365559,
-          "p_ot_so": 0.235538,
-          "p_reg_away": 0.398902,
-          "p_home_given_ot": 0.495365,
-          "p_home_ml_3way": 0.482237
+          "p_reg_home": 0.3639,
+          "p_ot_so": 0.235936,
+          "p_reg_away": 0.400164,
+          "p_home_given_ot": 0.494946,
+          "p_home_ml_3way": 0.480676
         },
-        "p_home_m15": 0.273815,
-        "p_away_m15": 0.303389,
-        "p_over_55": 0.568029,
-        "p_over_65": 0.460012,
-        "joint_exp_total": 6.2454,
+        "p_home_m15": 0.272202,
+        "p_away_m15": 0.304352,
+        "p_over_55": 0.56418,
+        "p_over_65": 0.456147,
+        "joint_exp_total": 6.2225,
         "home_expected_goals": 3.1,
         "away_expected_goals": 3.2,
         "home_pp_minutes": 5.1,
@@ -47,7 +47,7 @@
         "home_travel_48h_km": 1269.5,
         "away_travel_48h_km": 289.3,
         "home_goalie_mix": "Jacob Markstrom (100% · confirmed)",
-        "away_goalie_mix": "Jacob Fowler (61%), Jakub Dobes (39%)",
+        "away_goalie_mix": "Jacob Fowler (98% · confirmed), Jakub Dobes (2%)",
         "home_goalie_mix_html": "",
         "away_goalie_mix_html": "",
         "home_factor_pushes": "Recent form; Special teams & discipline",
@@ -85,9 +85,9 @@
         "venue_utc_offset": "-05:00",
         "start_time_label": "Jan 2, 2027 1:00 PM EST",
         "favorite_team": "MTL",
-        "favorite_win_prob": 51.8,
-        "confidence_edge": 3.6,
-        "forecast_as_of_utc": "2027-01-02T17:38:44.306908+00:00",
+        "favorite_win_prob": 51.9,
+        "confidence_edge": 3.8,
+        "forecast_as_of_utc": "2027-01-02T17:40:46.300688+00:00",
         "lineup_cutoff_utc": "2027-01-02T16:45:00+00:00",
         "lineup_status": "final",
         "lineup_update": {
@@ -110,7 +110,7 @@
           "forecast_as_of_utc": "2027-01-02T15:37:42.857688+00:00",
           "home_win_prob": 49.9,
           "away_win_prob": 50.1,
-          "home_change_pct_points": -1.7
+          "home_change_pct_points": -1.8
         }
       },
       {
