@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02 14:29 UTC",
-  "last_updated_utc": "2027-01-02 14:29 UTC",
-  "last_updated_iso": "2027-01-02T14:29:06.292159+00:00",
+  "generated_at": "2027-01-02 14:31 UTC",
+  "last_updated_utc": "2027-01-02 14:31 UTC",
+  "last_updated_iso": "2027-01-02T14:31:05.401292+00:00",
   "season_label": "2026-2027",
   "predictions": {
     "basis": "Win probabilities use pregame information.",
@@ -99,22 +99,22 @@
         "home_team": "DET",
         "away_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg",
         "home_team_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg",
-        "home_win_prob": 38.3,
-        "away_win_prob": 61.7,
+        "home_win_prob": 37.9,
+        "away_win_prob": 62.1,
         "probability_model": "joint-v3.9/20262027",
         "ot_prob": 22.6,
         "three_way_probs": {
-          "p_reg_home": 0.277347,
-          "p_ot_so": 0.225662,
-          "p_reg_away": 0.496991,
-          "p_home_given_ot": 0.468615,
-          "p_home_ml_3way": 0.383095
+          "p_reg_home": 0.273565,
+          "p_ot_so": 0.225514,
+          "p_reg_away": 0.500921,
+          "p_home_given_ot": 0.467394,
+          "p_home_ml_3way": 0.378969
         },
-        "p_home_m15": 0.196025,
-        "p_away_m15": 0.390149,
-        "p_over_55": 0.535671,
-        "p_over_65": 0.425456,
-        "joint_exp_total": 6.0495,
+        "p_home_m15": 0.192779,
+        "p_away_m15": 0.393652,
+        "p_over_55": 0.531119,
+        "p_over_65": 0.420807,
+        "joint_exp_total": 6.0229,
         "home_expected_goals": 2.7,
         "away_expected_goals": 3.4,
         "home_pp_minutes": 4.8,
@@ -146,14 +146,14 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
           },
           {
-            "label": "Rest & travel",
-            "edge_team": "EDM",
-            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
-          },
-          {
             "label": "Special teams & discipline",
             "edge_team": "DET",
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
+          },
+          {
+            "label": "Rest & travel",
+            "edge_team": "EDM",
+            "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/EDM_light.svg"
           },
           {
             "label": "Goaltending",
@@ -161,15 +161,15 @@
             "edge_logo_url": "https://assets.nhle.com/logos/nhl/svg/DET_light.svg"
           }
         ],
-        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
-        "top_deciding_factors": "Skater quality (EDM); Team strength (EDM); Rest & travel (EDM); Special teams & discipline (DET); Goaltending (DET)",
+        "top_deciding_factors_html": "<div class=\"sf-factor-edge-list\"><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Skater quality</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Team strength</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Special teams &amp; discipline</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Rest &amp; travel</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/EDM_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span><span class=\"sf-factor-edge-item\"><span class=\"sf-factor-edge-label\">Goaltending</span><span class=\"sf-factor-edge-logo-box\" aria-hidden=\"true\"><img class=\"sf-factor-edge-logo\" src=\"https://assets.nhle.com/logos/nhl/svg/DET_light.svg\" alt=\"\" loading=\"lazy\" decoding=\"async\"/></span></span></div>",
+        "top_deciding_factors": "Skater quality (EDM); Team strength (EDM); Special teams & discipline (DET); Rest & travel (EDM); Goaltending (DET)",
         "venue_timezone": "America/Detroit",
         "venue_utc_offset": "-05:00",
         "start_time_label": "Jan 2, 2027 3:30 PM EST",
         "favorite_team": "EDM",
-        "favorite_win_prob": 61.7,
-        "confidence_edge": 23.4,
-        "forecast_as_of_utc": "2027-01-02T14:29:06.292159+00:00",
+        "favorite_win_prob": 62.1,
+        "confidence_edge": 24.2,
+        "forecast_as_of_utc": "2027-01-02T14:31:05.401292+00:00",
         "lineup_cutoff_utc": "2027-01-02T19:15:00+00:00",
         "lineup_status": "estimated"
       },
